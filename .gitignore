@@ -1,0 +1,7 @@
+.vscode/
+.claude/
+node_modules/
+ios-app/
+dist/
+*.ipa
+tmp/
