@@ -90,7 +90,38 @@ Spelet är gratis att ladda ner och tjänar pengar på engångsköp som ger fler
 Första erbjudandet: Efter den första hamnen och tidigast i tredje passet, aldrig under guiden. Inga annonser, och alla hamnar, rum och fartygsklasser går att nå utan att betala.
 
 ## Balansplan
-Saknas i konceptet. Skriv den här före första kodraden enligt C:\GamesProjects\balansagenten\NYTT-SPEL.md steg 1 (räkna fram siffrorna).
+Skriven före grafiken och uppmätt med balansagenten (`cruisetycoon`). Alla siffror står i `spel/js/balans.js`.
+
+| Mål | Plan | Uppmätt (vanlig spelare, 3 pass om dagen) |
+|---|---|---|
+| Första belöningen | incheckningen ger 12 mynt | 8 s |
+| Första uppgraderingen | hytten nivå 2 i guiden | 59 s |
+| Tid mellan köpen | priset växer 50 % per nivå, rummen 40 % per plats i ordningen | nio av tio inom 4,6 min |
+| Något nytt | 45 upplåsningar på en stjärnbana | alla dagar 1–14 |
+| Allt upplåst | 2 685 stjärnor och klass 10 | dag 28 |
+| Bortavaro | 5 % av inkomsten i högst 4 h (Berit 10 h) | 1,1 gånger spelandet |
+| Väntan = resorna | 1, 3, 5, 10, 20, 45 min, 1, 2, 3, 4, 6, 8 h | alla steg finns |
+| Full fart (hoppa över) | 10 min 6 · 45 min 16 · 2 h 30 · 6 h 62 pärlor, första gratis | ja |
+| Pärlorna | full fart, inredning, skrovfärger, bärgad skattkista | gratis tjänar in 58 % |
+| Erbjudanden | ett per pass, alla sorter räknade | 1 |
+
+### Köpplan
+| Köp | Pris | Svarar på | Visas | Gratisvägen | Fart |
+|---|---|---|---|---|---|
+| Kaptenens startkista | $0.99 | en hjälp i början: 100 pärlor, Folke (en önskan i minuten) och guldklockan | en gång, från pass 3 efter en framkomst, 72 h | gåvor och hedersgäster | 1,0 |
+| Pärlpåse | $2.99 | «fattas pärlor»: 170 pärlor | när pärlorna inte räcker, i butiken | gåva, flaskpost, hedersgäst, souvenirrad, ny klass | 1,1 |
+| Lotsen Berit | $4.99 | mynten i rummen och taket på 4 h | i välkommen tillbaka-rutan när taket nåtts | svep över rummen | 1,0 |
+| Tropikpaketet | $6.99 | gästernas önskan om tikibar | i en tropisk hamn | tolv andra saker att inreda med | bara utseende |
+| Allt ombord | $9.99 | Berit, Tropik, tre skrovfärger, 300 pärlor | från pass 5 | – | 1,1 |
+| Pärlskatt | $19.99 | den som vill bygga fort: 1 300 pärlor (bäst värde: 65 per dollar mot 57) | bara i butiken | samma som Pärlpåse | 1,5 |
+
+### Funktionsplan dag 1–14
+Dag 1 bygga, segla, önskningar, första souvenirraden, öfärjan, steward · 2 Korallvik, klass 3, soldäck, Citronstad, hedersgästen ·
+3 kocken · 4 Dimmö (45 min) · 5 klass 4, lekrum · 6 Norrskär (resa över natten) · 7 badvakten · 8 klass 5, butik, fruktbar ·
+9 Palmsund · 10 klass 6, bibliotek, bio · 11 musikern · 12 Kryddhamn · 13 klass 7, gym · 14 Isfjorden (6 h), värden.
+Sorter: nya rum, hamnar, personal, klassbyten, souvenirrader, inredning, dagens hedersgäst, månadens temaresa.
+Dag 21 och framåt: klass 9–10, Pärlatollen, Världens kaj, observatorium, balsal, de sista souvenirraderna, nivå 20 i alla rum,
+en ny temadekoration varje månad och kompisarnas fartyg.
 
 ## Stil
 Grafikstil: **pixel** – Pixel vann med 19 poäng mot 16 för vektor/platt och 13 för low poly, eftersom genomskärningen med många små gäster, rum och souvenirer passar stilen bäst och går snabbast att rita i kod med kit.js. Topplistan för «boat games» domineras av realistiska 3D-simulatorer och racingspel, så ett varmt gräddvitt pixelfartyg på turkost hav syns direkt och känns ändå rätt för en mysig tycoon. (pixelstilen: C:\Users\palss\.claude\rules\pixelstil.md)
