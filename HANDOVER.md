@@ -22,3 +22,11 @@
 - Ändras `spel/js` efter balansmätningen måste den göras om före bygget.
 - Svarar servern 1101 är Cloudflare-kontots dagsgräns nådd (delas av alla spel). Spelet fungerar ändå, och gränsen nollställs vid midnatt UTC.
 - `AI_LJUD=false`: AI-gjort ljud kräver Carls skriftliga ja.
+
+## Att göra när 1.0 är godkänd (omritningen, 24 dec 2026)
+App Store visar den gamla ikonen och de gamla bilderna för 1.0. Så fort ingen version ligger i granskning:
+1. Kolla läget: `node asc/asc-app.mjs koll`.
+2. Skapa 1.0.1 med ett nytt bygge (den nya appikonen kräver det) och ladda upp de nya bilderna: `node asc/asc-app.mjs bilder --om`. De ligger klara i `app/store/skarmbilder/`, och köpens granskningsbild i `app/store/iap/granskning.jpg`.
+3. Skicka in direkt med AFTER_APPROVAL och skriv här vilket datum bilderna byttes.
+
+Efter-bilder och före-bilder: `tools/out/omritning/` (inte i git). Tornsidan byggs om med `python tools/omritningssida.py <ut-mapp> <temp-mapp>`.

@@ -65,3 +65,11 @@ sak, tacktexten visar bara det som låstes upp och `kopStart`, `kop`, `kopAvbrut
 - Inskickskollens enda varning: namnet på telefonen kunde inte jämföras med App Store. Kollat för hand: det är samma namn.
 - Apprapporten beställs när testarläget är ACCEPTED eller INSTALLED (regeln kräver båda TestFlight-raderna). Inskicket väntar inte på den.
 - Ändringar medan versionen granskas byggs som 1.0 bygge 2, bara till TestFlight.
+
+## 24 dec 2026 – omritningen (OMRITNING.md)
+- All grafik är omritad i kod av Opus 5.6: 20 rum i fem utseenden, gäster, besättning, Tross, fartyget, tolv hamnar, havet, ikoner, souvenirer, menyer, appikon, startbild och butiksbilder på 15 språk.
+- **En pixelstorlek överallt.** De dubbelt och tredubbelt förstorade bilderna i rutorna är borta. I stället finns scener, en solkrans bakom det man får, och rummets ruta visar utseendet nu bredvid nästa.
+- 1.0 bygge 1 väntade på granskning, därför gick omritningen till TestFlight som 1.0 bygge 2. Inskicket och dess butiksbilder är orörda.
+- «Vattenrutschkana» heter nu «Rutschkana» på svenska, eftersom det gamla namnet kortades av.
+- Kontroller: rutor i tre mått, guiden, avklippta texter på 15 språk, provköp, 60 bilder per sekund, balans 19 av 19, likhetskoll högst 5 %.
+- Före och efter: https://kingensdator.taildec823.ts.net/rapport/boat-games-cruise-tycoon-omritning/
