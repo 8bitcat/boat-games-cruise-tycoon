@@ -86,7 +86,7 @@ const lasNamn = (l) => l[0] === 'rum' ? T(D.RUMNAMN[l[1]].namn) : l[0] === 'hamn
 function malrad(x, y, w, o = {}){
   const m = G.nastaMal(); if(!m){ txt(T(['Every harbour, room and class is yours!', 'Alla hamnar, rum och klasser är dina!']), x + w / 2, y + 12, { a: 'm', max: w }); return; }
   const f = G.forraKrav(), kl = m[0] === 'klass' && S.stj >= m[2], kr = Math.max(1, m[2]), ps = kl ? S.mynt / G.klassPris() : (S.stj - f) / Math.max(1, m[2] - f);
-  txt(T(['Next: {0}', 'Nästa: {0}'], lasNamn(m)), x, y + 6, { s: 6, max: w - 46, c: o.c }); txt(kl ? fmt(S.mynt) + '/' + fmt(G.klassPris()) : `${fmt(hud.stj)}/${fmt(kr)}`, x + w, y + 6, { a: 'h', s: 6, c: o.c }); stapel(x, y + 9, w, 7, ps, FARG.gul);
+  const hoger = kl ? fmt(S.mynt) + '/' + fmt(G.klassPris()) : `${fmt(hud.stj)}/${fmt(kr)}`; txt(T(['Next: {0}', 'Nästa: {0}'], lasNamn(m)), x, y + 6, { s: 6, max: w - 4 - R.bredd(hoger, 6, 1), c: o.c }); txt(hoger, x + w, y + 6, { a: 'h', s: 6, c: o.c }); stapel(x, y + 9, w, 7, ps, FARG.gul);
 }
 
 // ================= rutorna =================
