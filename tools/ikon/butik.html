@@ -1,0 +1,17 @@
+<!doctype html><style>@font-face{font-family:Pix;src:url(/fonts/PixSea-700.ttf);font-weight:700}</style><script src="/js/kit.js"></script><script type="module">
+import { fond } from '/ikon/ikon.js';
+await document.fonts.load('700 80px Pix');
+const c = document.createElement('canvas'); c.width = 1320; c.height = 2868; const g = c.getContext('2d', { alpha: false }); g.imageSmoothingEnabled = false;
+const r = (x, y, w, h, f) => { g.fillStyle = f; g.fillRect(x * 6, y * 6, w * 6, h * 6); };
+window.rita = async (src, rubrik, nr) => {
+  const im = new Image(); im.src = src; await im.decode(); fond(g, 220, 478, [60, 168, 40, 180, 110][nr], 80, 6);
+  // rep och träskylt
+  r(40, 0, 2, 12, '#a5613a'); r(178, 0, 2, 12, '#a5613a'); r(10, 9, 200, 52, '#4c2c1c'); r(11, 10, 198, 50, '#a5613a'); r(11, 10, 198, 2, '#d99a62'); r(14, 14, 192, 42, '#fff4d8'); r(14, 14, 192, 1, '#ffffff'); r(14, 55, 192, 1, '#e0c494');
+  g.textAlign = 'center'; g.textBaseline = 'alphabetic'; let s = 104; const font = () => { g.font = `700 ${s}px Pix`; };
+  font(); let rader = [rubrik]; if (g.measureText(rubrik).width > 1080) { const o = rubrik.split(' '); let b = 1e9; for (let i = 1; i < o.length; i++) { const a = [o.slice(0, i).join(' '), o.slice(i).join(' ')], w = Math.max(...a.map((q) => g.measureText(q).width)); if (w < b) { b = w; rader = a; } } }
+  while (Math.max(...rader.map((q) => g.measureText(q).width)) > 1080) { s -= 2; font(); }
+  g.fillStyle = '#7c2a2e'; const mitt = 35 * 6 + s * .34; rader.forEach((q, i) => g.fillText(q, 660, Math.round(mitt + (i - (rader.length - 1) / 2) * s * 1.06)));
+  // telefonskärmen i en träram
+  r(6, 68, 208, 410, '#4c2c1c'); r(7, 69, 206, 409, '#a5613a'); r(7, 69, 206, 2, '#d99a62'); g.drawImage(im, 60, 73 * 6, 1200, 2400); r(6, 473, 208, 5, '#a5613a'); r(6, 473, 208, 1, '#4c2c1c');
+  return c.toDataURL('image/png');
+};</script>

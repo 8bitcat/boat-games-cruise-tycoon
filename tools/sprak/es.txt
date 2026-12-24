@@ -50,7 +50,7 @@
 50|¡Nota máxima!
 51|Estrellas
 52|Extra
-53|Cumple más deseos por el camino para conseguir cinco estrellas.
+53|Cumple más deseos en ruta y tendrás cinco estrellas.
 54|Recoger
 55|¡Algo nuevo!
 56|Mapa
@@ -143,7 +143,7 @@
 143|Pintar
 144|Vas rumbo a {0}.
 145|Ver cómo fue el viaje
-146|Un viaje largo. El barco sigue navegando mientras no estás.
+146|Viaje largo. El barco sigue navegando sin ti.
 147|Cumple deseos por el camino para tener mejor nota.
 148|Zarpar
 149|Oculto en la bruma

@@ -1,6 +1,6 @@
 1|{0} weitere
 2|Alle Häfen, Räume und Klassen gehören dir!
-3|Als Nächstes: {0}
+3|Ziel: {0}
 4|Stufe {0} von {1}
 5|{0}/Min.
 6|Neuer Look und +15 % ab Stufe {0}
@@ -143,7 +143,7 @@
 143|Streichen
 144|Du bist auf dem Weg nach {0}.
 145|Schau, wie die Reise war
-146|Eine lange Reise. Das Schiff fährt weiter, während du weg bist.
+146|Lange Reise. Das Schiff fährt weiter, wenn du weg bist.
 147|Erfülle unterwegs Wünsche für eine bessere Bewertung.
 148|Ablegen
 149|Im Dunst verborgen

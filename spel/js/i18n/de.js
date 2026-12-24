@@ -2,7 +2,7 @@
 export default {
  "{0} more": "{0} weitere",
  "Every harbour, room and class is yours!": "Alle Häfen, Räume und Klassen gehören dir!",
- "Next: {0}": "Als Nächstes: {0}",
+ "Next: {0}": "Ziel: {0}",
  "Level {0} of {1}": "Stufe {0} von {1}",
  "{0}/min": "{0}/Min.",
  "New look and +15% at level {0}": "Neuer Look und +15 % ab Stufe {0}",
@@ -145,7 +145,7 @@ export default {
  "Paint": "Streichen",
  "You are on your way to {0}.": "Du bist auf dem Weg nach {0}.",
  "See how the voyage went": "Schau, wie die Reise war",
- "A long trip. The ship sails on while you are away.": "Eine lange Reise. Das Schiff fährt weiter, während du weg bist.",
+ "A long trip. The ship sails on while you are away.": "Lange Reise. Das Schiff fährt weiter, wenn du weg bist.",
  "Grant wishes on the way for a better rating.": "Erfülle unterwegs Wünsche für eine bessere Bewertung.",
  "Set sail": "Ablegen",
  "Hidden in the haze": "Im Dunst verborgen",

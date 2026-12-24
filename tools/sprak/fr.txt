@@ -143,7 +143,7 @@
 143|Peindre
 144|Tu fais cap sur {0}.
 145|Voir le bilan du voyage
-146|Un long voyage. Le navire poursuit sa route en ton absence.
+146|Long voyage. Le navire avance même sans toi.
 147|Exauce des souhaits en route pour une meilleure note.
 148|Appareiller
 149|Caché dans la brume
@@ -319,7 +319,7 @@
 319|Petite Vera
 320|M. Tasse
 321|Mlle Souci
-322|Coffre de départ du capitaine
+322|Coffre du capitaine
 323|100 perles, une cloche de navire dorée et Folke, le commissaire de bord, qui exauce un souhait par minute.
 324|Tout à bord
 325|Berit, le Pack tropical, trois couleurs de coque et 300 perles.

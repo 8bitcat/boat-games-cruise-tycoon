@@ -143,7 +143,7 @@
 143|Dipingi
 144|Sei in viaggio verso {0}.
 145|Guarda com'è andato il viaggio
-146|Un viaggio lungo. La nave continua a navigare mentre non ci sei.
+146|Viaggio lungo. La nave naviga anche senza di te.
 147|Esaudisci desideri lungo la rotta per un voto migliore.
 148|Salpa
 149|Nascosto nella foschia

@@ -1,3 +1,4 @@
+try { await import('file:///C:/GamesProjects/_lock/asc-vakt.mjs'); } catch {}
 // Boat Games: Cruise Tycoon i App Store Connect via App Store Connect API – kopierad från heroes-tycoon/asc/asc-app.mjs
 // 2026-12-20 (som kom från mobilfabriken) och anpassad: bara iPhone (stående skärmbilder 6,9" + 6,5", ingen iPad),
 // kategori Games → Simulation, Casual, åldersgräns 4+ (Apple ID 6851410035). Texterna läses ur app/appstore-en.md

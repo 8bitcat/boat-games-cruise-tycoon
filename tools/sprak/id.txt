@@ -1,5 +1,5 @@
 1|{0} lagi
-2|Semua pelabuhan, ruangan, dan kelas sudah jadi milikmu!
+2|Semua pelabuhan dan ruangan sudah milikmu!
 3|Berikutnya: {0}
 4|Level {0} dari {1}
 5|{0}/mnt
@@ -50,7 +50,7 @@
 50|Nilai tertinggi!
 51|Bintang
 52|Bonus
-53|Kabulkan lebih banyak keinginan di perjalanan untuk meraih lima bintang.
+53|Kabulkan lebih banyak keinginan untuk lima bintang.
 54|Ambil
 55|Ada yang baru!
 56|Peta
@@ -143,8 +143,8 @@
 143|Cat
 144|Kamu sedang menuju {0}.
 145|Lihat hasil pelayaran
-146|Perjalanan panjang. Kapal terus berlayar saat kamu pergi.
-147|Kabulkan keinginan di perjalanan untuk nilai yang lebih baik.
+146|Perjalanan panjang. Kapal terus berlayar.
+147|Kabulkan keinginan di laut agar nilainya naik.
 148|Berlayar
 149|Tersembunyi kabut
 150|{0} dari 48 suvenir
@@ -331,7 +331,7 @@
 331|170 mutiara.
 332|Harta Mutiara
 333|1.300 mutiara.
-334|Mutiara terbanyak
+334|Paling banyak
 335|Daratan terlihat! Saltbullen sudah berlabuh di {0} dan para tamu sudah menulis ulasan.
 336|{0} berdiri di dermaga dan punya keinginan yang sangat istimewa.
 337|Tross menemukan pesan dalam botol di dek. Pesan itu menunggumu.

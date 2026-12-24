@@ -2,7 +2,7 @@
 export default {
  "{0} more": "Jeszcze {0}",
  "Every harbour, room and class is yours!": "Wszystkie porty, pokoje i klasy są twoje!",
- "Next: {0}": "Następnie: {0}",
+ "Next: {0}": "Cel: {0}",
  "Level {0} of {1}": "Poziom {0} z {1}",
  "{0}/min": "{0}/min",
  "New look and +15% at level {0}": "Nowy wygląd i +15% na poziomie {0}",
@@ -321,7 +321,7 @@ export default {
  "Little Vera": "Mała Vera",
  "Mr Teacup": "Pan Filiżanka",
  "Miss Marigold": "Panna Nagietka",
- "Captain's Starter Chest": "Skrzynia startowa kapitana",
+ "Captain's Starter Chest": "Skrzynia kapitana",
  "100 pearls, a golden ship's bell and purser Folke, who grants a wish every minute.": "100 pereł, złoty dzwon okrętowy i intendent Folke, który co minutę spełnia życzenie.",
  "All Aboard": "Pełny pokład",
  "Berit, the Tropical Pack, three hull colours and 300 pearls.": "Berit, Pakiet tropikalny, trzy kolory kadłuba i 300 pereł.",

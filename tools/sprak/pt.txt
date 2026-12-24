@@ -50,7 +50,7 @@
 50|Nota máxima!
 51|Estrelas
 52|Bônus
-53|Realize mais desejos no caminho para ganhar cinco estrelas.
+53|Realize mais desejos no mar e ganhe cinco estrelas.
 54|Coletar
 55|Novidade!
 56|Mapa
@@ -143,7 +143,7 @@
 143|Pintar
 144|Você está a caminho de {0}.
 145|Ver como foi a viagem
-146|Uma viagem longa. O navio segue navegando enquanto você está fora.
+146|Viagem longa. O navio segue navegando sem você.
 147|Realize desejos no caminho para ter uma nota melhor.
 148|Zarpar
 149|Escondido na névoa

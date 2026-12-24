@@ -1,3 +1,4 @@
+try { await import('file:///C:/GamesProjects/_lock/asc-vakt.mjs'); } catch {}
 // TestFlight utan klick: en intern testgrupp "Intern" med tillgång till alla byggen, och kontoinnehavaren (Carl)
 // som testare. Interna testare får nya byggen direkt, utan Apples betagranskning.
 //   node asc/asc-testflight.mjs [--bundle io.eightbitcat.boatgamescruisetycoon]

@@ -1,6 +1,6 @@
 1|{0} lagi
 2|Semua pelabuhan, bilik dan kelas kini milik awak!
-3|Seterusnya: {0}
+3|Sasaran: {0}
 4|Tahap {0} daripada {1}
 5|{0}/min
 6|Rupa baharu dan +15% pada tahap {0}
@@ -50,7 +50,7 @@
 50|Nilai tertinggi!
 51|Bintang
 52|Bonus
-53|Tunaikan lebih banyak hajat sepanjang jalan untuk lima bintang.
+53|Tunaikan lebih banyak hajat untuk lima bintang.
 54|Kutip
 55|Ada yang baharu!
 56|Peta
@@ -143,8 +143,8 @@
 143|Cat
 144|Awak dalam perjalanan ke {0}.
 145|Lihat hasil pelayaran
-146|Perjalanan yang jauh. Kapal terus belayar semasa awak tiada.
-147|Tunaikan hajat sepanjang jalan untuk nilai yang lebih baik.
+146|Perjalanan jauh. Kapal terus belayar tanpa awak.
+147|Tunaikan hajat di laut untuk nilai lebih baik.
 148|Belayar
 149|Di sebalik kabus
 150|{0} daripada 48 cenderamata
@@ -331,7 +331,7 @@
 331|170 mutiara.
 332|Harta Mutiara
 333|1,300 mutiara.
-334|Mutiara terbanyak
+334|Paling banyak
 335|Daratan di hadapan! Saltbullen sudah berlabuh di {0} dan para tetamu sudah menulis ulasan.
 336|{0} sedang berdiri di dermaga dan ada hajat yang sangat istimewa.
 337|Tross terjumpa pesanan dalam botol di dek. Ia sedang menunggu awak.

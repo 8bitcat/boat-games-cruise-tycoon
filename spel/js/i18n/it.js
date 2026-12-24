@@ -145,7 +145,7 @@ export default {
  "Paint": "Dipingi",
  "You are on your way to {0}.": "Sei in viaggio verso {0}.",
  "See how the voyage went": "Guarda com'è andato il viaggio",
- "A long trip. The ship sails on while you are away.": "Un viaggio lungo. La nave continua a navigare mentre non ci sei.",
+ "A long trip. The ship sails on while you are away.": "Viaggio lungo. La nave naviga anche senza di te.",
  "Grant wishes on the way for a better rating.": "Esaudisci desideri lungo la rotta per un voto migliore.",
  "Set sail": "Salpa",
  "Hidden in the haze": "Nascosto nella foschia",

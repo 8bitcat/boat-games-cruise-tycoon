@@ -1,6 +1,6 @@
 1|Jeszcze {0}
 2|Wszystkie porty, pokoje i klasy są twoje!
-3|Następnie: {0}
+3|Cel: {0}
 4|Poziom {0} z {1}
 5|{0}/min
 6|Nowy wygląd i +15% na poziomie {0}
@@ -319,7 +319,7 @@
 319|Mała Vera
 320|Pan Filiżanka
 321|Panna Nagietka
-322|Skrzynia startowa kapitana
+322|Skrzynia kapitana
 323|100 pereł, złoty dzwon okrętowy i intendent Folke, który co minutę spełnia życzenie.
 324|Pełny pokład
 325|Berit, Pakiet tropikalny, trzy kolory kadłuba i 300 pereł.

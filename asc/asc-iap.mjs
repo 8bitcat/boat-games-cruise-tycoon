@@ -1,6 +1,7 @@
+try { await import('file:///C:/GamesProjects/_lock/asc-vakt.mjs'); } catch {}
 // Boat Games: Cruise Tycoon köp i App Store Connect via App Store Connect API (nyckeln "Codemagic", App Manager) – kopierad från
-// heroes-tycoon/asc/asc-iap.mjs 2026-12-20. Köpen = spelets butik (spel/js/shop.js PRODUKTER), betalplanen i KONCEPT.md
-// och grundreglerna G1–G7: ett köp ≤ $0.99 (Biljettfickan) och ett ≥ $19.99 (Hela flygbolaget), inga slumplådor. Nyckelfilen läses bara här för att signera anropen –
+// ett annat av spelen. Köpen = spelets butik (spel/js/shop.js PRODUKTER), betalplanen i KONCEPT.md
+// och grundreglerna G1–G7: ett köp ≤ $0.99 (startkistan) och ett ≥ $19.99 (Pärlskatten), inga slumplådor. Nyckelfilen läses bara här för att signera anropen –
 // den skrivs aldrig ut. Verktyget skickar aldrig in något (köpen följer med 1.0 i samma reviewSubmission: node asc/asc-app.mjs skicka).
 //   node asc/asc-iap.mjs lista            vad som finns: produkter, språk, pris, länder, bild
 //   node asc/asc-iap.mjs allt             skapa det som saknas: produkter, språk, pris, länder, bild, Review Notes
@@ -16,7 +17,7 @@ const HAR = path.dirname(fileURLToPath(import.meta.url)), STORE = path.join(HAR,
 const ISS = '08e19ca3-bbeb-4a09-8096-06f1e3eb6e4b', KID = '94H7H2CY53', APP = '6851410035';   // Boat Games: Cruise Tycoon
 const KEYFILE = 'C:/Users/palss/Downloads/AuthKey_94H7H2CY53.p8';
 const BILD = path.join(STORE, 'iap', 'granskning.jpg');   // butiken i spelet, iPhone 1206×2622 (tools/storebilder.cjs iap)
-const REVIEW = 'Open the game, tap "Shop" in the bottom bar. Tab "Offers": The Whole Airline, First Class, Night Flights, Livery Pack (and the Starter Pack when it is offered). Tab "Tickets": Ticket Pocket and Ticket Bundle. The Livery Pack adds three airline colours (Midnight, Cherry pink, Copper) that you choose in the Shop tab "Colours" or in Menu > Hangar. Each purchase is delivered at once (tickets at the top, the extra red plane lands on the runway, First Class shows x2 under the level). The non-consumables come back with "Restore purchases" (in the Shop and in the menu at the top right). Nothing has to be bought: coins come from flights and tickets from goals, missions and the daily gift.';
+const REVIEW = 'Open the game, finish or skip the short guide, then tap "Shop" in the bottom bar: all purchases are listed there. Captain\'s Starter Chest: 100 pearls, a golden bell on the bridge and purser Folke. Pilot Berit: collects coins and earns for 10 hours while away. Tropical Pack: tiki bar and palm pool looks and 12 decorations (tap a room, Decorate). All Aboard: Berit, the Tropical Pack, three hull colours (Build, Colours) and 300 pearls. Pearl Pouch and Pearl Treasure: pearls for full speed, decorations, hull colours and coin chests. "Restore purchases" is at the bottom of the Shop.';
 const key = fs.readFileSync(KEYFILE, 'utf8');
 const b64 = (o) => Buffer.from(typeof o === 'string' ? o : JSON.stringify(o)).toString('base64url');
 function jwt() {
@@ -43,13 +44,12 @@ const tyst404 = (pr) => pr.catch((e) => { if (e.status === 404) return null; thr
 const PFX = 'io.eightbitcat.boatgamescruisetycoon.';
 // { sku: PFX + '<nyckel>', typ: 'CONSUMABLE' | 'NON_CONSUMABLE', usd: 0.99, loc: { 'en-US': [namn ≤ 30, beskrivning ≤ 45], sv: [...] } }
 const PRODUKTER = [
-  { sku: PFX + 'biljettficka', typ: 'CONSUMABLE', usd: 0.99, loc: { 'en-US': ['Ticket Pocket', '300 tickets'], sv: ['Biljettfickan', '300 biljetter'] } },
-  { sku: PFX + 'startpaket', typ: 'NON_CONSUMABLE', usd: 1.99, loc: { 'en-US': ['Starter Pack', 'Extra plane, 500 tickets, red colour'], sv: ['Startpaketet', 'Extra plan, 500 biljetter, röd färg'] } },
-  { sku: PFX + 'forstaklass', typ: 'NON_CONSUMABLE', usd: 4.99, loc: { 'en-US': ['First Class', 'Double ticket income forever'], sv: ['Första klass', 'Dubbla biljettintäkter för alltid'] } },
-  { sku: PFX + 'nattflyg', typ: 'NON_CONSUMABLE', usd: 5.99, loc: { 'en-US': ['Night Flights', 'Earn for 24 hours while away'], sv: ['Nattflyg', 'Tjäna i 24 timmar medan du är borta'] } },
-  { sku: PFX + 'fargpaket', typ: 'NON_CONSUMABLE', usd: 1.99, loc: { 'en-US': ['Livery Pack', 'Midnight, Cherry pink, Copper'], sv: ['Färgpaketet', 'Midnatt, Körsbärsrosa, Koppar'] } },   // p7, 22 dec
-  { sku: PFX + 'biljettbunt', typ: 'CONSUMABLE', usd: 9.99, loc: { 'en-US': ['Ticket Bundle', '5,000 tickets'], sv: ['Biljettbunten', '5 000 biljetter'] } },
-  { sku: PFX + 'helabolaget', typ: 'NON_CONSUMABLE', usd: 24.99, loc: { 'en-US': ['The Whole Airline', 'First Class, Night Flights and more'], sv: ['Hela flygbolaget', 'Första klass, Nattflyg med mera'] } },
+  { sku: PFX + 'startkista', typ: 'NON_CONSUMABLE', usd: 0.99, loc: { 'en-US': ["Captain's Starter Chest", "100 pearls, a golden bell and Folke"], sv: ["Kaptenens startkista", "100 pärlor, en guldklocka och Folke"] } },
+  { sku: PFX + 'berit', typ: 'NON_CONSUMABLE', usd: 4.99, loc: { 'en-US': ["Pilot Berit", "Collects coins and earns for 10 hours"], sv: ["Lotsen Berit", "Hämtar mynten och tjänar i 10 timmar"] } },
+  { sku: PFX + 'tropik', typ: 'NON_CONSUMABLE', usd: 6.99, loc: { 'en-US': ["Tropical Pack", "Tiki bar, palm pool and 12 decorations"], sv: ["Tropikpaketet", "Tikibar, palmpool och 12 dekorationer"] } },
+  { sku: PFX + 'alltombord', typ: 'NON_CONSUMABLE', usd: 9.99, loc: { 'en-US': ["All Aboard", "Berit, Tropical Pack, colours, 300 pearls"], sv: ["Allt ombord", "Berit, Tropikpaketet, färger och 300 pärlor"] } },
+  { sku: PFX + 'parlpase', typ: 'CONSUMABLE', usd: 2.99, loc: { 'en-US': ["Pearl Pouch", "170 pearls"], sv: ["Pärlpåse", "170 pärlor"] } },
+  { sku: PFX + 'parlskatt', typ: 'CONSUMABLE', usd: 19.99, loc: { 'en-US': ["Pearl Treasure", "1,300 pearls"], sv: ["Pärlskatt", "1 300 pärlor"] } },
 ];
 // övriga språk: app/iap-<ASC-språk>.json { "<nyckel>": [namn, beskrivning] } (skrivs av spelsessionen med översättningarna)
 const IAPDIR = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'app');
