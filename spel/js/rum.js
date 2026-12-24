@@ -56,7 +56,7 @@ const RUM = {
     P.rect(9, 20, 4, 1, W); P.px(10, 19, R[1]); P.px(11, 19, GR[1]); ljus(P, 14, 18); P.rect(17, 19, 2, 2, HV[0]); P.rect(34, 20, 4, 1, W); P.px(35, 19, F.gul[1]); P.px(36, 19, R[1]); ljus(P, 39, 18); P.rect(42, 19, 1, 2, R[2]);
     if(u > 0) taklampa(P, 48, 4); if(u > 1){ rund(P, 47, 14, 7, 3, G); P.ellips(50, 13, 2, 1, S[0]); } if(u > 2) krona(P, 28); if(u > 3){ for(const [x, w] of [[9, 11], [34, 10]]) P.rect(x, 23, w, 1, G[1]); } } },
   solstolar: { ute: 1, v: [0xfff0cc, 0xffdca8, 0xf4c088], g: T, r(P, u){
-    boll(P, 46, 7, 4, 4, F.gul); P.rect(38, 15, 14, 1, W); P.rect(42, 17, 7, 1, F.gul[0]);
+    boll(P, 46, 7, 4, 4, F.gul);
     const ss = (x, r) => { for(let i = 0; i < 7; i++){ P.rect(x + i, 18 + i, 3, 1, i % 2 ? W : r[1]); P.px(x + i, 18 + i, r[0]); } for(let i = 0; i < 11; i++) P.rect(x + 7 + i, 25, 1, 2, i % 4 < 2 ? r[1] : W); P.rect(x + 7, 27, 11, 1, T[2]); P.rect(x + 1, 17, 3, 1, W); P.linje(x + 5, 27, x + 3, 30, T[1]); P.linje(x + 7, 27, x + 8, 30, T[2]); P.rect(x + 16, 28, 1, 3, T[2]); };
     ss(1, B); ss(22, R); parasoll(P, 20, 5, 12); if(u > 0){ P.rect(41, 24, 7, 1, T[0]); P.rect(44, 25, 1, 6, T[2]); P.rect(42, 30, 5, 1, T[1]); P.rect(43, 20, 3, 4, 0xf0a040); P.rect(43, 20, 1, 4, 0xffd090); P.linje(45, 19, 47, 17, R[1]); } if(u > 1){ rund(P, 48, 25, 7, 6, HV); P.rect(48, 24, 7, 2, V[0]); P.rect(50, 23, 3, 1, V[2]); } if(u > 2){ P.rect(3, 12, 50, 1, T[3]); for(let i = 0; i < 9; i++){ P.px(4 + i * 6, 13, [G, R, HV][i % 3][1]); P.px(4 + i * 6, 14, F.gul[0]); } } if(u > 3) palm(P, 51, 11); } },
   lekrum: { v: [0xe4f6e6, 0xc4e8d0, 0x90c4a4], g: G, t: 'moln', r(P, u){
