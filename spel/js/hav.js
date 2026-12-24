@@ -72,7 +72,11 @@ export const HAND = {
   flygfisk: (l) => bild('flygfisk' + l, 34, 24, (P) => { for(const [x, y, r] of [[8, 14, H.hav], [19, 7, G], [26, 16, R]]){ const o = l ? -1 : 1; P.ellips(x, y + o, 4, 2, r[1]); P.rect(x - 3, y - 2 + o, 5, 1, r[0]); P.rect(x - 2, y + 2 + o, 5, 1, V[0]); P.linje(x, y - 1 + o, x - 4, y - 6 + o, V[0]); P.linje(x + 1, y - 1 + o, x - 3, y - 6 + o, r[0]); P.px(x + 3, y + o, F.kontur); P.rect(x - 7, y - 2 + o, 2, 2, r[2]); P.rect(x - 7, y + 1 + o, 2, 2, r[2]); } }),
 };
 // sjökortets öar: strand, bränning och grönska i hamnens ton. Låsta öar ligger i dis.
-export const karto = (id, ton, oppen) => bild(`karto:${id}:${oppen}`, 34, 24, (P) => {
+export const karto = (id, ton, oppen, liten) => bild(`karto:${id}:${oppen}:${!!liten}`, 34, 24, (P) => {
+  if(liten){   // låga telefoner: en mindre ö så att de inte går in i varandra
+    if(!oppen){ P.ellips(17, 14, 10, 4, 0xc4dcdc); P.ellips(16, 13, 9, 3, 0xeaf4f0); return; }
+    const k = TON[ton].k, sa = ton === 'is' ? [W, 0xe4f0f6] : F.sand; P.ellips(17, 15, 10, 4, W); P.ellips(17, 15, 9, 3, sa[1]); P.ellips(17, 14, 9, 3, sa[0]); P.ellips(17, 13, 7, 2, k[1]); P.ellips(15, 12, 4, 1, k[0]); return;
+  }
   const k = TON[ton].k, sa = ton === 'is' ? [W, 0xe4f0f6, 0xb8d0e0] : F.sand, s = (q) => Math.round(1.6 * Math.sin(q + id.length));
   if(!oppen){ for(const [x, y, a, b] of [[10, 15, 9, 5], [21, 12, 10, 6], [24, 17, 8, 4], [14, 9, 7, 4]]) P.ellips(x, y, a, b, 0xc4dcdc); for(const [x, y, a, b] of [[10, 13, 8, 4], [20, 11, 9, 5], [24, 15, 7, 3], [14, 8, 6, 3]]) P.ellips(x, y, a, b, 0xeaf4f0); return; }
   P.ellips(17, 14, 16, 8, 0x9fe0d8); P.ellips(17, 14, 14, 7, W); P.ellips(17, 14, 13, 6, sa[2]); P.ellips(17, 13, 13, 6, sa[0]); P.ellips(16 + s(1), 12, 10, 4, k[2]); P.ellips(15 + s(1), 11, 9, 4, k[1]); P.ellips(12 + s(1), 9, 5, 1, k[0]);
