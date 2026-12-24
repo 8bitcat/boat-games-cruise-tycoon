@@ -333,7 +333,7 @@ export default {
  "170 pearls.": "170 inci.",
  "Pearl Treasure": "İnci Hazinesi",
  "1,300 pearls.": "1.300 inci.",
- "Best value": "En avantajlı",
+ "Most pearls": "En çok inci",
  "Land ahoy! Saltbullen has moored in {0} and the guests have written their reviews.": "Kara göründü! Saltbullen limana yanaştı: {0}. Misafirler yorumlarını yazdı.",
  "{0} is standing on the quay and has a very special wish.": "{0} rıhtımda bekliyor ve çok özel bir dileği var.",
  "Tross has found a message in a bottle on deck. It is waiting for you.": "Tross güvertede, şişenin içinde bir mesaj buldu. Seni bekliyor.",

@@ -333,7 +333,7 @@ export default {
  "170 pearls.": "170 parels.",
  "Pearl Treasure": "Parelschat",
  "1,300 pearls.": "1.300 parels.",
- "Best value": "Beste koop",
+ "Most pearls": "Meeste parels",
  "Land ahoy! Saltbullen has moored in {0} and the guests have written their reviews.": "Land in zicht! De Saltbullen heeft aangemeerd bij {0} en de gasten hebben hun recensies geschreven.",
  "{0} is standing on the quay and has a very special wish.": "{0} staat op de kade en heeft een heel bijzondere wens.",
  "Tross has found a message in a bottle on deck. It is waiting for you.": "Tross heeft flessenpost gevonden op het dek. Die wacht op jou.",

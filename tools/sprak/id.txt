@@ -331,7 +331,7 @@
 331|170 mutiara.
 332|Harta Mutiara
 333|1.300 mutiara.
-334|Paling hemat
+334|Mutiara terbanyak
 335|Daratan terlihat! Saltbullen sudah berlabuh di {0} dan para tamu sudah menulis ulasan.
 336|{0} berdiri di dermaga dan punya keinginan yang sangat istimewa.
 337|Tross menemukan pesan dalam botol di dek. Pesan itu menunggumu.

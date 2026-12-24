@@ -331,7 +331,7 @@
 331|170 pereł.
 332|Perłowy skarb
 333|1300 pereł.
-334|Najlepsza cena
+334|Najwięcej pereł
 335|Ziemia na horyzoncie! Saltbullen cumuje w porcie {0}, a goście napisali już swoje opinie.
 336|{0} czeka na nabrzeżu i ma wyjątkowe życzenie.
 337|Tross znalazł na pokładzie list w butelce. Czeka na ciebie.

@@ -331,7 +331,7 @@
 331|170 inci.
 332|İnci Hazinesi
 333|1.300 inci.
-334|En avantajlı
+334|En çok inci
 335|Kara göründü! Saltbullen limana yanaştı: {0}. Misafirler yorumlarını yazdı.
 336|{0} rıhtımda bekliyor ve çok özel bir dileği var.
 337|Tross güvertede, şişenin içinde bir mesaj buldu. Seni bekliyor.

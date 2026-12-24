@@ -331,7 +331,7 @@
 331|170 parels.
 332|Parelschat
 333|1.300 parels.
-334|Beste koop
+334|Meeste parels
 335|Land in zicht! De Saltbullen heeft aangemeerd bij {0} en de gasten hebben hun recensies geschreven.
 336|{0} staat op de kade en heeft een heel bijzondere wens.
 337|Tross heeft flessenpost gevonden op het dek. Die wacht op jou.

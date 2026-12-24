@@ -223,7 +223,7 @@
 223|Theater
 224|Eisbar
 225|Aquarium
-226|Wasserrutsche
+226|Rutsche
 227|Kunstgalerie
 228|Sternwarte
 229|Ballsaal
@@ -331,7 +331,7 @@
 331|170 Perlen.
 332|Perlenschatz
 333|1.300 Perlen.
-334|Bester Preis
+334|Meiste Perlen
 335|Land in Sicht! Die Saltbullen hat in {0} angelegt und die Gäste haben ihre Bewertungen geschrieben.
 336|{0} steht am Kai und hat einen ganz besonderen Wunsch.
 337|Tross hat an Deck eine Flaschenpost gefunden. Sie wartet auf dich.

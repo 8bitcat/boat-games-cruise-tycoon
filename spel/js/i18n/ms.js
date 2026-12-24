@@ -333,7 +333,7 @@ export default {
  "170 pearls.": "170 mutiara.",
  "Pearl Treasure": "Harta Mutiara",
  "1,300 pearls.": "1,300 mutiara.",
- "Best value": "Paling berbaloi",
+ "Most pearls": "Mutiara terbanyak",
  "Land ahoy! Saltbullen has moored in {0} and the guests have written their reviews.": "Daratan di hadapan! Saltbullen sudah berlabuh di {0} dan para tetamu sudah menulis ulasan.",
  "{0} is standing on the quay and has a very special wish.": "{0} sedang berdiri di dermaga dan ada hajat yang sangat istimewa.",
  "Tross has found a message in a bottle on deck. It is waiting for you.": "Tross terjumpa pesanan dalam botol di dek. Ia sedang menunggu awak.",

@@ -333,7 +333,7 @@ export default {
  "170 pearls.": "170 helmeä.",
  "Pearl Treasure": "Helmiaarre",
  "1,300 pearls.": "1 300 helmeä.",
- "Best value": "Paras hinta",
+ "Most pearls": "Eniten helmiä",
  "Land ahoy! Saltbullen has moored in {0} and the guests have written their reviews.": "Maata näkyvissä! {0} on saavutettu, Saltbullen on laiturissa ja vieraat ovat kirjoittaneet arvionsa.",
  "{0} is standing on the quay and has a very special wish.": "{0} seisoo laiturilla ja esittää aivan erityisen toiveen.",
  "Tross has found a message in a bottle on deck. It is waiting for you.": "Tross on löytänyt kannelta pullopostin. Se odottaa sinua.",

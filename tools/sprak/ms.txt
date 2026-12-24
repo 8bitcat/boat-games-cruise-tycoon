@@ -331,7 +331,7 @@
 331|170 mutiara.
 332|Harta Mutiara
 333|1,300 mutiara.
-334|Paling berbaloi
+334|Mutiara terbanyak
 335|Daratan di hadapan! Saltbullen sudah berlabuh di {0} dan para tetamu sudah menulis ulasan.
 336|{0} sedang berdiri di dermaga dan ada hajat yang sangat istimewa.
 337|Tross terjumpa pesanan dalam botol di dek. Ia sedang menunggu awak.

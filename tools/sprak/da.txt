@@ -331,7 +331,7 @@
 331|170 perler.
 332|Perleskat
 333|1.300 perler.
-334|Bedste værdi
+334|Flest perler
 335|Land i sigte! Saltbullen har lagt til ved {0}, og gæsterne har skrevet deres anmeldelser.
 336|{0} står på kajen og har et helt særligt ønske.
 337|Tross har fundet en flaskepost på dækket. Den venter på dig.

@@ -331,7 +331,7 @@
 331|170 pérolas.
 332|Tesouro de pérolas
 333|1.300 pérolas.
-334|Melhor oferta
+334|Mais pérolas
 335|Terra à vista! O Saltbullen atracou em {0} e os hóspedes escreveram suas avaliações.
 336|{0} espera no cais e tem um desejo muito especial.
 337|Tross achou uma mensagem na garrafa no convés. Ela está esperando você.

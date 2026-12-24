@@ -19,7 +19,7 @@ export const PRODUKTER = {
   tropik: { usd: '$6.99', kr: 79, once: true, ikon: 't_palm', namn: ['Tropical Pack', 'Tropikpaketet'],
     text: ['A tiki bar, a palm pool and twelve tropical decorations.', 'Tikibar, palmpool och tolv tropiska dekorationer.'] },
   parlpase: { usd: '$2.99', kr: 29, ikon: 'parlpase', namn: ['Pearl Pouch', 'Pärlpåse'], text: ['170 pearls.', '170 pärlor.'] },
-  parlskatt: { usd: '$19.99', kr: 249, ikon: 'parlskatt', namn: ['Pearl Treasure', 'Pärlskatt'], text: ['1,300 pearls.', '1 300 pärlor.'], marke: ['Best value', 'Bäst värde'] },
+  parlskatt: { usd: '$19.99', kr: 249, ikon: 'parlskatt', namn: ['Pearl Treasure', 'Pärlskatt'], text: ['1,300 pearls.', '1 300 pärlor.'], marke: ['Most pearls', 'Flest pärlor'] },
 };
 const FORLED = BUNDLE + '.';
 const LATSAS = Q.has('testkop');

@@ -333,7 +333,7 @@ export default {
  "170 pearls.": "170 pereł.",
  "Pearl Treasure": "Perłowy skarb",
  "1,300 pearls.": "1300 pereł.",
- "Best value": "Najlepsza cena",
+ "Most pearls": "Najwięcej pereł",
  "Land ahoy! Saltbullen has moored in {0} and the guests have written their reviews.": "Ziemia na horyzoncie! Saltbullen cumuje w porcie {0}, a goście napisali już swoje opinie.",
  "{0} is standing on the quay and has a very special wish.": "{0} czeka na nabrzeżu i ma wyjątkowe życzenie.",
  "Tross has found a message in a bottle on deck. It is waiting for you.": "Tross znalazł na pokładzie list w butelce. Czeka na ciebie.",

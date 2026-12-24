@@ -331,7 +331,7 @@
 331|170 perle.
 332|Tesoro di perle
 333|1.300 perle.
-334|Miglior prezzo
+334|Più perle
 335|Terra in vista! La Saltbullen è approdata a {0} e gli ospiti hanno scritto le loro recensioni.
 336|{0} aspetta sul molo e ha un desiderio molto speciale.
 337|Tross ha trovato sul ponte un messaggio in bottiglia. Ti sta aspettando.

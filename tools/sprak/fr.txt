@@ -331,7 +331,7 @@
 331|170 perles.
 332|Trésor de perles
 333|1 300 perles.
-334|Meilleur prix
+334|Le plus de perles
 335|Terre en vue ! Le Saltbullen a fait escale à {0} et les passagers ont écrit leurs avis.
 336|{0} attend sur le quai avec un souhait très spécial.
 337|Tross a trouvé une bouteille à la mer sur le pont. Elle t'attend.

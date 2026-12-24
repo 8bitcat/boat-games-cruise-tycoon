@@ -333,7 +333,7 @@ export default {
  "170 pearls.": "170 perler.",
  "Pearl Treasure": "Perleskatt",
  "1,300 pearls.": "1 300 perler.",
- "Best value": "Best verdi",
+ "Most pearls": "Flest perler",
  "Land ahoy! Saltbullen has moored in {0} and the guests have written their reviews.": "Land i sikte! Saltbullen har lagt til ved {0}, og gjestene har skrevet anmeldelsene sine.",
  "{0} is standing on the quay and has a very special wish.": "{0} står på kaia og har et helt spesielt ønske.",
  "Tross has found a message in a bottle on deck. It is waiting for you.": "Tross har funnet en flaskepost på dekk. Den venter på deg.",

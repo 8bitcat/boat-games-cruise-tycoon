@@ -331,7 +331,7 @@
 331|170 helmeä.
 332|Helmiaarre
 333|1 300 helmeä.
-334|Paras hinta
+334|Eniten helmiä
 335|Maata näkyvissä! {0} on saavutettu, Saltbullen on laiturissa ja vieraat ovat kirjoittaneet arvionsa.
 336|{0} seisoo laiturilla ja esittää aivan erityisen toiveen.
 337|Tross on löytänyt kannelta pullopostin. Se odottaa sinua.
