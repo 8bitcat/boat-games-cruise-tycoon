@@ -69,7 +69,7 @@ export function rita(dt, o = {}){
   // himlen i tre platta band
   const h1 = Math.max(R.TOPP + 70, Math.round(hor * .42)), h2 = Math.round(hor * .74); R.rect(0, 0, R.W, h1, T0.h[0]); R.rect(0, h1, R.W, h2 - h1, T0.h[1]); R.rect(0, h2, R.W, hor - h2 + 1, T0.h[2]);
   for(let x = 0; x < R.W; x += 4){ R.rect(x, h1 - 1, 2, 1, T0.h[1]); R.rect(x, h2 - 1, 2, 1, T0.h[2]); }
-  if(T0.natt){ for(let i = 0; i < 40; i++){ if(Math.sin(t * 1.5 + i * 3) > -.6) R.rect(hash(i, 1) * R.W, hash(i, 2) * hor * .7, 1, 1, i % 5 ? 0xfff8ec : 0xfff0a0); } R.spr(H8.manen(), R.W - 44, R.TOPP + 74); } else if(T0.sol) R.spr(H8.solen(), R.W - 44, R.TOPP + 74);
+  if(T0.natt){ for(let i = 0; i < 40; i++){ if(Math.sin(t * 1.5 + i * 3) > -.6) R.rect(hash(i, 1) * R.W, hash(i, 2) * hor * .7, 1, 1, i % 5 ? 0xfff8ec : 0xfff0a0); } R.spr(H8.manen(), R.W - 48, R.TOPP + 70); } else if(T0.sol) R.spr(H8.solen(), R.W - 48, R.TOPP + 70);
   if(T0.norrsken) for(let x = 0; x < R.W; x += 3){ const y = R.TOPP + 86 + Math.sin(x / 20 + t * .6) * 12 + Math.sin(x / 9 - t) * 4; R.alfa(.55, () => { R.rect(x, y, 3, 14, 0x7ce0a8); R.rect(x, y + 14, 3, 10, 0x4ca89c); }); }
   for(let i = 0; i < 4; i++){ const v = (i % 2 ? .5 : .3) * (res ? 5 : 1.6), x = R.W + 30 - ((varp * v * .12 + t * 1.2 + i * 73) % (R.W + 90)); if(!T0.natt || i < 2) R.alfa(T0.natt ? .35 : 1, () => R.spr(H8.moln(i), x, R.TOPP + 66 + (i * 37) % 90)); }
   // hamnen vid horisonten glider in och ut
@@ -78,10 +78,11 @@ export function rita(dt, o = {}){
   // havet bakom
   R.rect(0, hor, R.W, wy - hor + 4, T0.hav[1]); R.rect(0, hor, R.W, 1, T0.hav[0]);
   for(let i = 0; i < 26; i++){ const y = hor + 3 + (i * 7) % Math.max(8, wy - hor), x = ((hash(i, 3) * 400 - varp * (.3 + i % 3 * .1)) % (R.W + 20) + R.W + 20) % (R.W + 20) - 10; R.rect(x, y, 4 + i % 4, 1, i % 3 ? T0.hav[0] : T0.hav[2]); }
+  if(T0.sol || T0.natt) for(let y = hor + 2, i = 0; y < wy - 1; y += 3, i++){ const b = 4 + i * 2 + Math.round(Math.sin(t * 2 + i * 1.7) * 2); R.rect(R.W - 31 - b / 2, y, b, 1, T0.natt ? 0xf6ecd0 : 0xfff4c0); }
   for(let i = 0; i < 3; i++){ const x = ((t * (9 + i * 3) + i * 90) % (R.W + 60)) - 20; R.spr(H8.mas(Math.floor(t * 4 + i) % 2), x, R.TOPP + 92 + i * 17 + Math.sin(t + i * 2) * 5); }
   fartyg(t, dt, o);
-  // havet framför
-  const y0 = wy + E.gunga; R.rect(0, wy, R.W, R.HJ - wy, T0.hav[2]); R.rect(0, wy + 20, R.W, R.HJ, T0.hav[3]);
+  // havet framför: skum vid skrovet, tre djup och vågkammar
+  const y0 = wy + E.gunga; R.rect(0, wy, R.W, R.HJ - wy, T0.hav[2]); R.rect(0, wy + 20, R.W, R.HJ, T0.hav[3]); for(const [yv, k, c, f] of [[wy + 9, 14, T0.hav[1], .9], [wy + 20, 18, T0.hav[2], -.6], [wy + 34, 22, T0.hav[2], .5]]) for(let x = -k; x < R.W + k; x += k){ const u = Math.round(((x - t * 6 * f - varp * .5) % (R.W + k * 2) + R.W + k * 2) % (R.W + k * 2)) - k; R.rect(u, yv, k * .4, 1, c); R.rect(u + k * .4, yv - 1, k * .3, 1, c); }
   for(let x = -6; x < R.W; x += 6){ const f = Math.round(Math.sin(x * .3 + t * 2.4 + varp * .1)); R.rect(x, wy - 1 + f, 6, 2, T0.hav[1]); R.rect(x + 1, wy - 1 + f, 3, 1, F.vitt[0]); }
   if(res){ for(let i = 0; i < 9; i++){ const x = ox + 182 - ((varp * 1.4 + i * 21) % 190); R.rect(x, wy + 1 + (i % 3) * 2, 8 - i % 4, 1, F.vitt[0]); } for(let i = 0; i < 4; i++) R.rect(ox + 178 + i * 3 + Math.sin(t * 9 + i), y0 - 4 + i * 2, 4, 2, F.vitt[0]); }
   for(let i = 0; i < 20; i++){ const y = wy + 5 + (i * 11) % 60, x = ((hash(i, 8) * 400 - varp * (.8 + i % 3 * .3)) % (R.W + 20) + R.W + 20) % (R.W + 20) - 10; R.rect(x, y, 5 + i % 5, 1, y < wy + 20 ? T0.hav[1] : T0.hav[2]); }
@@ -114,7 +115,7 @@ function fartyg(t, dt, o){
 }
 function rum(i, x, y, t, o){
   const r = S.rum[i]; if(y < R.TOPP + 6) { /* bakom räknarna */ }
-  if(!r){ R.spr(tomPlats(), x, y); const m = o.kanBygga; const p = m && Math.floor(t * 2) % 2; R.rect(x + 19, y + 7, 18, 20, 0x4c2c1c); R.rect(x + 20, y + 8, 16, 18, m ? (p ? 0xa8d65a : 0x86c04a) : 0xc98e52); R.spr(ikon('plus'), x + 19, y + 8); o.hit?.('rum:' + i, x, y, RB, RH); return; }
+  if(!r){ R.spr(tomPlats(), x, y); const m = o.kanBygga; const p = m && Math.floor(t * 2) % 2; R.platta(x + 17, y + 6, 22, 22, p ? R.FARG.gul : R.FARG.papper); R.spr(ikon('plus'), x + 19, y + 8); o.hit?.('rum:' + i, x, y, RB, RH); return; }
   R.spr(rumBild(r.t, r.n, r.t in S.stil && S.ager.tropik), x, y);
   if(r.d){ const v = VAGG.has(r.d); R.spr(dekorIkon(r.d), x + (v ? 37 : 39), y + (v ? 1 : 15)); }
   liv(r.t, x, y, t);
@@ -122,7 +123,7 @@ function rum(i, x, y, t, o){
   if(E.nytt[i]){ const n = E.nytt[i]; if(n > .7) R.spr(FA.stallning(), x + 4, y - 4), R.spr(FA.stallning(), x + 38, y - 4); if(Math.random() < .3) gnista(x + rnd(4, 50), y + rnd(4, 30), 2, [0xfff8ec, 0xe8b878, 0xfff0a0], 22); }
   if(E.pop[i]) { R.g.strokeStyle = '#fff0a0'; R.g.lineWidth = 1; R.rect(x, y, RB, 1, 0xfff0a0); R.rect(x, y + RH - 1, RB, 1, 0xfff0a0); R.rect(x, y, 1, RH, 0xfff0a0); R.rect(x + RB - 1, y, 1, RH, 0xfff0a0); }
   // nivåskylten
-  const s = String(r.n), w = r.n > 9 ? 12 : 8; R.rect(x + 1, y + 1, w, 8, r.n >= 20 ? 0xb87a28 : 0x4c2c1c); R.txt(s, x + 1 + w / 2, y + 7.2, { s: 6, c: 0xfff0a0, a: 'm' });
+  const s = String(r.n), w = r.n > 9 ? 12 : 8; const gu = r.n >= 20; R.rect(x + 2, y + 1, w, 9, gu ? 0x7c4a1c : 0x3c2218); R.rect(x + 1, y + 2, w + 2, 7, gu ? 0x7c4a1c : 0x3c2218); R.rect(x + 2, y + 2, w, 7, gu ? 0xc88830 : 0x6c4028); R.rect(x + 2, y + 2, w, 1, gu ? 0xf0b541 : 0x94603c); R.txt(s, x + 2 + w / 2, y + 7.7, { s: 6, c: 0xfff0a0, a: 'm' });
   if(o.markera === i){ const c = Math.floor(t * 4) % 2 ? 0xfff0a0 : 0xffffff; R.rect(x - 1, y - 1, RB + 2, 2, c); R.rect(x - 1, y + RH - 1, RB + 2, 2, c); R.rect(x - 1, y, 2, RH, c); R.rect(x + RB - 1, y, 2, RH, c); }
   o.hit?.('rum:' + i, x, y, RB, RH);
 }
@@ -130,7 +131,7 @@ const klarHamta = (r) => r.k >= Math.max(2, rumInk(r) / 60 * 10);
 export const harMynt = (i) => { const r = S.rum[i]; return !!r && klarHamta(r); };
 function bubblor(i, t, o){
   const r = S.rum[i]; if(!r) return; const p = plats(i), on = V.onsk.find((q) => q.plats === i); if(p.y > wy) return;
-  if(klarHamta(r) && !o.utanMynt){ const y = p.y + 5 + Math.round(Math.sin(t * 3 + i) * 1.4), full = r.k >= rumInk(r) / 60 * B.KASSA_TAK * .98; R.spr(FA.bubbla(false), p.x + (on ? 2 : 16), y); R.spr(ikon('mynt'), p.x + (on ? 5 : 19), y + 1); if(full && Math.floor(t * 2) % 2) R.rect(p.x + (on ? 20 : 34), y + 1, 3, 3, 0xd9573f); }
+  if(klarHamta(r) && !o.utanMynt){ const y = p.y + 5 + Math.round(Math.sin(t * 3 + i) * 1.4), full = r.k >= rumInk(r) / 60 * B.KASSA_TAK * .98; const bx = p.x + (on ? 6 : 19); R.spr(FA.myntbubbla(), bx, y + 2); if(full){ const k = Math.floor(t * 2) % 2; R.rect(bx + 13, y, 6, 8, 0x7c2226); R.rect(bx + 12, y + 1, 8, 6, 0x7c2226); R.rect(bx + 13, y + 1, 6, 6, k ? 0xf07058 : 0xd9573f); R.rect(bx + 15, y + 2, 2, 2, 0xfff8ec); R.rect(bx + 15, y + 5, 2, 1, 0xfff8ec); } }
   if(on){ const y = p.y - 2 + Math.round(Math.sin(t * 3.4 + i * 2) * 1.2); R.spr(FA.bubbla(true), p.x + 28, y); R.spr(rumIkon(on.t), p.x + 31, y); R.rect(p.x + 32, y + 18, 16, 2, 0xd8c8ac); R.rect(p.x + 32, y + 18, Math.round(16 * on.kvar / B.ONSKAN.tid), 2, on.kvar < 10 ? 0xd9573f : 0x67a63e); o.hit?.('onsk:' + on.id, p.x + 27, y - 1, 26, 26, { onsk: on.id }); }
 }
 function gasterna(d, y, t){
@@ -154,6 +155,7 @@ function liv(typ, x, y, t){
 function kajen(t, o){
   const dy = Math.round((1 - E.kaj) * 150), y = wy + 9 + dy; R.spr(FA.kaj(), Math.floor((R.W - 240) / 2), y); R.spr(FA.pollare(), ox + 92, y - 5); R.spr(FA.pollare(), ox + 178, y - 5);
   if(E.kaj > .9){ R.rect(ox + 97, y - 14, 1, 10, 0xc8a062); R.spr(FA.landgang(), ox + 30, wy - 11 + E.gunga); }
+  for(const [n, x] of [[1, 4], [2, 78], [3, 162], [0, 190]]) if(ox + x < R.W) R.spr(FA.kajsak(n), ox + x, y - 28);
   for(const q of E.ko) if(!(q.v > 0)){ const p = Math.max(0, Math.min(1, (ox + 74 - q.x) / 42)); R.spr(FI.gastBild(q.n, Math.floor(q.f) % 4, q.l === 'in' ? -1 : 1), q.x, y - 21 - Math.round(p * 15)); }
   const dx = ox + 118; if(E.visaKo){ R.spr(FI.npc('majvor', o.vinkar && Math.floor(t * 3) % 2 ? 6 : 4, -1), dx + 10, y - 25); R.spr(FA.disken(), dx, y - 25 + (E.disk > 0 && Math.floor(E.disk * 20) % 2 ? 1 : 0));
     if(o.vantar) for(let i = 0; i < 3; i++) R.spr(FI.gastBild(i, i === 1 && Math.floor(t * 2) % 3 === 0 ? 6 : 4, 1), dx - 22 - i * 17, y - 21); o.hit?.('disk', dx - 2, y - 28, 44, 38); }

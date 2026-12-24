@@ -12,7 +12,8 @@ export const TON = {
 };
 export const HB = 220, HO = 150;
 // ett litet hus: fot vid y, tak med tegelrader, skorsten, fönster med luckor
-const hus = (P, x, y, i, ton) => {
+const HX = [], hus = (P, x, y, i, ton) => {
+  HX.push(x); P.rect(x, y + 1, 12 + i % 3 * 2, 4, S[2]); P.rect(x, y + 1, 12 + i % 3 * 2, 1, S[1]);
   const natt = TON[ton].natt, w = 12 + i % 3 * 2, h = 10 + i % 2 * 5, v = [V, H.rosa, F.gul, F.papper, H.hav, H.mint][i % 6], t = ton === 'is' ? [W, 0xe4f0f6, 0xb8d0e0] : [F.tak, F.skiffer, F.tra][i % 3], q = natt ? v.map((c) => mix(c, 0x3c3464, .38)) : v, tk = natt ? t.map((c) => mix(c, 0x3c3464, .35)) : t;
   P.rect(x + w - 5, y - h - 8, 3, 6, tk[2]); P.rect(x + w - 5, y - h - 8, 3, 1, V[1]);
   P.rect(x, y - h, w, h + 2, q[1]); P.rect(x, y - h, 2, h + 2, q[0]); P.rect(x + w - 2, y - h, 2, h + 2, q[2]); P.rect(x, y - h, w, 1, q[2]);
@@ -46,15 +47,16 @@ const SARSKILT = {
 export const hamnBild = (id, ton) => bild('hamn:' + id, HB, HO, (P) => {
   const q = TON[ton], k = q.k, fr = hash(id.length, id.charCodeAt(1), 5) * 6, hojd = ton === 'is' || ton === 'norr' ? 1.1 : 1, sn = ton === 'norr' || ton === 'is';
   const pro = (x, a) => Math.round((a ? 74 + 26 * Math.sin(x / 34 + fr) + 12 * Math.sin(x / 13 + fr * 2) : 52 + 30 * Math.cos((x - 40) / 40) + 7 * Math.sin(x / 11 + fr)) * hojd * (x > 90 && x < 140 && !a ? .9 : 1));
+  const fr1 = (x) => 26 * Math.sin(x / 34 + fr) + 12 * Math.sin(x / 13 + fr * 2);
   // bergen: två toner, ljus sida mot vänster
-  for(let x = 0; x < HB; x++){ const h = Math.max(16, pro(x, 1)), up = pro(x + 1, 1) > pro(x - 1, 1); P.rect(x, HO - h, 1, h, mix(k[up ? 1 : 2], q.h[2], .5)); P.rect(x, HO - h, 1, 2, mix(k[0], q.h[2], .45)); P.rect(x, HO - h + 16 + Math.round(5 * Math.sin(x / 7)), 1, h, mix(k[2], q.h[2], .36)); if(sn && h > 74) P.rect(x, HO - h, 1, h - 72 + Math.round(3 * hash(x >> 1, 2)), up ? W : 0xd8e8f4); }
+  for(let x = 0; x < HB; x++){ const h = Math.max(16, pro(x, 1)), up = fr1(x + 4) > fr1(x - 4); P.rect(x, HO - h, 1, h, mix(k[up ? 1 : 2], q.h[2], .5)); P.rect(x, HO - h, 1, 2, mix(k[0], q.h[2], .45)); P.rect(x, HO - h + 16 + Math.round(5 * Math.sin(x / 7)), 1, h, mix(k[2], q.h[2], .36)); if(sn && h > 74) P.rect(x, HO - h, 1, h - 72 + Math.round(3 * hash(x >> 1, 2)), up ? W : 0xd8e8f4); }
   const z = (x) => HO - Math.max(12, pro(x, 0)) + 2;
   // kullen: kant i ljust gräs, terrasser och skuggade dalar
   for(let x = 0; x < HB; x++){ const y = z(x) - 2; P.rect(x, y, 1, HO - y, k[1]); P.rect(x, y, 1, 2 + (hash(x >> 1, 3) > .6 ? 1 : 0), k[0]); const a = y + 16 + Math.round(3 * Math.sin(x / 8 + fr)), b = y + 32 + Math.round(4 * Math.sin(x / 13 + fr * 2)); P.rect(x, a, 1, HO - a, mix(k[1], k[2], .5)); P.rect(x, b, 1, HO - b, k[2]); if(hash(x >> 1, 8) > .5) P.px(x, a - 1, mix(k[1], k[2], .5)); if(hash(x >> 1, 9) > .5) P.px(x, b - 1, k[2]); }
   for(let i = 0; i < 90; i++){ const x = Math.floor(hash(i, 2, fr * 9) * HB), y = z(x) + 4 + Math.floor(hash(i, 4) * 46); P.rect(x, y, 2, 1, k[i % 3 ? 0 : 3]); P.px(x + (i % 2), y - 1, k[i % 3 ? 0 : 3]); if(!sn && ton !== 'dimma' && i % 7 === 0) P.px(x, y - 2, [V[0], F.gul[1], H.rosa[1]][i % 3]); }
   // stranden eller kajkanten längst ner
   const sa = ton === 'tropik' || ton === 'sol' ? F.sand : ton === 'is' ? [W, 0xe4f0f6, 0xb8d0e0, 0x94b8d0] : ton === 'kvall' ? S.slice(1) : S; for(let x = 0; x < HB; x++){ const b = 9 + Math.round(1.5 * Math.sin(x / 9)); P.rect(x, HO - b, 1, b, sa[1]); P.rect(x, HO - b, 1, 1, sa[0]); P.rect(x, HO - 3, 1, 3, sa[2]); if(sa === S && x % 9 === 0) P.rect(x, HO - b + 2, 1, b - 2, sa[2]); }
-  for(const x of [8, 26, 74, 104, 130, 150, 206, 214]) if(hash(x, 9, fr * 7) > .3) trad(P, x, z(x) + 3 + Math.floor(hash(x, 1) * 5), ton);
+  HX.length = 0; SARSKILT[id](P, z); for(const x of [8, 26, 74, 104, 130, 150, 206, 214]) if(hash(x, 9, fr * 7) > .3 && !HX.some((q) => x > q - 9 && x < q + 25)) trad(P, x, z(x) + 3 + Math.floor(hash(x, 1) * 5), ton);
   SARSKILT[id](P, z); for(const x of [16, 52, 108, 142, 198]) buske(P, x, z(x) + 8 + (x % 7), k);
   bat(P, 6, HO - 3, H.hav); bat(P, 196, HO - 2, ton === 'kvall' ? F.lila : R);
 }, false);
@@ -75,4 +77,32 @@ export const karto = (id, ton, oppen) => bild(`karto:${id}:${oppen}`, 34, 24, (P
   if(!oppen){ for(const [x, y, a, b] of [[10, 15, 9, 5], [21, 12, 10, 6], [24, 17, 8, 4], [14, 9, 7, 4]]) P.ellips(x, y, a, b, 0xc4dcdc); for(const [x, y, a, b] of [[10, 13, 8, 4], [20, 11, 9, 5], [24, 15, 7, 3], [14, 8, 6, 3]]) P.ellips(x, y, a, b, 0xeaf4f0); return; }
   P.ellips(17, 14, 16, 8, 0x9fe0d8); P.ellips(17, 14, 14, 7, W); P.ellips(17, 14, 13, 6, sa[2]); P.ellips(17, 13, 13, 6, sa[0]); P.ellips(16 + s(1), 12, 10, 4, k[2]); P.ellips(15 + s(1), 11, 9, 4, k[1]); P.ellips(12 + s(1), 9, 5, 1, k[0]);
   for(const [x, y] of [[8, 11], [24, 13], [22, 9]]){ P.rect(x, y - 1, 3, 2, k[2]); P.rect(x, y - 2, 2, 1, k[0]); } P.px(27, 16, S[1]); P.px(9, 17, S[1]);
+}, false);
+// bakgrunden i menyernas bilder: 'hav' öppet hav, 'dack' relingen och däcket, 'salong' tapet, gardiner och röd matta, 'varv' kajen med kranen
+export const scen = (w, h, slag = 'hav') => bild(`scen:${w}:${h}:${slag}`, w, h, (P) => {
+  if(slag === 'salong'){
+    const g = h - 13; P.rect(0, 0, w, g, 0xf6c4b4); for(let x = 0; x < w; x += 8) P.rect(x, 0, 4, g, 0xf2b4a6); for(let x = 6; x < w; x += 16) for(let y = 6; y < g - 14; y += 12){ P.px(x, y, 0xffe0d0); P.px(x + 8, y + 6, 0xffe0d0); }
+    P.rect(0, g - 12, w, 12, T[1]); P.rect(0, g - 12, w, 1, T[0]); for(let x = 3; x < w; x += 14){ P.rect(x, g - 9, 10, 7, T[2]); P.rect(x + 1, g - 8, 9, 6, T[1]); } P.rect(0, g - 1, w, 1, T[3]);
+    for(let y = g; y < h; y += 4){ P.rect(0, y, w, 4, T[1]); P.rect(0, y, w, 1, T[0]); P.rect(0, y + 3, w, 1, T[2]); } const m = w >> 1; P.rect(m - 34, g + 3, 68, 8, R[1]); P.rect(m - 34, g + 3, 68, 1, R[0]); P.rect(m - 34, g + 10, 68, 1, R[3]); P.rect(m - 32, g + 5, 64, 1, G[1]); P.rect(m - 32, g + 8, 64, 1, G[1]);
+    for(const [x, d] of [[0, 1], [w - 1, -1]]) for(let i = 0; i < 13; i++){ const b = g - 4 - Math.round(i * i * .22); P.rect(x + i * d, 0, 1, b, R[i % 4 === 0 ? 0 : i % 4 === 3 ? 3 : i % 4 === 2 ? 2 : 1]); if(b > 26) P.px(x + i * d, 26, G[1]); } P.rect(0, 0, w, 4, R[1]); P.rect(0, 0, w, 1, R[0]); P.rect(0, 4, w, 1, G[1]); for(let x = 2; x < w; x += 6) P.px(x, 5, G[1]);
+    if(w > 90) for(const x of [24, w - 25]){ P.rect(x - 1, 22, 3, 6, G[1]); P.rect(x - 3, 18, 7, 5, F.gul[0]); P.rect(x - 2, 16, 5, 2, F.gul[1]); }
+    return;
+  }
+  const q = TON.kust, dack = slag === 'dack', hor = dack ? h - Math.min(20, h >> 1) : Math.round(h * (slag === 'varv' ? .72 : .66)); P.rect(0, 0, w, hor, q.h[1]); P.rect(0, 0, w, Math.round(hor * .34), q.h[0]); P.rect(0, Math.round(hor * .76), w, hor, q.h[2]);
+  if(w > 50) boll(P, w - 18, 13, 7, 7, [0xfffce0, 0xffec90, 0xf6d050]);
+  const mo = (x, y) => { for(const [a, b, c, d] of [[0, 2, 8, 3], [7, 0, 6, 5], [14, 2, 7, 3]]) P.ellips(x + a + 1, y + b + 1, c, d, 0xd4ecf0); for(const [a, b, c, d] of [[0, 2, 7, 2], [7, 0, 5, 4], [14, 2, 6, 2]]) P.ellips(x + a, y + b, c, d, W); };
+  if(h > 24){ mo(Math.round(w * .14), Math.round(hor * .3)); if(w > 90) mo(Math.round(w * .55), Math.round(hor * .55)); }
+  P.rect(0, hor, w, h - hor, q.hav[1]); P.rect(0, hor, w, 1, W); P.rect(0, hor + Math.round((h - hor) * .5), w, h, q.hav[2]); for(let i = 0; i < w * (h - hor) / 90; i++){ const y = hor + 3 + Math.floor(hash(i, 2) * (h - hor - 4)), x = Math.floor(hash(i, 7) * w); P.rect(x, y, 4 + i % 4, 1, q.hav[y - hor < (h - hor) / 2 ? 0 : 1]); }
+  if(dack){ const g = h - 8; P.rect(0, g, w, 8, T[1]); P.rect(0, g, w, 1, T[0]); P.rect(0, g + 4, w, 1, T[2]); P.rect(0, h - 1, w, 1, T[2]); for(let x = 9; x < w; x += 21) P.rect(x, g + 1, 1, 3, T[2]); for(let x = 18; x < w; x += 21) P.rect(x, g + 5, 1, 2, T[2]); for(let x = 3; x < w; x += 12){ P.rect(x, g - 11, 2, 11, V[0]); P.rect(x + 1, g - 11, 1, 11, V[2]); } P.rect(0, g - 12, w, 2, T[1]); P.rect(0, g - 12, w, 1, T[0]); P.rect(0, g - 7, w, 1, V[0]); P.rect(0, g - 4, w, 1, V[0]); }
+  if(slag === 'varv'){ const m = w >> 1; for(const d of [0, 1]){ P.rect(m - 3 + d * 5, 10, 2, hor - 10, G[d ? 2 : 1]); } for(let y = 12; y < hor - 4; y += 7){ P.linje(m - 2, y, m + 2, y + 6, G[2]); } P.rect(m - 26, 8, 54, 3, G[1]); P.rect(m - 26, 8, 54, 1, G[0]); P.rect(m - 26, 10, 54, 1, G[2]); P.rect(m - 6, 3, 12, 5, R[1]); P.rect(m - 6, 3, 12, 1, R[0]); P.rect(m - 22, 11, 1, 9, S[3]); P.rect(m - 24, 20, 5, 2, S[2]); P.rect(m + 24, 11, 1, 5, S[3]); P.rect(m + 22, 16, 5, 3, S[2]); P.rect(m - 9, hor - 2, 19, 7, S[1]); P.rect(m - 9, hor - 2, 19, 1, S[0]); P.rect(m - 9, hor + 3, 19, 2, S[2]); }
+}, false);
+// solkransen bakom det man just fått
+export const krans = () => bild('krans', 44, 44, (P) => { P.ellips(21, 21, 19, 19, G[2]); P.ellips(20, 20, 18, 18, G[1]); P.ellips(20, 20, 17, 17, G[0]); for(let y = -16; y <= 16; y++) for(let x = -16; x <= 16; x++) if(x * x + y * y <= 262) P.px(21 + x, 21 + y, Math.floor((Math.atan2(y, x) + Math.PI) / (Math.PI / 8)) % 2 ? 0xfff6d0 : 0xffe494); });
+// sjökortets vatten: grund, djup, rutnät och en ram med gradstreck
+export const kortet = (w, h) => bild(`kortet:${w}:${h}`, w, h, (P) => {
+  P.rect(0, 0, w, h, T[3]); P.rect(1, 1, w - 2, h - 2, F.papper[0]); for(let i = 0; i < w; i += 16) for(const y of [2, h - 4]) P.rect(3 + i, y, 8, 2, S[3]); for(let i = 0; i < h; i += 16) for(const x of [2, w - 4]) P.rect(x, 3 + i, 2, 8, S[3]);
+  P.rect(5, 5, w - 10, h - 10, T[2]); P.rect(6, 6, w - 12, h - 12, 0x7cd0cc); const i0 = 6, w1 = w - 12, h1 = h - 12;
+  for(let y = 0; y < h1; y++) for(let x = 0; x < w1; x++){ const v = Math.sin(x / 23 + 1) + Math.sin(y / 19) + Math.sin((x + y) / 31) + Math.sin((x - y) / 17) * .6; if(v > 1.1) P.px(i0 + x, i0 + y, 0x94dcd4); else if(v < -1.15) P.px(i0 + x, i0 + y, 0x64bcc0); }
+  for(let i = 1; i < 4; i++){ for(let q = 1; q < h1; q += 5) P.rect(Math.round(w * i / 4), i0 + q, 1, 2, 0xa8e4dc); for(let q = 1; q < w1; q += 5) P.rect(i0 + q, Math.round(h * i / 4), 2, 1, 0xa8e4dc); }
+  for(let i = 0; i < w * h / 520; i++){ const x = 10 + Math.floor(hash(i, 3) * (w - 28)), y = 12 + Math.floor(hash(i, 5) * (h - 26)); P.rect(x, y, 3, 1, 0xd0f4ec); P.rect(x + 3, y - 1, 3, 1, 0xd0f4ec); P.rect(x + 6, y, 3, 1, 0xd0f4ec); P.rect(x + 1, y + 1, 7, 1, 0x58b0b8); }
 }, false);
