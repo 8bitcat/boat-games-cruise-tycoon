@@ -41,6 +41,19 @@ SIFFROR = {
 }
 
 
+# Tecken som lästes fel i små storlekar (2026-12-24): 7 som 1, C som O, G som 6, f som F och j utan prick.
+def egna(m):
+    L, R, B, T, s, t = m['L'], m['R'], m['B'], m['T'], m['s'], m['t']
+    c = m['cw']; x = L + 380
+    return {
+        'seven': ([(L, T - t, R, T), (R - s, T - t - 150, R, T - t), (R - s - 115, B, R - 115, T - t - 150 + 40)], None),
+        'C': ([(L + c, T - t, R, T), (L, B + 90, L + s, T - 90), (L + c, B, R, B + t)], None),
+        'G': ([(L + c, T - t, R, T), (L, B + 90, L + s, T - 90), (L + c, B, R, B + t), (R - s, B, R, 330), (L + 250, 330 - t + 20, R, 330)], None),
+        'f': ([(L + c, B, L + c + s, T - 90), (L + c + 70, T - t, x, T), (L, 340, x - 20, 340 + t - 15)], x + L),
+        'j': ([(x - s - 60, B - 20, x - 60, 455), (L, B - 150, x - 60 - 80, B - 150 + t), (x - s - 60, T - 105, x - 60, T)], x),
+    }
+
+
 def rektanglar(m, ritning):
     # som i typsnittets egna siffror: de vågräta linjerna slutar vid hörnrutan, de lodräta går in en bit i dem
     L, R, e = m['L'], m['R'], m['t'] - m['ch']
@@ -86,6 +99,9 @@ def bygg(vikt):
         glyf[namn] = g
         aw, _ = f['hmtx'][namn]
         f['hmtx'][namn] = (aw, g.xMin)
+    for namn, (rekt, aw) in egna(m).items():
+        g = ritaGlyf(rekt); g.recalcBounds(glyf); glyf[namn] = g
+        f['hmtx'][namn] = (aw or f['hmtx'][namn][0], g.xMin)
     # bort med ligaturerna (fi, fl, ff, st) men behåll allt annat
     opt = subset.Options()
     opt.layout_features = ['*']
@@ -103,11 +119,11 @@ def bygg(vikt):
     stil = 'Regular' if vikt == 400 else 'Bold'
     for r in f['name'].names:
         if r.nameID in (1, 16):
-            r.string = 'Pix Gym'
+            r.string = 'Pix Sea'
         elif r.nameID in (2, 17):
             r.string = stil
         elif r.nameID == 4:
-            r.string = 'Pix Gym ' + stil
+            r.string = 'Pix Sea ' + stil
         elif r.nameID == 6:
             r.string = 'PixSea-' + stil
         elif r.nameID == 3:

@@ -1,0 +1,352 @@
+{0} more
+Every harbour, room and class is yours!
+Next: {0}
+Level {0} of {1}
+{0}/min
+New look and +15% at level {0}
+Next level: +{0}/min
+Upgrade
+{0} coins to go · about {1}
+Fully upgraded!
+Decorate
+Move
+Tap where the room should go.
+One thing in the room gives +5%. Choose the one you like best.
+Remove
+Place
+Build
+Rooms
+Shipyard
+Colours
+Every spot is taken. A bigger ship gives more rooms.
+Next cabin with a bigger ship
+{0} to go
+Crew
+Train
+Hire
+{0} is on board!
+Top level
+Sea chart
+Captain's cabin
+Shelf
+Guest
+Voyage
+Friends
+Shop
+Thank you!
+Try it now
+Paint the ship
+Back on deck
+Pearls needed
+Coins needed
+Free pearls: the daily gift, the bottle, the guest of honour, a full souvenir row and every new ship class.
+See the guest of honour
+Your rooms earn it in about {0}.
+Set sail and earn more
+Collect from the rooms
+Salvaged chest: {0} coins
+Moored in {0}!
+Tickets
+Top rating!
+Stars
+Bonus
+Grant more wishes on the way for five stars.
+Collect
+Something new!
+Chart
+Your ship has grown!
+New places for rooms: {0}
+Every room earns more
+{0} pearls
+Build a room
+Full souvenir row!
+{0} pearls, {1} stars and +2% on every room for good.
+See the shelf
+Decoration of the month!
+Place it in a room
+Daily gift
+Day {0} on board
+Day {0}
+Open the gift
+The next gift comes tomorrow.
+A missed day never takes anything away.
+Welcome back!
+The ship earned coins for {0}. That is as long as it manages alone.
+The ship earned coins for {0} while you were away.
+Pilot Berit looks after the ship for 10 hours. This time that would have been {0} coins more.
+Hire Berit
+Offered once · {0} h left
+Buy
+When the ship arrives
+Shall Tross tell you when you reach {0}?
+Yes, please
+Not now
+The way ahead
+Stars: {0}
+Back to the ship
+Sail for more stars
+Paused
+Continue
+Music
+Sounds
+Guide
+Language
+Settings
+Start menu
+More games
+Vibration
+Reminders
+Show the guide again
+Restore purchases
+Rate the game
+Invite a friend
+Privacy
+Support
+Delete my friend data
+Delete friend data
+Your friend code, your friends and your results are deleted from the server. The ship on this phone stays.
+Delete
+Friend data
+Everything is deleted.
+No connection. Try again later.
+More games from 8bitcat
+See
+Add a friend
+Type your friend's code
+The code has six digits.
+No ship has that code.
+That is your own code.
+Your friend list is full.
+Room
+Harbour
+Ship class
+The best trip of my life!
+Someone thought of everything.
+I am never going ashore again.
+Tross slept on my lap all the way.
+Lovely ship and calm seas.
+I will bring my sister next time.
+The coffee was almost as good as mine.
+My hat blew off, but I got it back.
+Nice trip. I missed a few things on board.
+I asked for something, but nobody came.
+Small ship, big heart.
+More rooms and I will come back.
+Berit collects the coins and earns for 10 hours
+Tiki bar, palm pool and 12 decorations
+Three new hull colours
+A golden ship's bell on the bridge
+Folke grants a wish every minute
+The biggest ship of them all. Aunt Majvor is so proud.
+Build the ship
+Painted
+Paint
+You are on your way to {0}.
+See how the voyage went
+A long trip. The ship sails on while you are away.
+Grant wishes on the way for a better rating.
+Set sail
+Hidden in the haze
+{0} of 48 souvenirs
+A full row: +2% on every room
+Today's guest of honour
+A new guest comes on board tomorrow.
+On deck
+It is yours! Place it in a room.
+{0} of {1} voyages this month
+A new decoration every month. The ones you have are yours for good.
+Your code
+Invite
+Friends' ships show up here, with their stars for the day.
+Up to {0} chests or {1} long trips at full speed.
+Salvaged chest
+{0} coins
+More tomorrow
+One-time purchases, no subscriptions.
+The purchase went through, but nothing new arrived. Tap Restore purchases in the shop.
+Waiting
+The purchase is waiting for approval. It arrives by itself when it is approved.
+Not this time
+The purchase did not go through and nothing was charged. Try again in a while.
+This is already yours.
+Purchases are available in the App Store version.
+The App Store did not answer. Try again in a while.
+Your purchases are back on board.
+Everything you have bought is already here.
+Three chests a day. The sea has more tomorrow.
+The guest of honour is happy! Collect in the cabin.
+Something in the water! Tap it for coins.
+A wish! Tap the bubble before it fades.
+Welcome, Captain! I am Aunt Majvor, and Saltbullen is yours now. Tap the desk and let the guests on board.
+The guests pay for their cabin. Tap the coin.
+Now make the cabin nicer. Tap it.
+A better cabin earns more every minute.
+Lovely! Close and get ready to sail.
+At sea the rooms earn twice as much. Pull the whistle!
+Gull Bay is just around the point. Set sail!
+The first full speed is on me. Tap it!
+Coins, stars and a souvenir. All yours!
+There is an empty spot on deck. Tap it.
+A pool, of course! Build it.
+A guest wishes for something. Tap the bubble!
+You are a born captain! Build rooms, sail to new harbours and fill the shelf with souvenirs. I will look after the desk.
+Aunt Majvor chips in with {0} coins.
+Coins gather in the rooms. Tap or swipe to collect, and tap a room to upgrade it.
+Build new rooms, a bigger ship and a new colour here.
+The crew makes the rooms earn more.
+Choose a harbour and set sail. Longer trips give more stars.
+Souvenirs, the guest of honour and your friends are here.
+Fair winds, Captain!
+Take the helm
+Skip
+Menu
+Gift
+Bottle
+Tross found a message in a bottle!
+To {0}
+Full speed
+Cabin
+Set off
+Play
+Coffee corner
+Pool
+Dining room
+Sun deck
+Playroom
+Gift shop
+Fruit bar
+Library
+Cinema
+Gym
+Spa
+Mini golf
+Theatre
+Ice cream bar
+Aquarium
+Water slide
+Art gallery
+Observatory
+Ballroom
+Little ferry
+Island ferry
+Coastal steamer
+Sun ship
+Archipelago cruiser
+Pleasure ship
+Grand cruiser
+Ocean cruiser
+Royal cruiser
+Ocean liner
+Gull Bay
+Beacon Isle
+Coral Cove
+Lemon Harbour
+Misty Isle
+North Skerry
+Palm Sound
+Spice Port
+Ice Fjord
+Lantern City
+Pearl Atoll
+World's End Quay
+Postcard
+Snow globe
+Mug
+Tiny model
+Steward
+Cabins earn more.
+Chef
+Food rooms earn more.
+Lifeguard
+Sun and pool rooms earn more.
+Musician
+Entertainment earns more.
+Host
+Calm rooms and the shop earn more.
+Engineer
+Tickets pay more on arrival.
+Potted plant
+Brass lamp
+Sea painting
+Striped rug
+Bunting
+Flower box
+Grandfather clock
+Golden anchor
+Fish bowl
+Jukebox
+Old globe
+Captain's chair
+Little palm
+Pineapple
+Parrot
+Torch
+Wooden mask
+Coconuts
+Surfboard
+Hibiscus
+Drum
+Flamingo
+Giant shell
+Hammock
+Snow Voyage
+Heart Voyage
+Kite Voyage
+Spring Voyage
+Tulip Voyage
+Beach Voyage
+Sun Voyage
+Melon Voyage
+Harvest Voyage
+Pumpkin Voyage
+Lantern Voyage
+Spruce Voyage
+Funnel red
+Harbour blue
+Sea green
+Sunny yellow
+Dusk violet
+Coral pink
+Night navy
+Grant {0} wishes
+Finish {0} voyages
+Collect coins from rooms {0} times
+Build or upgrade {0} times
+Baroness Plum
+Captain Moss
+Professor Kelp
+Granny Olga
+Little Vera
+Mr Teacup
+Miss Marigold
+Captain's Starter Chest
+100 pearls, a golden ship's bell and purser Folke, who grants a wish every minute.
+All Aboard
+Berit, the Tropical Pack, three hull colours and 300 pearls.
+Pilot Berit
+Collects the coins in every room and earns for 10 hours while you are away, instead of 4.
+Tropical Pack
+A tiki bar, a palm pool and twelve tropical decorations.
+Pearl Pouch
+170 pearls.
+Pearl Treasure
+1,300 pearls.
+Best value
+Land ahoy! Saltbullen has moored in {0} and the guests have written their reviews.
+{0} is standing on the quay and has a very special wish.
+Tross has found a message in a bottle on deck. It is waiting for you.
+Aunt Majvor has put a gift in your cabin.
+The sea is calm today. Where will Saltbullen sail next?
+I am the captain of my own cruise ship in Boat Games: Cruise Tycoon. Come aboard!
+Snowman
+Paper heart
+Kite
+Painted egg
+Tulips
+Beach ball
+Parasol
+Watermelon
+Apple basket
+Pumpkin
+Paper lantern
+Little spruce

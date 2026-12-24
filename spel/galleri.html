@@ -1,0 +1,9 @@
+<!doctype html><meta charset=utf-8><body style="background:#8cc;margin:0"><canvas id=c style="image-rendering:pixelated"></canvas><script src="js/kit.js"></script><script type=module>
+const I=await import('./js/ikon.js'),R=await import('./js/rum.js'),F=await import('./js/figurer.js'),D=await import('./js/data.js');
+const v=new URLSearchParams(location.search).get('v')||'ikon',c=document.getElementById('c');c.width=460;c.height=400;const g=c.getContext('2d'),Z=3;c.style.width=460*Z+'px';let x=2,y=2;
+const put=(b)=>{if(x+b.width>458){x=2;y+=put.h+2}g.drawImage(b,x,y);x+=b.width+2;put.h=b.height};put.h=18;
+if(v==='ikon'){I.alla().forEach(n=>put(I.DEKORLISTA.includes(n)||/^(t_|m\d)/.test(n)?I.dekorIkon(n):I.ikon(n)));x=2;y+=22;for(const h in D.HAMNNAMN)for(let i=0;i<4;i++)put(I.souvenir(h,i));put(I.souvenir('masvik',0,false))}
+if(v==='rum'){const T=Object.keys(D.RUMNAMN);T.forEach(t=>[1,20].forEach(n=>put(R.rumBild(t,n))));put(R.rumBild('pool',10,true));put(R.rumBild('fruktbar',10,true));put(R.tomPlats())}
+if(v==='rum2'){const T=Object.keys(D.RUMNAMN);T.slice(+new URLSearchParams(location.search).get('i')||0).slice(0,8).forEach(t=>[1,5,10,15,20].forEach(n=>put(R.rumBild(t,n))))}
+if(v==='fig'){for(let i=0;i<24;i++)put(F.gastBild(i,4,1));for(const n in F.NPC)put(F.npc(n));for(let i=0;i<7;i++)put(F.gastBild(3,i,1));for(let i=0;i<7;i++)put(F.hedersgast(i));for(let i=0;i<7;i++)put(F.tross(i));put(F.tross(4,-1))}
+document.title='klar'</script>

@@ -1,0 +1,1 @@
+require('./pw.cjs').kor(async(p,b)=>{for(const v of process.argv.slice(2)){await p.goto(b+'/galleri.html?v='+v);await p.waitForFunction(()=>document.title==='klar',null,{timeout:9000}).catch(()=>{});await p.screenshot({path:require('os').tmpdir()+'/cruise-'+v.replace(/\W/g,'_')+'.png'})}},{viewport:{width:1380,height:1200},deviceScaleFactor:1}).catch(e=>console.log(e.message))

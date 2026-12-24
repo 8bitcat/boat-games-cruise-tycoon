@@ -1,0 +1,7 @@
+// spelar guiden som en ny spelare och tar en bild per steg
+const T=require('os').tmpdir(),L=process.argv[2]||'sv',V=(process.argv[3]||'390x844').split('x').map(Number);
+require('./pw.cjs').kor(async(p,b)=>{await p.goto(b+`/index.html?lang=${L}&notch=59,34&testkop=1`);await p.waitForFunction(()=>window.__spel);await p.waitForTimeout(700);
+ const bild=(n)=>p.screenshot({path:`${T}/cg-${n}.png`});const tryck=async(id)=>{const r=await p.evaluate(i=>{const q=__spel.R.HIT.filter(h=>h.id===i||(i.endsWith(':')&&h.id.startsWith(i))).at(-1);return q&&{x:(q.x+q.w/2)*__spel.R.U,y:(q.y+q.h/2)*__spel.R.U}},id);if(!r)return false;await p.mouse.click(r.x,r.y);return true};
+ await bild('00');const t0=Date.now();await tryck('spela');let sist=-1,k=0;for(let i=0;i<260;i++){await p.waitForTimeout(150);const g=await p.evaluate(()=>{const g=__spel.GU();const h=__spel.R.HIT.find(q=>q.guide)||__spel.R.HIT.find(q=>q.id==='guideslut');return g?{i:g.i,m:h?.id}:{klar:__spel.S().guide.klar}});if(g.klar){console.log('guiden klar efter',(Date.now()-t0)/1000,'s');break}if(g.m){if(g.i!==sist){sist=g.i;await p.waitForTimeout(350);await bild(String(g.i+1).padStart(2,'0'));console.log('steg',g.i+1,g.m,((Date.now()-t0)/1000).toFixed(1)+' s')}await tryck(g.m)}}
+ await p.waitForTimeout(1200);await bild('20');console.log(JSON.stringify(await p.evaluate(()=>({m:__spel.S().mynt,stj:__spel.S().stj,rum:__spel.S().rum.map(r=>r&&r.t+r.n),P:__spel.P()?.id,ko:__spel.KO.length,trunk:[...__spel.R.trunk]}))));
+},{viewport:{width:V[0],height:V[1]}}).catch(e=>console.log(e.message));

@@ -33,7 +33,7 @@ export function nyDag(){
   const d = dagNu(); if(S.dag.d === d) return false;
   if(!S.dagar.includes(d)) S.dagar = [...S.dagar.slice(-60), d];
   const typer = Object.keys(GASTUPPDRAG), nr = S.dagar.length;
-  S.dag = { ...S.dag, d, barg: 0, gast: { typ: typer[nr % typer.length], vem: nr % 7, n: 0, tagen: false } };
+  S.dagStj = 0; S.dag = { ...S.dag, d, barg: 0, gast: { typ: typer[nr % typer.length], vem: nr % 7, n: 0, tagen: false } };
   return true;
 }
 
@@ -67,7 +67,7 @@ const fart = () => (paResa() ? 1 : B.KAJFART);
 export function mynt(n, fran){ n = Math.round(n); S.mynt += n; ropa('mynt', { n, fran }); return n; }
 export function parlor(n, fran){ S.parlor += n; ropa('parlor', { n, fran }); return n; }
 function stjarnor(n, fran){
-  const f = S.stj; S.stj += n; ropa('stj', { n, fran });
+  const f = S.stj; S.stj += n; S.dagStj = (S.dagStj || 0) + n; ropa('stj', { n, fran });
   const nya = B.LASUPP.filter((l) => l[2] > f && l[2] <= S.stj); if(nya.length) ropa('upplast', nya);
 }
 const betala = (p) => { if(S.mynt < p) return false; S.mynt -= p; return true; };
