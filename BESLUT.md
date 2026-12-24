@@ -2,6 +2,51 @@
 
 Rekommenderade val som togs utan att fråga. Nyast överst.
 
+## 2026-12-24 – kontrollen före inskick
+
+**Balansen** (balansagenten, `--fron 3`, `node krav.mjs cruisetycoon`):
+`I BALANS: Boat Games: Cruise Tycoon – 19 av 19 mål klaras (mätt 2026-12-24 01:06 UTC)`
+
+**Provköp** (`tools/prov/kop.cjs`): alla sex köpen från butiken, erbjudandet, Majvors ruta och rutan när pärlorna inte räcker. Varje köp låste upp rätt
+sak, tacktexten visar bara det som låstes upp och `kopStart`, `kop`, `kopAvbrutet` och `kopFel` skickades med rätt plats.
+**Likhetskollen** (`likhetskoll.py`) mot tolv av de egna spelen: 0–8 % (gränsen är 30 %).
+**Språken:** 15 språk, 352 texter, 0 fel. `tools/prov/kapad.cjs` går igenom alla hamnar, rum, flikar och erbjudanden på den smalaste telefonen: inget avhugget.
+**Bildtakt:** 60 bilder i sekunden genom hela guiden (p95 16,8 ms).
+
+| Regel | Hur den är uppfylld |
+|---|---|
+| K1 Tryckytor | `rutor.cjs` mäter varje knapp på 390×844: inget under 44 punkter utom den rad som rullat halvvägs ut ur en lista |
+| K2 Säker yta | HUD och flikar ligger innanför notch (59) och hemlinje (34), provat på 375, 390, 402 och 430 punkters bredd |
+| K3 Ikoner har text | Alla flikar och sidoknappar har ord under ikonen |
+| K4 Texten får plats | `kapad.cjs` på 15 språk: 0 avhuggna |
+| K5 Inget skymmer | Sidoknapparna ligger i en rad under HUD och kameran har extra rullning så att översta däcket syns |
+| K6 Långa listor | Tona ut + «▼ n till» i rum, inredning, hylla, butik och Fler spel |
+| K7 Stäng | ✕ på 44 punkter uppe till höger i varje ruta, «Hoppa över» i guiden |
+| K8 Paus | Fortsätt, musik, ljud, guide, språk, inställningar, startmeny |
+| K9 En kö | Alla rutor går genom `koa`, högst en öppnas av sig själv per start |
+| K10 Nästa mål | Raden under mynten: «Nästa: Isfjorden 910/915» med stapel |
+| K11 Låst säger varför | Lås visar stjärnor och hur mycket som fattas, gråa knappar öppnar rutan «Mynten räcker inte» med en knapp dit de finns |
+| K12 Nytt går att använda | Rutan «Något nytt!» har en knapp rakt till hamnen, rummet eller personen |
+| K13 Första passet | Första belöningen efter 8 s i mätningen, inget erbjudande i första passet |
+| K14, K15 Guiden | 13 steg på riktiga knappar: hämta, uppgradera, segla, full fart, bygga och önskan. Fel tryck skakar. Bara sista steget har en egen knapp |
+| K16 Inga hårda klipp | Rutor 0,2 s, guidens nedtoning ligger kvar mellan stegen (rättat efter filmen) |
+| K17, K18 Belöningar | Mynt, stjärnor och pärlor flyger till räknaren, konfetti vid nytt fartyg, full rad och sista guidesteget |
+| K19 Figurer | Gästerna går längs kajen, uppför landgången och in i rummen |
+| K20 Återkoppling | Ljud, tryckt läge och vibration på varje knapp |
+| K21 Mätningen | stats8 med guide_steg_N, intro_klar, forsta_vinst, köp, erbjudanden, pengar_racker_inte, notiser och betyg |
+| K22–K24 Köpen | Pärlpåsen i bristrutan, Berit när fartyget är fullt, färgerna i varvet. Ordning: startkista, för alltid, pärlor. Återställ köp finns i butiken och i inställningarna |
+| K25 Röda prickar | Bara när något går att göra nu |
+| K26 Frågorna | Notiser efter första egna resan, betyg efter fem stjärnor, full rad eller nytt fartyg |
+| K27 Bilderna | Fem bilder ur det riktiga spelet med rubrik på 15 språk |
+| Apples lista | A: `inskickskoll.py` i bygget. B: inga prisord, 4+, inget konto, köpen i samma inskick, namnet på telefonen «Cruise Tycoon». D: se provköpen. E: bildernas läge läses efter uppladdning |
+
+**Rekommenderade val i dag**
+- Märket «Bäst värde» blev «Flest pärlor», eftersom startkistan ger fler pärlor per krona.
+- Startkistan ligger i butiken från början, så att Apples granskare hittar den. Rutan med erbjudandet visas först i tredje passet.
+- Musik och effekter görs i kod. AI-ljud väntar på ett godkännande.
+- Cloudflares gemensamma dygnskvot (5 miljoner lästa rader) tog slut 23 december för alla spelens servrar. Spelet fungerar utan servern: vännerna
+  visas från senaste hämtningen och resultatet skickas senare.
+
 ## 2026-12-24
 - **Balansen före grafiken:** 19 av 19 mål klaras i balansagenten (allt upplåst dag 28, 14 av 14 dagar med något nytt).
 - **Köpen ändrade mot konceptet:** fasta mynt (5 000 och 15 000) tappar värdet när ekonomin växer. Köpen ger därför pärlor, som används till
