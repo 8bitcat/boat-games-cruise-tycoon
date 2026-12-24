@@ -309,11 +309,18 @@ const IGEN = [['rum:0', ['Coins gather in the rooms. Tap or swipe to collect, an
 function igenVidare(){ if(P) stang(); GU.i++; GU.t = 0; if(GU.i >= IGEN.length){ GU = null; saga(['Fair winds, Captain!', 'God vind i seglen, kapten!']); } }
 const steget = () => { if(!GU) return null; if(GU.igen){ const s = IGEN[GU.i]; return { mal: s[0], t: s[1] }; } return GUIDE[GU.i]; };
 function guideHandelse(n){ if(!GU || GU.igen) return; const w = { incheck: 0, mynt: 1, rum: 2, hojt: 3, stangt: 4, karta: 5, avgang: 6, fart: 7, hamtat: 8, byggval: 9, byggt: 10, onskan: 11 }[n]; if(w === GU.i) guideVidare(); }
+// nedtoningen ligger kvar mellan stegen, så att skärmen inte blinkar till
+let skym = 0, skymT = 0;
 function guideRita(){
+  const n = nu(), d = Math.min(.05, n - skymT); skymT = n; ritadGuide = false; guideSteg();
+  if(ritadGuide) skym = ritadGuide >= 1 ? 1.5 : ritadGuide; else if(skym > 0){ skym = Math.max(0, skym - d * 2.6); if(GU) R.alfa(.55 * Math.min(1, skym), () => rect(0, 0, R.W, R.HJ, 0x2a1c1e)); }
+}
+let ritadGuide = false;
+function guideSteg(){
   const s = steget(); if(!s) return; if(s.vanta && GU.t < s.vanta && !(s.ruta && P?.id === s.ruta && P.tid > s.vanta)) { R.rensaHit(); return; }
   if(s.ruta && (!P || P.id !== s.ruta || P.stang || P.t < .2)){ if(!P && GU.t > 1.2){ if(s.ruta === 'framme' && S.ank) oppna('framme'); else if(s.ruta === 'karta') oppna('karta'); else if(s.ruta === 'bygg') oppna('bygg', { plats: 2 }); else if(s.ruta === 'rum') oppna('rum', { i: 0 }); } return; } if(!s.ruta && P && !GU.igen) return;
   const m = s.mal && R.HIT.filter((q) => q.id === s.mal || (s.mal.endsWith(':') && q.id.startsWith(s.mal))).at(-1); if(s.mal && !m) { if(GU.t > 4 && s.mal === 'onsk:') G.guideOnskan(); return; }
-  const f = Math.min(1, (GU.t - (s.vanta || 0)) / .25), sk = GU.fel > nu() ? Math.round(Math.sin(nu() * 60) * 2) : 0; R.alfa(.55 * f, () => { if(m){ rect(0, 0, R.W, m.y - 1, 0x2a1c1e); rect(0, m.y - 1, m.x - 1, m.h + 2, 0x2a1c1e); rect(m.x + m.w + 1, m.y - 1, R.W, m.h + 2, 0x2a1c1e); rect(0, m.y + m.h + 1, R.W, R.HJ, 0x2a1c1e); } else rect(0, 0, R.W, R.HJ, 0x2a1c1e); });
+  const f = Math.max(.01, Math.min(1, skym), Math.min(1, (GU.t - (s.vanta || 0)) / .25)), sk = GU.fel > nu() ? Math.round(Math.sin(nu() * 60) * 2) : 0; ritadGuide = f; R.alfa(.55 * f, () => { if(m){ rect(0, 0, R.W, m.y - 1, 0x2a1c1e); rect(0, m.y - 1, m.x - 1, m.h + 2, 0x2a1c1e); rect(m.x + m.w + 1, m.y - 1, R.W, m.h + 2, 0x2a1c1e); rect(0, m.y + m.h + 1, R.W, R.HJ, 0x2a1c1e); } else rect(0, 0, R.W, R.HJ, 0x2a1c1e); });
   if(m){ const c = GU.fel > nu() ? 0xe8604c : Math.floor(nu() * 3) % 2 ? 0xfff0a0 : 0xf0b541; for(const [a, b, w, hh] of [[m.x - 2, m.y - 2, m.w + 4, 2], [m.x - 2, m.y + m.h, m.w + 4, 2], [m.x - 2, m.y, 2, m.h], [m.x + m.w, m.y, 2, m.h]]) rect(a + sk, b, w, hh, c); }
   const w = Math.min(R.W - 12, 210), x = Math.round((R.W - w) / 2), l = rader(T(s.t), w - 42, 7), hb = Math.max(40, 12 + l.length * 9) + (s.slut ? 32 : 24), upp = m && m.y + m.h / 2 > R.HJ * .5; let y = s.slut ? Math.round(R.HJ * .4) : upp ? Math.max(R.TOPP + 52, m.y - hb - 18) : Math.min(R.HJ - R.BOTTEN - hb - 6, m.y + m.h + 18); y = Math.round(y + (1 - f) * 8);
   if(m){ const py = upp ? m.y - 14 + Math.round(Math.sin(nu() * 6) * 2) : m.y + m.h + 4 + Math.round(Math.sin(nu() * 6) * 2), cx = Math.round(m.x + m.w / 2) + sk; for(let i = 0; i < 6; i++){ const b = upp ? 5 - i : i; rect(cx - b - 1, py + i + 2, b * 2 + 3, 1, 0x4c2c1c); rect(cx - b, py + i + 1, b * 2 + 1, 1, 0xfff0a0); } }
