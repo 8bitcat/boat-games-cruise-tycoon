@@ -73,3 +73,4 @@ sak, tacktexten visar bara det som låstes upp och `kopStart`, `kop`, `kopAvbrut
 - «Vattenrutschkana» heter nu «Rutschkana» på svenska, eftersom det gamla namnet kortades av.
 - Kontroller: rutor i tre mått, guiden, avklippta texter på 15 språk, provköp, 60 bilder per sekund, balans 19 av 19, likhetskoll högst 5 %.
 - Före och efter: https://kingensdator.taildec823.ts.net/rapport/boat-games-cruise-tycoon-omritning/
+- Bygge 2 är VALID och `IN_BETA_TESTING` 24 dec kl. 04:37. Inskickskollen: 0 fel. Carls testarläge är INVITED, inbjudan skickad igen.
