@@ -27,3 +27,9 @@ export function boll(P, cx, cy, rx, ry, r){ P.ellips(cx, cy, rx, ry, r[2]); P.el
 export function lada(P, x, y, w, h, r){ P.rect(x, y, w, h, r[1]); P.rect(x, y, w, 1, r[0]); P.rect(x, y, 1, h, r[0]); P.rect(x, y + h - 1, w, 1, r[2]); P.rect(x + w - 1, y, 1, h, r[2]); }
 export function skiva(P, x, y, w, r){ P.rect(x, y, w, 1, r[0]); P.rect(x, y + 1, w, 1, r[1]); P.rect(x, y + 2, w, 1, r[2]); }
 export function blad(P, x, y, dx, dy, r = F.gras){ P.linje(x, y, x + dx, y + dy, r[2]); P.linje(x, y - 1, x + dx, y + dy - 1, r[0]); P.px(x + dx, y + dy, r[3]); }
+// låda med rundade hörn
+export function rund(P, x, y, w, h, r){ P.rect(x + 1, y, w - 2, h, r[1]); P.rect(x, y + 1, w, h - 2, r[1]); P.rect(x + 1, y, w - 2, 1, r[0]); P.rect(x, y + 1, 1, h - 2, r[0]); P.rect(x + 1, y + h - 1, w - 2, 1, r[2]); P.rect(x + w - 1, y + 1, 1, h - 2, r[2]); }
+// stående cylinder: ljus till vänster, skugga till höger
+export function cyl(P, x, y, w, h, r){ P.rect(x, y, w, h, r[1]); P.rect(x + (w > 4 ? 1 : 0), y, Math.max(1, Math.floor(w / 5)), h, r[0]); const s = Math.max(1, Math.round(w * .3)); P.rect(x + w - s, y, s, h, r[2]); }
+// liggande bräda med ådring
+export function brada(P, x, y, w, h, r, s = 0){ P.rect(x, y, w, h, r[1]); P.rect(x, y, w, 1, r[0]); P.rect(x, y + h - 1, w, 1, r[2]); if(h > 3) for(let i = 0; i < w - 6; i += 13){ const a = Math.floor(hash(i, y, s) * 8), b = Math.min(5, w - i - a - 1); if(b > 1) P.rect(x + i + a, y + 1 + Math.floor(hash(i, y, s + 1) * (h - 2)), b, 1, mix(r[1], r[2], .45)); } }

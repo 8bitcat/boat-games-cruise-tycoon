@@ -17,7 +17,7 @@ export const RUMNAMN = {
   teater:        { sort: 'noje', namn: ['Theatre', 'Teater'] },
   glassbar:      { sort: 'mat',  namn: ['Ice cream bar', 'Glassbar'] },
   akvarium:      { sort: 'noje', namn: ['Aquarium', 'Akvarium'] },
-  rutschkana:    { sort: 'sol',  namn: ['Water slide', 'Vattenrutschkana'] },
+  rutschkana:    { sort: 'sol',  namn: ['Water slide', 'Rutschkana'] },
   galleri:       { sort: 'lugn', namn: ['Art gallery', 'Konstgalleri'] },
   observatorium: { sort: 'noje', namn: ['Observatory', 'Observatorium'] },
   balsal:        { sort: 'noje', namn: ['Ballroom', 'Balsal'] },

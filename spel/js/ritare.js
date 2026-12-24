@@ -1,5 +1,5 @@
 // Duken: allt mäts i bildpunkter (en bildpunkt = U skärmpunkter, alltid ett heltal). Text, paneler, knappar och tryckytor.
-import { F, H, css } from './pix.js';
+import { F, H, css, mix } from './pix.js';
 export let g = null, W = 195, HJ = 422, U = 2, TOPP = 0, BOTTEN = 0, DPR = 2;
 let duk = null;
 const Q = new URLSearchParams(location.search);
@@ -50,6 +50,9 @@ export const nere = { id: null, t: 0 };
 // ---------- plattor ----------
 export function platta(x, y, w, h, r, o = {}){       // r = [ljus, bas, skugga, kant]
   x = Math.round(x); y = Math.round(y); w = Math.round(w); h = Math.round(h); const k = o.kant ?? r[3] ?? F.kontur;
+  if(w > 12 && h > 10){   // rundade hörn: två steg i kanten och en ljus prick där ljuset träffar
+    rect(x + 2, y, w - 4, h, k); rect(x, y + 2, w, h - 4, k); rect(x + 1, y + 1, w - 2, h - 2, k); rect(x + 2, y + 1, w - 4, h - 2, r[1]); rect(x + 1, y + 2, w - 2, h - 4, r[1]); rect(x + 2, y + 1, w - 4, 1, r[0]); rect(x + 1, y + 2, 1, h - 5, r[0]); rect(x + 2, y + h - 2, w - 4, 1, r[2]); rect(x + w - 2, y + 3, 1, h - 5, r[2]); rect(x + 2, y + 2, 1, 1, r[0]); rect(x + w - 3, y + h - 3, 1, 1, r[2]); return;
+  }
   rect(x + 1, y, w - 2, h, k); rect(x, y + 1, w, h - 2, k); rect(x + 1, y + 1, w - 2, h - 2, r[1]); rect(x + 1, y + 1, w - 2, 1, r[0]); rect(x + 1, y + 1, 1, h - 2, r[0]); rect(x + 1, y + h - 2, w - 2, 1, r[2]); rect(x + w - 2, y + 2, 1, h - 3, r[2]);
 }
 export const FARG = {
@@ -61,14 +64,15 @@ const TC = { gron: 0x20381c, gul: 0x4c2c10, lila: 0xffffff, rod: 0xffffff, tra: 
 // knapp med läpp: o = { t text, i ikon, f färg, av (grå men svarar), s textstorlek, under liten rad }
 export function knapp(id, x, y, w, h, o, fn){
   const n = nere.id === id, f = o.av ? 'gra' : o.f || 'gron', r = FARG[f], dy = n ? 1 : 0; x = Math.round(x); y = Math.round(y);
-  if(o.puls && !n && Math.floor(performance.now() / 400) % 2) rect(x - 1, y + 1, w + 2, h - 1, 0xfff0a0);
-  rect(x + 1, y + 1, w - 2, h, r[3]); rect(x, y + 2, w, h - 2, r[3]); platta(x, y + dy, w, h - 1 - dy, [r[0], r[1], r[1], r[3]]); if(!n){ rect(x + 1, y + h - 4, w - 2, 2, r[2]); }
-  const c = TC[f], iw = o.i ? 18 : 0, s = o.s || 7, tw = o.t ? Math.min(bredd(o.t, s, 1), w - iw - 6) : 0; let vx = x + (w - tw - (o.i ? iw + (o.t ? 0 : 0) : 0)) / 2; const my = y + dy + (h - 2) / 2;
+  if(o.puls && !n && Math.floor(performance.now() / 400) % 2) { rect(x - 1, y + 2, w + 2, h - 3, 0xfff0a0); rect(x + 1, y - 1, w - 2, h + 2, 0xfff0a0); }
+  rect(x + 2, y + 2, w - 4, h - 1, r[3]); rect(x, y + 3, w, h - 4, r[3]); rect(x + 1, y + 3, w - 2, h - 3, r[3]); platta(x, y + dy, w, h - 1 - dy, [r[0], r[1], r[1], r[3]]);
+  if(!n){ rect(x + 2, y + h - 3, w - 4, 1, r[2]); rect(x + 1, y + h - 5, w - 2, 2, r[2]); } const gl = mix(r[0], 0xffffff, .55); rect(x + 4, y + 2 + dy, Math.min(12, w * .22), 1, gl); rect(x + 6 + Math.min(12, w * .22), y + 2 + dy, 2, 1, gl);
+  const c = TC[f], iw = o.i ? (o.t && w < 60 ? 18 : 20) : 0, s = o.s || 7, tw = o.t ? Math.min(bredd(o.t, s, 1), w - iw - 6) : 0; let vx = x + (w - tw - (o.i ? iw + (o.t ? 0 : 0) : 0)) / 2; const my = y + dy + (h - 2) / 2;
   if(o.i){ spr(o.i, o.t ? vx - 1 : x + (w - 18) / 2, my - 9); vx += iw; }
   if(o.t) txt(o.t, vx, my + s * .35, { s, c, max: w - iw - 6 });
   hit(id, x, y, w, h, fn, { knapp: 1 });
 }
-export function stapel(x, y, w, h, d, r = FARG.gron, bak = 0xc8a878){ rect(x, y, w, h, 0x5c3a28); rect(x + 1, y + 1, w - 2, h - 2, bak); const b = Math.round((w - 2) * Math.max(0, Math.min(1, d))); if(b > 0){ rect(x + 1, y + 1, b, h - 2, r[1]); rect(x + 1, y + 1, b, 1, r[0]); if(h > 4) rect(x + 1, y + h - 2, b, 1, r[2]); } }
+export function stapel(x, y, w, h, d, r = FARG.gron, bak = 0xc8a878){ rect(x + 1, y, w - 2, h, 0x5c3a28); rect(x, y + 1, w, h - 2, 0x5c3a28); rect(x + 1, y + 1, w - 2, h - 2, bak); rect(x + 1, y + 1, w - 2, 1, mix(bak, 0x5c3a28, .35)); const b = Math.round((w - 2) * Math.max(0, Math.min(1, d))); if(b > 0){ rect(x + 1, y + 1, b, h - 2, r[1]); rect(x + 1, y + 1, b, 1, r[0]); if(h > 4) rect(x + 1, y + h - 2, b, 1, r[2]); if(b > 3 && b < w - 3) rect(x + b, y + 1, 1, h - 2, r[0]); } }
 // ---------- tal ----------
 export function fmt(n){
   n = Math.floor(n); if(n < 10000) return n.toLocaleString('sv-SE').replace(/\s/g, '\u00a0');
