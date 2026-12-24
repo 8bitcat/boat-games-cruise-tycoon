@@ -58,3 +58,10 @@ sak, tacktexten visar bara det som låstes upp och `kopStart`, `kop`, `kopAvbrut
   Bara byggkedjan, servern, köp, notiser och statistik är delade.
 - **AI-ljudet:** andra spel har fått AI-ljud avstängt tills Carl har lyssnat. 1.0 har därför musik och effekter som görs i kod.
 - **Namnet «Boat Games: Cruise Tycoon» var ledigt:** Apple ID 6851410035, bundle io.eightbitcat.boatgamescruisetycoon.
+
+## 24 dec 2026 – TestFlight och inskick
+- Version 1.0 bygge 1: VALID, inskickskoll 0 fel, `IN_BETA_TESTING`. Carls testarläge är INVITED, inbjudan skickad igen.
+- Inskickad till App Review 24 dec kl. 02:38, inskick `2342e2c4-0e71-4d28-918c-c192b6e8da37`, med alla sex köpen. Går ut direkt efter godkännande (AFTER_APPROVAL).
+- Inskickskollens enda varning: namnet på telefonen kunde inte jämföras med App Store. Kollat för hand: det är samma namn.
+- Apprapporten beställs när testarläget är ACCEPTED eller INSTALLED (regeln kräver båda TestFlight-raderna). Inskicket väntar inte på den.
+- Ändringar medan versionen granskas byggs som 1.0 bygge 2, bara till TestFlight.
