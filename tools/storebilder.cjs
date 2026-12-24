@@ -15,7 +15,7 @@ require('./prov/pw.cjs').kor(async (_, b, __, bl) => {
     if (IAP) { await gor(() => { __spel.KO.length = 0; __spel.forsta(false); __spel.byt('butik', {}); }); await p.waitForTimeout(700); fs.mkdirSync(path.join(ROT, 'app/store/iap'), { recursive: true }); await p.screenshot({ path: path.join(ROT, 'app/store/iap/granskning.jpg'), type: 'jpeg', quality: 92 }); await c.close(); return; }
     S.push(await ta(1800));
     S.push(null); S.push(await (async () => { await gor(() => { __spel.KO.length = 0; __spel.byt('karta', {}); }); return ta(700); })());
-    await gor(() => { __spel.byt('rum', { i: 10 }); }); S.push(await ta(700));
+    await gor(() => { __spel.byt('rum', { i: 2 }); }); S.push(await ta(700));
     await gor(() => { const s = __spel, S = s.S(); S.resa = null; S.ank = { hamn: 'korallvik', mynt: 42600, stj: 7, betyg: 5, souv: 3 }; s.byt('framme'); }); S.push(await ta(2300));
     await gor(() => { const s = __spel; s.S().ank = null; s.KO.length = 0; s.stang(); s.S().farg = 'bla'; s.G.avgang('korallvik'); s.G.guideOnskan(); s.V.tHand = .5; }); await p.waitForTimeout(1500); await gor(() => __spel.G.guideOnskan()); await p.waitForTimeout(700); await gor(() => __spel.G.guideOnskan()); S[1] = await ta(1300);
     await p.goto(b + '/ikon/butik.html'); await p.waitForFunction(() => window.rita);
