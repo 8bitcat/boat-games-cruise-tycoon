@@ -1,0 +1,352 @@
+1|{0} lagi
+2|Semua pelabuhan, ruangan, dan kelas sudah jadi milikmu!
+3|Berikutnya: {0}
+4|Level {0} dari {1}
+5|{0}/mnt
+6|Tampilan baru dan +15% di level {0}
+7|Level berikutnya: +{0}/mnt
+8|Tingkatkan
+9|Kurang {0} koin · sekitar {1}
+10|Sudah maksimal!
+11|Hias
+12|Pindah
+13|Ketuk tempat untuk ruangan ini.
+14|Satu benda di ruangan memberi +5%. Pilih yang paling kamu suka.
+15|Lepas
+16|Taruh
+17|Bangun
+18|Ruangan
+19|Galangan
+20|Warna
+21|Semua tempat sudah terisi. Kapal yang lebih besar punya lebih banyak ruangan.
+22|Kabin berikutnya dengan kapal lebih besar
+23|Kurang {0}
+24|Kru
+25|Latih
+26|Rekrut
+27|{0} sudah naik kapal!
+28|Level puncak
+29|Peta laut
+30|Kabin kapten
+31|Rak
+32|Tamu
+33|Pelayaran
+34|Teman
+35|Toko
+36|Terima kasih!
+37|Coba sekarang
+38|Cat kapal
+39|Kembali ke dek
+40|Mutiara kurang
+41|Koin kurang
+42|Mutiara gratis: hadiah harian, botol, tamu kehormatan, satu baris suvenir penuh, dan setiap kelas kapal baru.
+43|Lihat tamu kehormatan
+44|Ruanganmu menghasilkannya dalam sekitar {0}.
+45|Berlayar dan raih lebih banyak
+46|Ambil dari ruangan
+47|Peti temuan: {0} koin
+48|Berlabuh di {0}!
+49|Tiket
+50|Nilai tertinggi!
+51|Bintang
+52|Bonus
+53|Kabulkan lebih banyak keinginan di perjalanan untuk meraih lima bintang.
+54|Ambil
+55|Ada yang baru!
+56|Peta
+57|Kapalmu makin besar!
+58|Tempat baru untuk ruangan: {0}
+59|Hasil semua ruangan naik
+60|{0} mutiara
+61|Bangun ruangan
+62|Baris suvenir penuh!
+63|{0} mutiara, {1} bintang, dan +2% untuk semua ruangan selamanya.
+64|Lihat rak
+65|Dekorasi bulan ini!
+66|Taruh di ruangan
+67|Hadiah harian
+68|Hari ke-{0} di kapal
+69|Hari {0}
+70|Buka hadiah
+71|Hadiah berikutnya datang besok.
+72|Melewatkan satu hari tidak mengurangi apa pun.
+73|Selamat kembali!
+74|Kapal mengumpulkan koin selama {0}. Hanya selama itu kapal bisa berjalan sendiri.
+75|Kapal mengumpulkan koin selama {0} saat kamu pergi.
+76|Pandu Berit menjaga kapal selama 10 jam. Kali ini hasilnya bisa {0} koin lebih banyak.
+77|Rekrut Berit
+78|Hanya ditawarkan sekali · sisa {0} jam
+79|Beli
+80|Saat kapal tiba
+81|Mau Tross memberi tahu saat kamu tiba di {0}?
+82|Ya, mau
+83|Nanti saja
+84|Perjalanan ke depan
+85|Bintang: {0}
+86|Kembali ke kapal
+87|Berlayar demi bintang
+88|Dijeda
+89|Lanjutkan
+90|Musik
+91|Suara
+92|Panduan
+93|Bahasa
+94|Pengaturan
+95|Menu awal
+96|Game lainnya
+97|Getaran
+98|Pengingat
+99|Tampilkan panduan lagi
+100|Pulihkan pembelian
+101|Beri nilai game ini
+102|Undang teman
+103|Privasi
+104|Bantuan
+105|Hapus data temanku
+106|Hapus data teman
+107|Kode temanmu, teman-temanmu, dan hasilmu akan dihapus dari server. Kapal di ponsel ini tetap ada.
+108|Hapus
+109|Data teman
+110|Semuanya sudah dihapus.
+111|Tidak ada koneksi. Coba lagi nanti.
+112|Game lain dari 8bitcat
+113|Lihat
+114|Tambah teman
+115|Ketik kode temanmu
+116|Kodenya terdiri dari enam angka.
+117|Tidak ada kapal berkode itu.
+118|Itu kodemu sendiri.
+119|Daftar temanmu sudah penuh.
+120|Ruangan
+121|Pelabuhan
+122|Kelas kapal
+123|Perjalanan terbaik dalam hidupku!
+124|Semuanya sudah dipikirkan.
+125|Aku tidak mau turun ke darat lagi.
+126|Tross tidur di pangkuanku sepanjang jalan.
+127|Kapalnya bagus, lautnya tenang.
+128|Lain kali aku akan mengajak saudariku.
+129|Kopinya hampir seenak buatanku.
+130|Topiku terbang, tapi berhasil kudapatkan lagi.
+131|Perjalanannya menyenangkan. Hanya ada beberapa hal yang kurang di kapal.
+132|Aku meminta sesuatu, tapi tidak ada yang datang.
+133|Kapal kecil, hati besar.
+134|Kalau ruangannya bertambah, aku akan kembali.
+135|Berit mengambil koin dan terus menghasilkan selama 10 jam
+136|Bar tiki, kolam palem, dan 12 dekorasi
+137|Tiga warna lambung baru
+138|Lonceng kapal emas di anjungan
+139|Folke mengabulkan satu keinginan setiap menit
+140|Kapal terbesar dari semuanya. Bibi Majvor bangga sekali.
+141|Bangun kapal
+142|Dicat
+143|Cat
+144|Kamu sedang menuju {0}.
+145|Lihat hasil pelayaran
+146|Perjalanan panjang. Kapal terus berlayar saat kamu pergi.
+147|Kabulkan keinginan di perjalanan untuk nilai yang lebih baik.
+148|Berlayar
+149|Tersembunyi kabut
+150|{0} dari 48 suvenir
+151|Satu baris penuh: +2% untuk semua ruangan
+152|Tamu kehormatan hari ini
+153|Besok tamu baru naik ke kapal.
+154|Ke dek
+155|Ini milikmu! Taruh di ruangan.
+156|{0} dari {1} pelayaran bulan ini
+157|Dekorasi baru setiap bulan. Yang sudah kamu punya jadi milikmu selamanya.
+158|Kodemu
+159|Undang
+160|Kapal teman-temanmu muncul di sini, lengkap dengan bintang hari ini.
+161|Cukup untuk {0} peti atau {1} perjalanan panjang dengan laju penuh.
+162|Peti temuan
+163|{0} koin
+164|Besok ada lagi
+165|Pembelian sekali bayar, tanpa langganan.
+166|Pembelian berhasil, tapi tidak ada yang baru masuk. Ketuk Pulihkan pembelian di toko.
+167|Menunggu
+168|Pembelian menunggu persetujuan. Isinya datang sendiri setelah disetujui.
+169|Kali ini belum bisa
+170|Pembelian tidak berhasil dan tidak ada biaya yang ditagih. Coba lagi sebentar lagi.
+171|Ini sudah jadi milikmu.
+172|Pembelian tersedia di versi App Store.
+173|App Store tidak merespons. Coba lagi sebentar lagi.
+174|Pembelianmu sudah kembali ke kapal.
+175|Semua yang kamu beli sudah ada di sini.
+176|Tiga peti sehari. Besok laut punya lagi.
+177|Tamu kehormatan senang! Ambil hadiahnya di kabin.
+178|Ada sesuatu di air! Ketuk untuk dapat koin.
+179|Ada keinginan! Ketuk gelembungnya sebelum hilang.
+180|Selamat datang, Kapten! Aku Bibi Majvor, dan Saltbullen sekarang milikmu. Ketuk meja resepsionis dan biarkan para tamu naik.
+181|Para tamu membayar kabin mereka. Ketuk koinnya.
+182|Sekarang percantik kabinnya. Ketuk kabinnya.
+183|Kabin yang lebih bagus menghasilkan lebih banyak setiap menit.
+184|Cantik! Tutup dan bersiaplah berlayar.
+185|Di laut, ruangan menghasilkan dua kali lipat. Tarik peluitnya!
+186|Teluk Camar ada tepat di balik tanjung. Berlayar!
+187|Laju penuh pertama aku yang traktir. Ketuk!
+188|Koin, bintang, dan suvenir. Semua milikmu!
+189|Ada tempat kosong di dek. Ketuk tempat itu.
+190|Kolam renang, tentu saja! Bangun sekarang.
+191|Seorang tamu menginginkan sesuatu. Ketuk gelembungnya!
+192|Kamu memang terlahir sebagai kapten! Bangun ruangan, berlayar ke pelabuhan baru, dan isi rak dengan suvenir. Biar aku yang jaga meja resepsionis.
+193|Bibi Majvor menyumbang {0} koin.
+194|Koin terkumpul di ruangan. Ketuk atau usap untuk mengambilnya, dan ketuk ruangan untuk meningkatkannya.
+195|Di sini kamu bisa membangun ruangan baru, kapal lebih besar, dan memilih warna baru.
+196|Kru membuat ruangan menghasilkan lebih banyak.
+197|Pilih pelabuhan dan berlayarlah. Perjalanan lebih jauh memberi lebih banyak bintang.
+198|Suvenir, tamu kehormatan, dan teman-temanmu ada di sini.
+199|Selamat berlayar, Kapten!
+200|Pegang kemudi
+201|Lewati
+202|Menu
+203|Hadiah
+204|Botol
+205|Tross menemukan pesan dalam botol!
+206|Ke {0}
+207|Laju penuh
+208|Kabin
+209|Berangkat
+210|Main
+211|Pojok kopi
+212|Kolam
+213|Ruang makan
+214|Dek surya
+215|Ruang main
+216|Toko suvenir
+217|Bar buah
+218|Pustaka
+219|Bioskop
+220|Gym
+221|Spa
+222|Golf mini
+223|Teater
+224|Bar es krim
+225|Akuarium
+226|Seluncuran air
+227|Galeri seni
+228|Observatorium
+229|Aula dansa
+230|Feri kecil
+231|Feri pulau
+232|Kapal uap pesisir
+233|Kapal surya
+234|Pesiar kepulauan
+235|Kapal tamasya
+236|Pesiar agung
+237|Pesiar samudra
+238|Pesiar kerajaan
+239|Kapal samudra
+240|Teluk Camar
+241|Pulau Suar
+242|Teluk Karang
+243|Pelabuhan Lemon
+244|Pulau Kabut
+245|Karang Utara
+246|Selat Palem
+247|Bandar Rempah
+248|Fyord Es
+249|Kota Lentera
+250|Atol Mutiara
+251|Dermaga Ujung Dunia
+252|Kartu pos
+253|Bola kaca salju
+254|Mug
+255|Miniatur
+256|Pramugara
+257|Hasil kabin naik.
+258|Koki
+259|Hasil ruangan makanan naik.
+260|Penyelamat
+261|Hasil ruangan berjemur dan kolam naik.
+262|Musisi
+263|Hasil ruangan hiburan naik.
+264|Host
+265|Hasil ruangan tenang dan toko suvenir naik.
+266|Masinis
+267|Tiket memberi lebih banyak saat tiba.
+268|Tanaman pot
+269|Lampu kuningan
+270|Lukisan laut
+271|Karpet garis
+272|Umbul-umbul
+273|Kotak bunga
+274|Jam lemari
+275|Jangkar emas
+276|Toples ikan
+277|Jukebox
+278|Globe tua
+279|Kursi kapten
+280|Palem kecil
+281|Nanas
+282|Beo
+283|Obor
+284|Topeng kayu
+285|Kelapa
+286|Papan surf
+287|Hibiskus
+288|Drum
+289|Flamingo
+290|Kerang besar
+291|Ayunan
+292|Pelayaran Salju
+293|Pelayaran Hati
+294|Pelayaran Layangan
+295|Pelayaran Musim Semi
+296|Pelayaran Tulip
+297|Pelayaran Pantai
+298|Pelayaran Surya
+299|Pelayaran Semangka
+300|Pelayaran Panen
+301|Pelayaran Labu
+302|Pelayaran Lentera
+303|Pelayaran Cemara
+304|Merah cerobong
+305|Biru pelabuhan
+306|Hijau laut
+307|Kuning cerah
+308|Ungu senja
+309|Pink koral
+310|Biru malam
+311|Kabulkan {0} keinginan
+312|Selesaikan {0} pelayaran
+313|Ambil koin dari ruangan {0} kali
+314|Bangun atau tingkatkan {0} kali
+315|Baroness Plum
+316|Kapten Lumut
+317|Profesor Ganggang
+318|Nenek Olga
+319|Si Kecil Vera
+320|Tuan Cangkir
+321|Nona Marigold
+322|Peti Awal Kapten
+323|100 mutiara, lonceng kapal emas, dan bendahara Folke yang mengabulkan satu keinginan setiap menit.
+324|Semua di Kapal
+325|Berit, Paket Tropis, tiga warna lambung, dan 300 mutiara.
+326|Pandu Berit
+327|Mengambil koin di semua ruangan dan terus menghasilkan selama 10 jam saat kamu pergi, bukan hanya 4.
+328|Paket Tropis
+329|Bar tiki, kolam palem, dan dua belas dekorasi tropis.
+330|Kantong Mutiara
+331|170 mutiara.
+332|Harta Mutiara
+333|1.300 mutiara.
+334|Paling hemat
+335|Daratan terlihat! Saltbullen sudah berlabuh di {0} dan para tamu sudah menulis ulasan.
+336|{0} berdiri di dermaga dan punya keinginan yang sangat istimewa.
+337|Tross menemukan pesan dalam botol di dek. Pesan itu menunggumu.
+338|Bibi Majvor menaruh hadiah di kabinmu.
+339|Laut tenang hari ini. Ke mana Saltbullen berlayar berikutnya?
+340|Aku kapten kapal pesiarku sendiri di Boat Games: Cruise Tycoon. Ayo naik!
+341|Manusia salju
+342|Hati kertas
+343|Layangan
+344|Telur hias
+345|Tulip
+346|Bola pantai
+347|Payung
+348|Semangka
+349|Keranjang apel
+350|Labu
+351|Lampion kertas
+352|Cemara kecil

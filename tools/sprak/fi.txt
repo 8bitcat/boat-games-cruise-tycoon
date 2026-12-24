@@ -1,0 +1,352 @@
+1|{0} lisää
+2|Kaikki satamat, huoneet ja luokat ovat sinun!
+3|Seuraava: {0}
+4|Taso {0}/{1}
+5|{0}/min
+6|Uusi ilme ja +15 % tasolla {0}
+7|Seuraava taso: +{0}/min
+8|Paranna
+9|Puuttuu {0} kolikkoa · noin {1}
+10|Täysin paranneltu!
+11|Sisusta
+12|Siirrä
+13|Napauta huoneen paikkaa.
+14|Yksi esine huoneessa antaa +5 %. Valitse se, josta pidät eniten.
+15|Poista
+16|Aseta
+17|Rakenna
+18|Huoneet
+19|Telakka
+20|Värit
+21|Kaikki paikat ovat täynnä. Isompaan laivaan mahtuu enemmän huoneita.
+22|Seuraava hytti isommalla laivalla
+23|Puuttuu {0}
+24|Miehistö
+25|Kouluta
+26|Palkkaa
+27|{0} on laivalla!
+28|Huipputaso
+29|Merikartta
+30|Kapteenin hytti
+31|Hylly
+32|Vieras
+33|Matka
+34|Ystävät
+35|Kauppa
+36|Kiitos!
+37|Kokeile nyt
+38|Maalaa laiva
+39|Takaisin kannelle
+40|Helmiä puuttuu
+41|Kolikoita puuttuu
+42|Ilmaisia helmiä: päivän lahja, pulloposti, kunniavieras, täysi matkamuistorivi ja jokainen uusi laivaluokka.
+43|Katso kunniavieras
+44|Huoneilta tähän menee noin {0}.
+45|Lähde merille ja tienaa lisää
+46|Kerää huoneista
+47|Nostettu arkku: {0} kolikkoa
+48|Perillä: {0}!
+49|Liput
+50|Huippuarvio!
+51|Tähdet
+52|Bonus
+53|Toteuta matkalla enemmän toiveita, niin saat viisi tähteä.
+54|Kerää
+55|Jotain uutta!
+56|Kartta
+57|Laivasi on kasvanut!
+58|Uusia huonepaikkoja: {0}
+59|Joka huone tienaa enemmän
+60|{0} helmeä
+61|Rakenna huone
+62|Täysi matkamuistorivi!
+63|{0} helmeä, {1} tähteä ja pysyvästi +2 % joka huoneeseen.
+64|Katso hyllyä
+65|Kuukauden koriste!
+66|Aseta se huoneeseen
+67|Päivän lahja
+68|Päivä {0} laivalla
+69|Päivä {0}
+70|Avaa lahja
+71|Seuraava lahja tulee huomenna.
+72|Väliin jäänyt päivä ei koskaan vie sinulta mitään.
+73|Tervetuloa takaisin!
+74|Laiva tienasi kolikoita {0}. Pidempään se ei pärjää yksin.
+75|Laiva tienasi kolikoita {0} poissa ollessasi.
+76|Luotsi Berit pitää laivasta huolta 10 tuntia. Tällä kertaa olisit saanut {0} kolikkoa enemmän.
+77|Palkkaa Berit
+78|Kertatarjous · {0} h jäljellä
+79|Osta
+80|Kun laiva on perillä
+81|Kertooko Tross sinulle, kun {0} on saavutettu?
+82|Kyllä kiitos
+83|Ei nyt
+84|Matka jatkuu
+85|Tähdet: {0}
+86|Takaisin laivalle
+87|Hae lisää tähtiä mereltä
+88|Tauko
+89|Jatka
+90|Musiikki
+91|Äänet
+92|Opas
+93|Kieli
+94|Asetukset
+95|Alkuvalikko
+96|Lisää pelejä
+97|Värinä
+98|Muistutukset
+99|Näytä opas uudelleen
+100|Palauta ostot
+101|Arvioi peli
+102|Kutsu ystävä
+103|Tietosuoja
+104|Tuki
+105|Poista ystävätietoni
+106|Poista ystävätiedot
+107|Ystäväkoodisi, ystäväsi ja tuloksesi poistetaan palvelimelta. Tämän puhelimen laiva säilyy.
+108|Poista
+109|Ystävätiedot
+110|Kaikki on poistettu.
+111|Ei yhteyttä. Yritä myöhemmin uudelleen.
+112|Lisää pelejä 8bitcatilta
+113|Näytä
+114|Lisää ystävä
+115|Kirjoita ystäväsi koodi
+116|Koodissa on kuusi numeroa.
+117|Koodilla ei löydy laivaa.
+118|Tuo on oma koodisi.
+119|Ystävälistasi on täynnä.
+120|Huone
+121|Satama
+122|Laivaluokka
+123|Elämäni paras matka!
+124|Joku oli ajatellut ihan kaikkea.
+125|En lähde enää ikinä maihin.
+126|Tross nukkui sylissäni koko matkan.
+127|Ihana laiva ja tyyni meri.
+128|Ensi kerralla otan siskoni mukaan.
+129|Kahvi oli melkein yhtä hyvää kuin omani.
+130|Hattuni lensi tuuleen, mutta sain sen takaisin.
+131|Mukava matka. Muutamaa asiaa jäin kaipaamaan.
+132|Pyysin jotain, mutta kukaan ei tullut.
+133|Pieni laiva, suuri sydän.
+134|Lisää huoneita, niin tulen uudelleen.
+135|Berit kerää kolikot ja tienaa 10 tuntia
+136|Tikibaari, palmuallas ja 12 koristetta
+137|Kolme uutta runkoväriä
+138|Kultainen laivakello komentosillalle
+139|Folke toteuttaa toiveen joka minuutti
+140|Laivoista suurin. Majvor-täti on niin ylpeä.
+141|Rakenna laiva
+142|Maalattu
+143|Maalaa
+144|Olet matkalla. Määränpää: {0}.
+145|Katso, miten matka meni
+146|Pitkä matka. Laiva jatkaa kulkuaan, kun olet poissa.
+147|Toteuta matkalla toiveita, niin saat paremman arvion.
+148|Matkaan
+149|Usvan kätkössä
+150|{0}/48 matkamuistoa
+151|Täysi rivi: +2 % joka huoneeseen
+152|Päivän kunniavieras
+153|Uusi vieras nousee laivaan huomenna.
+154|Kannelle
+155|Se on sinun! Aseta se huoneeseen.
+156|{0}/{1} matkaa tässä kuussa
+157|Uusi koriste joka kuukausi. Saamasi koristeet ovat ikuisesti sinun.
+158|Koodisi
+159|Kutsu
+160|Täällä näet ystäviesi laivat ja päivän tähdet.
+161|Riittää {0} arkkuun tai {1} pitkään matkaan täyttä vauhtia.
+162|Nostettu arkku
+163|{0} kolikkoa
+164|Lisää huomenna
+165|Kertaostoksia, ei tilauksia.
+166|Osto onnistui, mutta mitään uutta ei tullut. Napauta kaupassa Palauta ostot.
+167|Odottaa
+168|Osto odottaa hyväksyntää. Se tulee itsestään, kun se on hyväksytty.
+169|Ei tällä kertaa
+170|Osto ei onnistunut, eikä mitään veloitettu. Yritä hetken päästä uudelleen.
+171|Tämä on jo sinun.
+172|Ostokset ovat saatavilla App Store -versiossa.
+173|App Store ei vastannut. Yritä hetken päästä uudelleen.
+174|Ostoksesi ovat taas laivalla.
+175|Kaikki ostoksesi ovat jo täällä.
+176|Kolme arkkua päivässä. Meri antaa lisää huomenna.
+177|Kunniavieras on tyytyväinen! Hae palkkio hytistä.
+178|Vedessä on jotain! Napauta ja saat kolikoita.
+179|Toive! Napauta kuplaa, ennen kuin se katoaa.
+180|Tervetuloa, kapteeni! Minä olen Majvor-täti, ja Saltbullen on nyt sinun. Napauta tiskiä ja päästä vieraat laivaan.
+181|Vieraat maksavat hytistään. Napauta kolikkoa.
+182|Tee nyt hytistä hienompi. Napauta sitä.
+183|Hienompi hytti tienaa enemmän joka minuutti.
+184|Ihanaa! Sulje ja valmistaudu lähtöön.
+185|Merellä huoneet tienaavat tuplasti. Vedä pillistä!
+186|Lokkilahti on aivan niemen takana. Matkaan!
+187|Ensimmäisen täyden vauhdin tarjoan minä. Napauta!
+188|Kolikoita, tähtiä ja matkamuisto. Kaikki sinun!
+189|Kannella on tyhjä paikka. Napauta sitä.
+190|Uima-allas, tietenkin! Rakenna se.
+191|Vieras toivoo jotain. Napauta kuplaa!
+192|Olet syntynyt kapteeniksi! Rakenna huoneita, purjehdi uusiin satamiin ja täytä hylly matkamuistoilla. Minä hoidan tiskin.
+193|Majvor-täti antaa {0} kolikkoa lisää.
+194|Kolikot kertyvät huoneisiin. Kerää ne napauttamalla tai pyyhkäisemällä, ja paranna huonetta napauttamalla sitä.
+195|Täällä rakennat uusia huoneita ja isomman laivan ja vaihdat väriä.
+196|Miehistön ansiosta huoneet tienaavat enemmän.
+197|Valitse satama ja lähde matkaan. Pidemmistä matkoista saa enemmän tähtiä.
+198|Täällä ovat matkamuistot, kunniavieras ja ystäväsi.
+199|Myötätuulta, kapteeni!
+200|Tartu ruoriin
+201|Ohita
+202|Valikko
+203|Lahja
+204|Pullo
+205|Tross löysi pullopostin!
+206|Kohde: {0}
+207|Täysillä
+208|Hytti
+209|Merille
+210|Pelaa
+211|Kahvinurkka
+212|Allas
+213|Ruokasali
+214|Aurinkokansi
+215|Leikkihuone
+216|Lahjakauppa
+217|Hedelmäbaari
+218|Kirjasto
+219|Elokuvat
+220|Kuntosali
+221|Kylpylä
+222|Minigolf
+223|Teatteri
+224|Jäätelöbaari
+225|Akvaario
+226|Vesiliukumäki
+227|Taidegalleria
+228|Observatorio
+229|Tanssisali
+230|Pikkulautta
+231|Saaristolautta
+232|Rannikkohöyry
+233|Aurinkolaiva
+234|Saaristoristeilijä
+235|Huvilaiva
+236|Suurristeilijä
+237|Meriristeilijä
+238|Kuningasristeilijä
+239|Valtamerilaiva
+240|Lokkilahti
+241|Majakkasaari
+242|Korallilahti
+243|Sitruunasatama
+244|Usvasaari
+245|Pohjoisluoto
+246|Palmusalmi
+247|Maustesatama
+248|Jäävuono
+249|Lyhtykaupunki
+250|Helmiatolli
+251|Maailmanlaita
+252|Postikortti
+253|Lumisadepallo
+254|Muki
+255|Pienoismalli
+256|Stuertti
+257|Hytit tienaavat enemmän.
+258|Kokki
+259|Ruokapaikat tienaavat enemmän.
+260|Uimavalvoja
+261|Aurinko- ja allastilat tienaavat enemmän.
+262|Muusikko
+263|Viihdetilat tienaavat enemmän.
+264|Emäntä
+265|Rauhalliset huoneet ja kauppa tienaavat enemmän.
+266|Konemestari
+267|Lipuista saa enemmän perillä.
+268|Ruukkukasvi
+269|Messinkilamppu
+270|Meritaulu
+271|Raitamatto
+272|Viirit
+273|Kukkalaatikko
+274|Kaappikello
+275|Kultainen ankkuri
+276|Kalamalja
+277|Jukeboksi
+278|Karttapallo
+279|Kapteenin tuoli
+280|Pikkupalmu
+281|Ananas
+282|Papukaija
+283|Soihtu
+284|Puunaamio
+285|Kookokset
+286|Surffilauta
+287|Hibiskus
+288|Rumpu
+289|Flamingo
+290|Jättisimpukka
+291|Riippumatto
+292|Lumimatka
+293|Sydänmatka
+294|Leijamatka
+295|Kevätmatka
+296|Tulppaanimatka
+297|Rantamatka
+298|Aurinkomatka
+299|Melonimatka
+300|Sadonkorjuumatka
+301|Kurpitsamatka
+302|Lyhtymatka
+303|Kuusimatka
+304|Piipunpunainen
+305|Satamansininen
+306|Merenvihreä
+307|Auringonkeltainen
+308|Iltavioletti
+309|Korallipinkki
+310|Yönsininen
+311|Toteuta {0} toivetta
+312|Tee {0} matkaa
+313|Kerää kolikoita huoneista {0} kertaa
+314|Rakenna tai paranna {0} kertaa
+315|Paronitar Luumu
+316|Kapteeni Sammal
+317|Professori Levä
+318|Olga-mummi
+319|Pikku Vera
+320|Hra Teekuppi
+321|Neiti Kehäkukka
+322|Kapteenin aloitusarkku
+323|100 helmeä, kultainen laivakello ja purseri Folke, joka toteuttaa toiveen joka minuutti.
+324|Kaikki kyytiin
+325|Berit, Trooppinen paketti, kolme runkoväriä ja 300 helmeä.
+326|Luotsi Berit
+327|Kerää kolikot joka huoneesta ja tienaa poissa ollessasi 10 tuntia 4 tunnin sijaan.
+328|Trooppinen paketti
+329|Tikibaari, palmuallas ja kaksitoista trooppista koristetta.
+330|Helmipussi
+331|170 helmeä.
+332|Helmiaarre
+333|1 300 helmeä.
+334|Paras hinta
+335|Maata näkyvissä! {0} on saavutettu, Saltbullen on laiturissa ja vieraat ovat kirjoittaneet arvionsa.
+336|{0} seisoo laiturilla ja esittää aivan erityisen toiveen.
+337|Tross on löytänyt kannelta pullopostin. Se odottaa sinua.
+338|Majvor-täti on jättänyt hyttiisi lahjan.
+339|Meri on tänään tyyni. Minne Saltbullen lähtee seuraavaksi?
+340|Olen oman risteilylaivani kapteeni pelissä Boat Games: Cruise Tycoon. Tule kyytiin!
+341|Lumiukko
+342|Paperisydän
+343|Leija
+344|Maalattu muna
+345|Tulppaanit
+346|Rantapallo
+347|Päivänvarjo
+348|Vesimeloni
+349|Omenakori
+350|Kurpitsa
+351|Paperilyhty
+352|Pikkukuusi

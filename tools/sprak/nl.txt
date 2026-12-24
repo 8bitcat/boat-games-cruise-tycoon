@@ -1,0 +1,352 @@
+1|Nog {0}
+2|Alle havens, ruimtes en klassen zijn van jou!
+3|Hierna: {0}
+4|Niveau {0} van {1}
+5|{0}/min
+6|Nieuwe look en +15% op niveau {0}
+7|Volgend niveau: +{0}/min
+8|Verbeter
+9|Nog {0} munten · ongeveer {1}
+10|Helemaal verbeterd!
+11|Inrichten
+12|Verplaats
+13|Tik waar de ruimte moet komen.
+14|Eén ding in de ruimte geeft +5%. Kies wat je het mooist vindt.
+15|Weghalen
+16|Plaats
+17|Bouwen
+18|Ruimtes
+19|Werf
+20|Kleuren
+21|Alle plekken zijn bezet. Een groter schip geeft meer ruimtes.
+22|Volgende hut met een groter schip
+23|Nog {0}
+24|Crew
+25|Opleiden
+26|Inhuren
+27|{0} is aan boord!
+28|Topniveau
+29|Zeekaart
+30|Kapiteinshut
+31|Plank
+32|Gast
+33|Reis
+34|Vrienden
+35|Winkel
+36|Dank je wel!
+37|Probeer nu
+38|Schip verven
+39|Terug aan dek
+40|Te weinig parels
+41|Te weinig munten
+42|Gratis parels: het dagcadeau, de flessenpost, de eregast, een volle rij souvenirs en elke nieuwe scheepsklasse.
+43|Naar de eregast
+44|Je ruimtes verdienen dit in ongeveer {0}.
+45|Vaar uit en verdien meer
+46|Haal op uit de ruimtes
+47|Geborgen kist: {0} munten
+48|Aangemeerd bij {0}!
+49|Tickets
+50|Topscore!
+51|Sterren
+52|Bonus
+53|Vervul onderweg meer wensen voor vijf sterren.
+54|Ophalen
+55|Iets nieuws!
+56|Kaart
+57|Je schip is gegroeid!
+58|Nieuwe plekken voor ruimtes: {0}
+59|Elke ruimte verdient meer
+60|{0} parels
+61|Bouw een ruimte
+62|Volle rij souvenirs!
+63|{0} parels, {1} sterren en voorgoed +2% op alle ruimtes.
+64|Bekijk de plank
+65|Decoratie van de maand!
+66|Zet hem in een ruimte
+67|Dagcadeau
+68|Dag {0} aan boord
+69|Dag {0}
+70|Open het cadeau
+71|Het volgende cadeau komt morgen.
+72|Een gemiste dag kost je nooit iets.
+73|Welkom terug!
+74|Het schip heeft {0} lang munten verdiend. Langer redt het zich niet alleen.
+75|Het schip heeft {0} lang munten verdiend terwijl je weg was.
+76|Loods Berit zorgt 10 uur lang voor het schip. Deze keer had dat {0} munten extra opgeleverd.
+77|Huur Berit in
+78|Eenmalig aanbod · nog {0} uur
+79|Koop
+80|Als het schip aankomt
+81|Moet Tross het zeggen als je aankomt bij {0}?
+82|Ja, graag
+83|Niet nu
+84|De route vooruit
+85|Sterren: {0}
+86|Terug naar het schip
+87|Vaar voor meer sterren
+88|Pauze
+89|Verder
+90|Muziek
+91|Geluid
+92|Uitleg
+93|Taal
+94|Opties
+95|Startmenu
+96|Meer games
+97|Trillen
+98|Meldingen
+99|Toon de uitleg opnieuw
+100|Herstel aankopen
+101|Beoordeel de game
+102|Nodig een vriend uit
+103|Privacy
+104|Hulp
+105|Wis mijn vriendgegevens
+106|Wis vriendgegevens
+107|Je vriendcode, je vrienden en je resultaten worden van de server gewist. Het schip op deze telefoon blijft.
+108|Wissen
+109|Vriendgegevens
+110|Alles is gewist.
+111|Geen verbinding. Probeer het later opnieuw.
+112|Meer games van 8bitcat
+113|Bekijk
+114|Vriend toevoegen
+115|Typ de code van je vriend
+116|De code heeft zes cijfers.
+117|Geen schip heeft die code.
+118|Dat is je eigen code.
+119|Je vriendenlijst is vol.
+120|Ruimte
+121|Haven
+122|Scheepsklasse
+123|De mooiste reis van mijn leven!
+124|Er was echt aan alles gedacht.
+125|Ik ga nooit meer aan wal.
+126|Tross sliep de hele reis op mijn schoot.
+127|Mooi schip en een kalme zee.
+128|Volgende keer neem ik mijn zus mee.
+129|De koffie was bijna net zo lekker als de mijne.
+130|Mijn hoed waaide af, maar ik heb hem terug.
+131|Leuke reis. Ik miste een paar dingen aan boord.
+132|Ik vroeg om iets, maar er kwam niemand.
+133|Klein schip, groot hart.
+134|Met meer ruimtes kom ik terug.
+135|Berit haalt de munten op en verdient 10 uur lang
+136|Tikibar, palmenbad en 12 decoraties
+137|Drie nieuwe rompkleuren
+138|Een gouden scheepsbel op de brug
+139|Folke vervult elke minuut een wens
+140|Het grootste schip van allemaal. Tante Majvor is zo trots.
+141|Schip uitbouwen
+142|Geverfd
+143|Verven
+144|Je bent op weg naar {0}.
+145|Bekijk hoe de reis ging
+146|Een lange reis. Het schip vaart door terwijl je weg bent.
+147|Vervul onderweg wensen voor een betere beoordeling.
+148|Uitvaren
+149|Verborgen in de nevel
+150|{0} van 48 souvenirs
+151|Een volle rij: +2% op alle ruimtes
+152|Eregast van vandaag
+153|Morgen komt er een nieuwe gast aan boord.
+154|Aan dek
+155|Hij is van jou! Zet hem in een ruimte.
+156|{0} van {1} reizen deze maand
+157|Elke maand een nieuwe decoratie. Wat je hebt, blijft voorgoed van jou.
+158|Jouw code
+159|Nodig uit
+160|Hier zie je de schepen van je vrienden, met hun sterren van vandaag.
+161|Goed voor {0} kisten of {1} lange reizen op volle kracht.
+162|Geborgen kist
+163|{0} munten
+164|Morgen meer
+165|Eenmalige aankopen, geen abonnementen.
+166|De aankoop is gelukt, maar er kwam niets nieuws binnen. Tik in de winkel op Herstel aankopen.
+167|Wachten
+168|De aankoop wacht op goedkeuring. Hij komt vanzelf zodra hij is goedgekeurd.
+169|Deze keer niet
+170|De aankoop is niet gelukt en er is niets afgeschreven. Probeer het straks opnieuw.
+171|Dit is al van jou.
+172|Aankopen zijn beschikbaar in de App Store-versie.
+173|De App Store gaf geen antwoord. Probeer het straks opnieuw.
+174|Je aankopen zijn weer aan boord.
+175|Alles wat je hebt gekocht, is er al.
+176|Drie kisten per dag. Morgen heeft de zee er meer.
+177|De eregast is blij! Haal je beloning op in je hut.
+178|Er drijft iets in het water! Tik erop voor munten.
+179|Een wens! Tik op het wolkje voordat het verdwijnt.
+180|Welkom, kapitein! Ik ben tante Majvor, en de Saltbullen is nu van jou. Tik op de balie en laat de gasten aan boord.
+181|De gasten betalen voor hun hut. Tik op de munt.
+182|Maak de hut nu mooier. Tik erop.
+183|Een mooiere hut verdient elke minuut meer.
+184|Prachtig! Sluit dit en maak je klaar om uit te varen.
+185|Op zee verdienen de ruimtes dubbel zoveel. Trek aan de fluit!
+186|Meeuwenbaai ligt net om de landtong. Gooi de trossen los!
+187|De eerste keer volle kracht krijg je van mij. Tik erop!
+188|Munten, sterren en een souvenir. Allemaal voor jou!
+189|Er is een lege plek aan dek. Tik erop.
+190|Een zwembad, natuurlijk! Bouw het.
+191|Een gast heeft een wens. Tik op het wolkje!
+192|Je bent een geboren kapitein! Bouw ruimtes, vaar naar nieuwe havens en vul de plank met souvenirs. Ik zorg voor de balie.
+193|Tante Majvor legt {0} munten bij.
+194|In de ruimtes verzamelen zich munten. Tik of veeg om ze op te halen, en tik op een ruimte om die te verbeteren.
+195|Hier bouw je nieuwe ruimtes en een groter schip, en kies je een nieuwe kleur.
+196|Dankzij de crew verdienen de ruimtes meer.
+197|Kies een haven en vaar uit. Langere reizen geven meer sterren.
+198|Hier vind je souvenirs, de eregast en je vrienden.
+199|Behouden vaart, kapitein!
+200|Neem het roer
+201|Sla over
+202|Menu
+203|Cadeau
+204|Fles
+205|Tross heeft flessenpost gevonden!
+206|Naar {0}
+207|Volle kracht
+208|Hut
+209|Naar zee
+210|Spelen
+211|Koffiehoek
+212|Zwembad
+213|Eetzaal
+214|Zonnedek
+215|Speelkamer
+216|Cadeauwinkel
+217|Fruitbar
+218|Bibliotheek
+219|Bioscoop
+220|Gym
+221|Spa
+222|Minigolf
+223|Theater
+224|IJssalon
+225|Aquarium
+226|Waterglijbaan
+227|Kunstgalerie
+228|Sterrenwacht
+229|Balzaal
+230|Kleine veerboot
+231|Eilandveer
+232|Kuststomer
+233|Zonneschip
+234|Scherencruiser
+235|Plezierschip
+236|Grote cruiser
+237|Zeecruiser
+238|Koningscruiser
+239|Oceaanstomer
+240|Meeuwenbaai
+241|Bakeneiland
+242|Koraalbaai
+243|Citroenhaven
+244|Misteiland
+245|Noordscheer
+246|Palmensont
+247|Kruidenhaven
+248|IJsfjord
+249|Lantaarnstad
+250|Parelatol
+251|Kade Wereldeinde
+252|Ansichtkaart
+253|Sneeuwbol
+254|Mok
+255|Minimodel
+256|Steward
+257|Hutten verdienen meer.
+258|Kok
+259|Eetruimtes verdienen meer.
+260|Badmeester
+261|Zon- en zwemruimtes verdienen meer.
+262|Muzikant
+263|Vermaak verdient meer.
+264|Gastvrouw
+265|Rustige ruimtes en de cadeauwinkel verdienen meer.
+266|Machinist
+267|Tickets leveren meer op bij aankomst.
+268|Potplant
+269|Messing lamp
+270|Zeeschilderij
+271|Gestreept kleed
+272|Vlaggetjes
+273|Bloembak
+274|Staande klok
+275|Gouden anker
+276|Viskom
+277|Jukebox
+278|Oude globe
+279|Kapiteinsstoel
+280|Kleine palm
+281|Ananas
+282|Papegaai
+283|Fakkel
+284|Houten masker
+285|Kokosnoten
+286|Surfplank
+287|Hibiscus
+288|Trommel
+289|Flamingo
+290|Reuzenschelp
+291|Hangmat
+292|Sneeuwreis
+293|Hartenreis
+294|Vliegerreis
+295|Lentereis
+296|Tulpenreis
+297|Strandreis
+298|Zonnereis
+299|Meloenreis
+300|Oogstreis
+301|Pompoenreis
+302|Lantaarnreis
+303|Sparrenreis
+304|Schoorsteenrood
+305|Havenblauw
+306|Zeegroen
+307|Zonnegeel
+308|Avondpaars
+309|Koraalroze
+310|Nachtblauw
+311|Vervul {0} wensen
+312|Voltooi {0} reizen
+313|Haal {0} keer munten op uit ruimtes
+314|Bouw of verbeter {0} keer
+315|Barones Pruim
+316|Kapitein Mos
+317|Professor Kelp
+318|Oma Olga
+319|Kleine Vera
+320|Meneer Theekop
+321|Juffrouw Goudsbloem
+322|Startkist van de kapitein
+323|100 parels, een gouden scheepsbel en purser Folke, die elke minuut een wens vervult.
+324|Alles aan boord
+325|Berit, het Tropenpakket, drie rompkleuren en 300 parels.
+326|Loods Berit
+327|Haalt de munten uit alle ruimtes op en verdient 10 uur lang terwijl je weg bent, in plaats van 4.
+328|Tropenpakket
+329|Een tikibar, een palmenbad en twaalf tropische decoraties.
+330|Parelbuidel
+331|170 parels.
+332|Parelschat
+333|1.300 parels.
+334|Beste koop
+335|Land in zicht! De Saltbullen heeft aangemeerd bij {0} en de gasten hebben hun recensies geschreven.
+336|{0} staat op de kade en heeft een heel bijzondere wens.
+337|Tross heeft flessenpost gevonden op het dek. Die wacht op jou.
+338|Tante Majvor heeft een cadeau in je hut gelegd.
+339|De zee is kalm vandaag. Waar vaart de Saltbullen nu naartoe?
+340|Ik ben kapitein van mijn eigen cruiseschip in Boat Games: Cruise Tycoon. Kom aan boord!
+341|Sneeuwpop
+342|Papieren hart
+343|Vlieger
+344|Beschilderd ei
+345|Tulpen
+346|Strandbal
+347|Parasol
+348|Watermeloen
+349|Appelmand
+350|Pompoen
+351|Papieren lampion
+352|Kleine spar

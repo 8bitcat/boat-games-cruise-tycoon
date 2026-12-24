@@ -1,0 +1,352 @@
+1|{0} weitere
+2|Alle Häfen, Räume und Klassen gehören dir!
+3|Als Nächstes: {0}
+4|Stufe {0} von {1}
+5|{0}/Min.
+6|Neuer Look und +15 % ab Stufe {0}
+7|Nächste Stufe: +{0}/Min.
+8|Ausbauen
+9|Noch {0} Münzen · etwa {1}
+10|Voll ausgebaut!
+11|Einrichten
+12|Bewegen
+13|Tippe an, wo der Raum hin soll.
+14|Ein Teil im Raum bringt +5 %. Nimm das, was dir am besten gefällt.
+15|Entfernen
+16|Aufstellen
+17|Bauen
+18|Räume
+19|Werft
+20|Farben
+21|Alle Plätze sind belegt. Ein größeres Schiff bietet mehr Räume.
+22|Nächste Kabine mit größerem Schiff
+23|Noch {0}
+24|Crew
+25|Schulen
+26|Anheuern
+27|{0} ist an Bord!
+28|Höchststufe
+29|Seekarte
+30|Kapitänskabine
+31|Regal
+32|Gast
+33|Reise
+34|Freunde
+35|Shop
+36|Danke schön!
+37|Probier's aus
+38|Schiff streichen
+39|Zurück an Deck
+40|Perlen fehlen
+41|Münzen fehlen
+42|Gratis-Perlen: das Tagesgeschenk, die Flaschenpost, der Ehrengast, eine volle Souvenirreihe und jede neue Schiffsklasse.
+43|Zum Ehrengast
+44|Deine Räume verdienen das in etwa {0}.
+45|Ablegen und mehr verdienen
+46|In den Räumen einsammeln
+47|Geborgene Truhe: {0} Münzen
+48|Angelegt in {0}!
+49|Tickets
+50|Bestnote!
+51|Sterne
+52|Bonus
+53|Erfülle unterwegs mehr Wünsche, dann gibt es fünf Sterne.
+54|Sammeln
+55|Etwas Neues!
+56|Seekarte
+57|Dein Schiff ist gewachsen!
+58|Neue Plätze für Räume: {0}
+59|Jeder Raum verdient mehr
+60|{0} Perlen
+61|Raum bauen
+62|Volle Souvenirreihe!
+63|{0} Perlen, {1} Sterne und für immer +2 % auf alle Räume.
+64|Zum Regal
+65|Deko des Monats!
+66|In einen Raum stellen
+67|Tagesgeschenk
+68|Tag {0} an Bord
+69|Tag {0}
+70|Geschenk öffnen
+71|Das nächste Geschenk kommt morgen.
+72|Ein verpasster Tag nimmt dir nie etwas weg.
+73|Willkommen zurück!
+74|Das Schiff hat Münzen verdient. Dauer: {0}. Länger kommt es allein nicht zurecht.
+75|Während du weg warst, hat das Schiff Münzen verdient. Dauer: {0}.
+76|Lotsin Berit kümmert sich 10 Stunden lang um das Schiff. Diesmal wären das {0} Münzen mehr gewesen.
+77|Berit anheuern
+78|Einmaliges Angebot · noch {0} Std.
+79|Kaufen
+80|Wenn das Schiff ankommt
+81|Soll Tross dir Bescheid geben, wenn {0} erreicht ist?
+82|Ja, gern
+83|Nicht jetzt
+84|Der Weg voraus
+85|Sterne: {0}
+86|Zurück zum Schiff
+87|Für mehr Sterne segeln
+88|Pause
+89|Weiter
+90|Musik
+91|Töne
+92|Hilfe
+93|Sprache
+94|Optionen
+95|Startmenü
+96|Mehr Spiele
+97|Vibration
+98|Erinnerungen
+99|Einführung noch mal zeigen
+100|Käufe wiederherstellen
+101|Spiel bewerten
+102|Freunde einladen
+103|Datenschutz
+104|Support
+105|Meine Freundesdaten löschen
+106|Freundesdaten löschen
+107|Dein Freundescode, deine Freunde und deine Ergebnisse werden vom Server gelöscht. Das Schiff auf diesem Handy bleibt.
+108|Löschen
+109|Freundesdaten
+110|Alles ist gelöscht.
+111|Keine Verbindung. Versuch es später noch mal.
+112|Mehr Spiele von 8bitcat
+113|Zeigen
+114|Neuer Freund
+115|Code deines Freundes
+116|Der Code hat sechs Ziffern.
+117|Kein Schiff hat diesen Code.
+118|Das ist dein eigener Code.
+119|Deine Freundesliste ist voll.
+120|Raum
+121|Hafen
+122|Schiffsklasse
+123|Die schönste Reise meines Lebens!
+124|Hier wurde an alles gedacht.
+125|Ich gehe nie wieder an Land.
+126|Tross hat den ganzen Weg auf meinem Schoß geschlafen.
+127|Schönes Schiff und ruhige See.
+128|Nächstes Mal bringe ich meine Schwester mit.
+129|Der Kaffee war fast so gut wie meiner.
+130|Mein Hut flog davon, aber ich habe ihn wieder.
+131|Nette Reise. Ein paar Dinge haben mir an Bord gefehlt.
+132|Ich habe um etwas gebeten, aber niemand kam.
+133|Kleines Schiff, großes Herz.
+134|Mit mehr Räumen komme ich wieder.
+135|Berit sammelt die Münzen ein und verdient 10 Stunden lang
+136|Tikibar, Palmenpool und 12 Dekos
+137|Drei neue Rumpffarben
+138|Eine goldene Schiffsglocke auf der Brücke
+139|Folke erfüllt jede Minute einen Wunsch
+140|Das größte Schiff von allen. Tante Majvor ist so stolz.
+141|Schiff ausbauen
+142|Gestrichen
+143|Streichen
+144|Du bist auf dem Weg nach {0}.
+145|Schau, wie die Reise war
+146|Eine lange Reise. Das Schiff fährt weiter, während du weg bist.
+147|Erfülle unterwegs Wünsche für eine bessere Bewertung.
+148|Ablegen
+149|Im Dunst verborgen
+150|{0} von 48 Souvenirs
+151|Eine volle Reihe: +2 % auf alle Räume
+152|Ehrengast des Tages
+153|Morgen kommt ein neuer Gast an Bord.
+154|An Deck
+155|Sie gehört dir! Stell sie in einen Raum.
+156|{0} von {1} Reisen in diesem Monat
+157|Jeden Monat eine neue Deko. Was du hast, gehört dir für immer.
+158|Dein Code
+159|Einladen
+160|Hier siehst du die Schiffe deiner Freunde und ihre Sterne von heute.
+161|Reicht für bis zu {0} Truhen oder {1} lange Reisen mit voller Kraft.
+162|Geborgene Truhe
+163|{0} Münzen
+164|Morgen mehr
+165|Einmalige Käufe, keine Abos.
+166|Der Kauf hat geklappt, aber es kam nichts Neues an. Tippe im Shop auf Käufe wiederherstellen.
+167|Wartet
+168|Der Kauf wartet auf Genehmigung. Er kommt von selbst an, sobald er genehmigt ist.
+169|Diesmal nicht
+170|Der Kauf hat nicht geklappt und es wurde nichts abgebucht. Versuch es in einer Weile noch mal.
+171|Das gehört dir schon.
+172|Käufe gibt es in der App-Store-Version.
+173|Der App Store hat nicht geantwortet. Versuch es in einer Weile noch mal.
+174|Deine Käufe sind wieder an Bord.
+175|Alles, was du gekauft hast, ist schon da.
+176|Drei Truhen am Tag. Morgen hat das Meer neue.
+177|Der Ehrengast ist glücklich! Hol dir die Belohnung in der Kapitänskabine.
+178|Da schwimmt etwas! Tippe es an und hol dir Münzen.
+179|Ein Wunsch! Tippe die Blase an, bevor sie verschwindet.
+180|Willkommen an Bord! Ich bin Tante Majvor, und die Saltbullen gehört jetzt dir. Tippe auf die Rezeption und lass die Gäste an Bord.
+181|Die Gäste bezahlen ihre Kabine. Tippe auf die Münze.
+182|Mach die Kabine jetzt schöner. Tippe sie an.
+183|Eine schönere Kabine verdient jede Minute mehr.
+184|Wunderbar! Schließ das Fenster und mach dich bereit zum Ablegen.
+185|Auf See verdienen die Räume doppelt so viel. Zieh an der Pfeife!
+186|Möwenbucht liegt gleich hinter der Landspitze. Leinen los!
+187|Die erste volle Kraft geht auf mich. Tippe drauf!
+188|Münzen, Sterne und ein Souvenir. Alles für dich!
+189|An Deck ist noch ein Platz frei. Tippe ihn an.
+190|Ein Pool, na klar! Bau ihn.
+191|Ein Gast wünscht sich etwas. Tippe auf die Blase!
+192|Du bist wie gemacht fürs Ruder! Bau Räume, fahr zu neuen Häfen und füll das Regal mit Souvenirs. Ich kümmere mich um die Rezeption.
+193|Tante Majvor legt {0} Münzen dazu.
+194|In den Räumen sammeln sich Münzen. Tippe oder wische zum Einsammeln, und tippe auf einen Raum, um ihn auszubauen.
+195|Hier baust du neue Räume und ein größeres Schiff und wählst eine neue Farbe.
+196|Mit der Crew verdienen die Räume mehr.
+197|Wähle einen Hafen und leg ab. Längere Reisen bringen mehr Sterne.
+198|Hier findest du Souvenirs, den Ehrengast und deine Freunde.
+199|Gute Fahrt, Käpt'n!
+200|Ans Ruder
+201|Auslassen
+202|Menü
+203|Geschenk
+204|Flasche
+205|Tross hat eine Flaschenpost gefunden!
+206|Nach {0}
+207|Volle Kraft
+208|Kabine
+209|Leinen los
+210|Spielen
+211|Kaffee-Ecke
+212|Pool
+213|Speisesaal
+214|Sonnendeck
+215|Spielzimmer
+216|Souvenirshop
+217|Saftbar
+218|Bücherei
+219|Kino
+220|Gym
+221|Spa
+222|Minigolf
+223|Theater
+224|Eisbar
+225|Aquarium
+226|Wasserrutsche
+227|Kunstgalerie
+228|Sternwarte
+229|Ballsaal
+230|Kleine Fähre
+231|Inselfähre
+232|Küstendampfer
+233|Sonnenboot
+234|Schärenkreuzer
+235|Vergnügungsschiff
+236|Großer Kreuzer
+237|Hochseekreuzer
+238|Königskreuzer
+239|Ozeanriese
+240|Möwenbucht
+241|Leuchtholm
+242|Korallenbucht
+243|Zitronenhafen
+244|Nebelholm
+245|Nordschären
+246|Palmsund
+247|Gewürzhafen
+248|Eisfjord
+249|Laternenstadt
+250|Perlenatoll
+251|Weltendkai
+252|Postkarte
+253|Schneekugel
+254|Becher
+255|Minimodell
+256|Steward
+257|Kabinen verdienen mehr.
+258|Koch
+259|Speiseräume verdienen mehr.
+260|Bademeister
+261|Sonnen- und Poolräume verdienen mehr.
+262|Musiker
+263|Unterhaltung verdient mehr.
+264|Hostess
+265|Ruhige Räume und der Souvenirshop verdienen mehr.
+266|Maschinist
+267|Tickets bringen bei der Ankunft mehr ein.
+268|Topfpflanze
+269|Messinglampe
+270|Meeresbild
+271|Streifenteppich
+272|Wimpel
+273|Blumenkasten
+274|Standuhr
+275|Goldener Anker
+276|Goldfischglas
+277|Jukebox
+278|Alter Globus
+279|Kapitänsstuhl
+280|Kleine Palme
+281|Ananas
+282|Papagei
+283|Fackel
+284|Holzmaske
+285|Kokosnüsse
+286|Surfbrett
+287|Hibiskus
+288|Trommel
+289|Flamingo
+290|Riesenmuschel
+291|Hängematte
+292|Schneereise
+293|Herzreise
+294|Drachenreise
+295|Frühlingsreise
+296|Tulpenreise
+297|Strandreise
+298|Sonnenreise
+299|Melonenreise
+300|Erntereise
+301|Kürbisreise
+302|Laternenreise
+303|Fichtenreise
+304|Schornsteinrot
+305|Hafenblau
+306|Seegrün
+307|Sonnengelb
+308|Abendviolett
+309|Korallenrosa
+310|Nachtblau
+311|Erfülle {0} Wünsche
+312|Beende {0} Reisen
+313|Sammle {0}-mal Münzen aus Räumen
+314|Baue oder verbessere {0}-mal
+315|Baronin Pflaume
+316|Kapitän Moos
+317|Professor Tang
+318|Oma Olga
+319|Kleine Vera
+320|Herr Teetasse
+321|Frau Ringelblume
+322|Startkiste des Kapitäns
+323|100 Perlen, eine goldene Schiffsglocke und Zahlmeister Folke, der jede Minute einen Wunsch erfüllt.
+324|Alles an Bord
+325|Berit, das Tropenpaket, drei Rumpffarben und 300 Perlen.
+326|Lotsin Berit
+327|Sammelt die Münzen in allen Räumen ein und verdient 10 statt 4 Stunden lang, während du weg bist.
+328|Tropenpaket
+329|Eine Tikibar, ein Palmenpool und zwölf tropische Dekos.
+330|Perlenbeutel
+331|170 Perlen.
+332|Perlenschatz
+333|1.300 Perlen.
+334|Bester Preis
+335|Land in Sicht! Die Saltbullen hat in {0} angelegt und die Gäste haben ihre Bewertungen geschrieben.
+336|{0} steht am Kai und hat einen ganz besonderen Wunsch.
+337|Tross hat an Deck eine Flaschenpost gefunden. Sie wartet auf dich.
+338|Tante Majvor hat dir ein Geschenk in die Kabine gelegt.
+339|Das Meer ist heute ruhig. Wohin fährt die Saltbullen als Nächstes?
+340|In Boat Games: Cruise Tycoon habe ich das Kommando über mein eigenes Kreuzfahrtschiff. Komm an Bord!
+341|Schneemann
+342|Papierherz
+343|Drachen
+344|Bemaltes Ei
+345|Tulpen
+346|Wasserball
+347|Schirm
+348|Wassermelone
+349|Apfelkorb
+350|Kürbis
+351|Papierlaterne
+352|Kleine Fichte

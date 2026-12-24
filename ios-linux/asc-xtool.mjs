@@ -71,7 +71,7 @@ async function signering(ut) {
   // App ID:ts förmågor styr vad profilen tillåter: push (aps-environment i App.entitlements) och köp i appen.
   // Utan PUSH_NOTIFICATIONS här avvisar Apple bygget med ITMS-90163 (Dawnkeep Heroes bygge 1, 13 dec).
   const har = new Set((await alla(`/v1/bundleIds/${bid.id}/bundleIdCapabilities`)).map((c) => c.attributes.capabilityType));
-  // Museum Tycoon har inget Game Center (än)
+  // Spelet har inget Game Center (än)
   for (const typ of ['PUSH_NOTIFICATIONS', 'IN_APP_PURCHASE']) {
     if (har.has(typ)) continue;
     await call('POST', '/v1/bundleIdCapabilities', { data: { type: 'bundleIdCapabilities', attributes: { capabilityType: typ }, relationships: { bundleId: rel('bundleIds', bid.id) } } });

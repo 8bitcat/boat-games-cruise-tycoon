@@ -1,0 +1,352 @@
+1|{0} lagi
+2|Semua pelabuhan, bilik dan kelas kini milik awak!
+3|Seterusnya: {0}
+4|Tahap {0} daripada {1}
+5|{0}/min
+6|Rupa baharu dan +15% pada tahap {0}
+7|Tahap seterusnya: +{0}/min
+8|Naik taraf
+9|Perlu {0} syiling lagi · kira-kira {1}
+10|Sudah tahap penuh!
+11|Hias
+12|Alih
+13|Ketik tempat untuk bilik ini.
+14|Satu barang di dalam bilik memberi +5%. Pilih yang paling awak suka.
+15|Buang
+16|Letak
+17|Bina
+18|Bilik
+19|Limbungan
+20|Warna
+21|Semua tempat sudah penuh. Kapal yang lebih besar memuatkan lebih banyak bilik.
+22|Kabin seterusnya dengan kapal lebih besar
+23|Perlu {0} lagi
+24|Krew
+25|Latih
+26|Upah
+27|{0} sudah naik ke kapal!
+28|Tahap puncak
+29|Peta laut
+30|Kabin kapten
+31|Rak
+32|Tetamu
+33|Pelayaran
+34|Kawan
+35|Kedai
+36|Terima kasih!
+37|Cuba sekarang
+38|Cat kapal
+39|Kembali ke dek
+40|Mutiara tak cukup
+41|Syiling tak cukup
+42|Mutiara percuma: hadiah harian, botol, tetamu kehormat, sebaris penuh cenderamata dan setiap kelas kapal baharu.
+43|Lihat tetamu kehormat
+44|Bilik awak akan memperolehnya dalam kira-kira {0}.
+45|Belayar dan raih lebih banyak
+46|Kutip dari bilik
+47|Peti dari laut: {0} syiling
+48|Berlabuh di {0}!
+49|Tiket
+50|Nilai tertinggi!
+51|Bintang
+52|Bonus
+53|Tunaikan lebih banyak hajat sepanjang jalan untuk lima bintang.
+54|Kutip
+55|Ada yang baharu!
+56|Peta
+57|Kapal awak makin besar!
+58|Tempat baharu untuk bilik: {0}
+59|Setiap bilik menjana lebih banyak
+60|{0} mutiara
+61|Bina bilik
+62|Baris cenderamata penuh!
+63|{0} mutiara, {1} bintang dan +2% untuk setiap bilik selama-lamanya.
+64|Lihat rak
+65|Hiasan bulan ini!
+66|Letak di dalam bilik
+67|Hadiah harian
+68|Hari ke-{0} di kapal
+69|Hari {0}
+70|Buka hadiah
+71|Hadiah seterusnya tiba esok.
+72|Terlepas sehari pun, tiada apa yang hilang.
+73|Selamat kembali!
+74|Kapal mengumpul syiling selama {0}. Setakat itu sahaja kapal mampu bersendirian.
+75|Kapal mengumpul syiling selama {0} semasa awak tiada.
+76|Juru Pandu Berit menjaga kapal selama 10 jam. Kali ini awak boleh dapat {0} syiling lagi.
+77|Upah Berit
+78|Ditawarkan sekali sahaja · tinggal {0} jam
+79|Beli
+80|Apabila kapal tiba
+81|Nak Tross beritahu apabila awak tiba di {0}?
+82|Ya, boleh
+83|Nanti dulu
+84|Laluan di hadapan
+85|Bintang: {0}
+86|Kembali ke kapal
+87|Belayar demi bintang
+88|Dijeda
+89|Teruskan
+90|Muzik
+91|Bunyi
+92|Panduan
+93|Bahasa
+94|Tetapan
+95|Menu mula
+96|Permainan lain
+97|Getaran
+98|Peringatan
+99|Tunjuk panduan semula
+100|Pulihkan pembelian
+101|Nilaikan permainan
+102|Jemput kawan
+103|Privasi
+104|Bantuan
+105|Padam data kawan saya
+106|Padam data kawan
+107|Kod kawan, senarai kawan dan keputusan awak akan dipadam daripada pelayan. Kapal pada telefon ini kekal.
+108|Padam
+109|Data kawan
+110|Semuanya sudah dipadam.
+111|Tiada sambungan. Cuba lagi nanti.
+112|Permainan lain daripada 8bitcat
+113|Lihat
+114|Tambah kawan
+115|Taip kod kawan awak
+116|Kod ini ada enam digit.
+117|Tiada kapal dengan kod itu.
+118|Itu kod awak sendiri.
+119|Senarai kawan awak sudah penuh.
+120|Bilik
+121|Pelabuhan
+122|Kelas kapal
+123|Percutian terbaik dalam hidup saya!
+124|Semuanya sudah difikirkan.
+125|Saya tak mahu naik ke darat lagi.
+126|Tross tidur di riba saya sepanjang jalan.
+127|Kapal yang cantik dan laut yang tenang.
+128|Lain kali saya akan bawa adik perempuan saya.
+129|Kopinya hampir sesedap kopi saya.
+130|Topi saya diterbangkan angin, tapi saya dapat balik.
+131|Perjalanan yang seronok. Cuma ada beberapa benda yang kurang di kapal.
+132|Saya minta sesuatu, tapi tiada siapa datang.
+133|Kapal kecil, hati besar.
+134|Tambah bilik lagi, nanti saya datang semula.
+135|Berit mengutip syiling dan terus menjana selama 10 jam
+136|Bar tiki, kolam palma dan 12 hiasan
+137|Tiga warna badan kapal baharu
+138|Loceng kapal emas di anjungan
+139|Folke menunaikan satu hajat setiap minit
+140|Kapal yang paling besar. Mak Cik Majvor bangga sungguh.
+141|Bina kapal
+142|Siap dicat
+143|Cat
+144|Awak dalam perjalanan ke {0}.
+145|Lihat hasil pelayaran
+146|Perjalanan yang jauh. Kapal terus belayar semasa awak tiada.
+147|Tunaikan hajat sepanjang jalan untuk nilai yang lebih baik.
+148|Belayar
+149|Di sebalik kabus
+150|{0} daripada 48 cenderamata
+151|Sebaris penuh: +2% untuk setiap bilik
+152|Tetamu kehormat hari ini
+153|Esok tetamu baharu akan naik ke kapal.
+154|Ke dek
+155|Ini milik awak! Letak di dalam bilik.
+156|{0} daripada {1} pelayaran bulan ini
+157|Hiasan baharu setiap bulan. Yang sudah awak miliki kekal milik awak.
+158|Kod awak
+159|Jemput
+160|Kapal kawan-kawan muncul di sini, bersama bintang mereka untuk hari ini.
+161|Cukup untuk {0} peti atau {1} perjalanan jauh pada laju penuh.
+162|Peti dari laut
+163|{0} syiling
+164|Esok ada lagi
+165|Pembelian sekali sahaja, tiada langganan.
+166|Pembelian berjaya, tetapi tiada apa yang baharu tiba. Ketik Pulihkan pembelian di kedai.
+167|Menunggu
+168|Pembelian sedang menunggu kelulusan. Ia akan tiba sendiri apabila diluluskan.
+169|Tak berjaya kali ini
+170|Pembelian tidak berjaya dan tiada bayaran dikenakan. Cuba lagi sebentar nanti.
+171|Ini sudah milik awak.
+172|Pembelian boleh dibuat dalam versi App Store.
+173|App Store tidak menjawab. Cuba lagi sebentar nanti.
+174|Pembelian awak sudah kembali ke kapal.
+175|Semua yang awak beli sudah ada di sini.
+176|Tiga peti sehari. Esok laut ada lagi.
+177|Tetamu kehormat gembira! Kutip ganjaran di kabin.
+178|Ada sesuatu di dalam air! Ketik untuk dapat syiling.
+179|Ada hajat! Ketik buih itu sebelum hilang.
+180|Selamat datang, Kapten! Saya Mak Cik Majvor, dan Saltbullen kini milik awak. Ketik kaunter dan benarkan tetamu naik ke kapal.
+181|Tetamu membayar untuk kabin mereka. Ketik syiling itu.
+182|Sekarang cantikkan kabin itu. Ketik kabin itu.
+183|Kabin yang lebih baik menjana lebih banyak setiap minit.
+184|Cantik! Tutup dan bersedia untuk belayar.
+185|Di laut, bilik menjana dua kali ganda. Tarik wisel!
+186|Teluk Camar betul-betul di sebalik tanjung. Belayar!
+187|Laju penuh pertama saya belanja. Ketik!
+188|Syiling, bintang dan cenderamata. Semuanya milik awak!
+189|Ada tempat kosong di dek. Ketik tempat itu.
+190|Kolam renang, mestilah! Bina sekarang.
+191|Seorang tetamu mahukan sesuatu. Ketik buih itu!
+192|Awak memang dilahirkan sebagai kapten! Bina bilik, belayar ke pelabuhan baharu dan penuhkan rak dengan cenderamata. Biar saya jaga kaunter.
+193|Mak Cik Majvor menyumbang {0} syiling.
+194|Syiling terkumpul di dalam bilik. Ketik atau leret untuk mengutip, dan ketik bilik untuk menaik tarafnya.
+195|Di sini awak boleh bina bilik baharu, kapal lebih besar dan pilih warna baharu.
+196|Krew membantu bilik menjana lebih banyak.
+197|Pilih pelabuhan dan belayar. Perjalanan lebih jauh memberi lebih banyak bintang.
+198|Cenderamata, tetamu kehormat dan kawan-kawan awak ada di sini.
+199|Selamat belayar, Kapten!
+200|Pegang kemudi
+201|Langkau
+202|Menu
+203|Hadiah
+204|Botol
+205|Tross terjumpa pesanan dalam botol!
+206|Ke {0}
+207|Laju penuh
+208|Kabin
+209|Bertolak
+210|Main
+211|Sudut kopi
+212|Kolam
+213|Ruang makan
+214|Dek suria
+215|Bilik mainan
+216|Kedai hadiah
+217|Bar buah
+218|Pustaka
+219|Pawagam
+220|Gim
+221|Spa
+222|Golf mini
+223|Teater
+224|Bar aiskrim
+225|Akuarium
+226|Gelongsor air
+227|Galeri seni
+228|Balai cerap
+229|Dewan tari
+230|Feri kecil
+231|Feri pulau
+232|Kapal wap pesisir
+233|Kapal suria
+234|Kapal kepulauan
+235|Kapal persiaran
+236|Persiaran agung
+237|Persiaran samudera
+238|Persiaran diraja
+239|Kapal lautan
+240|Teluk Camar
+241|Pulau Suar
+242|Teluk Karang
+243|Pelabuhan Lemon
+244|Pulau Kabus
+245|Batu Utara
+246|Selat Palma
+247|Bandar Rempah
+248|Fjord Ais
+249|Kota Tanglung
+250|Atol Mutiara
+251|Dermaga Hujung Dunia
+252|Poskad
+253|Glob salji
+254|Kole
+255|Model mini
+256|Pramugara
+257|Hasil kabin naik.
+258|Cef
+259|Hasil bilik makanan naik.
+260|Penyelamat
+261|Hasil bilik berjemur dan kolam naik.
+262|Pemuzik
+263|Hasil bilik hiburan naik.
+264|Hos
+265|Hasil bilik tenang dan kedai hadiah naik.
+266|Jurutera
+267|Tiket memberi lebih banyak apabila tiba.
+268|Pokok pasu
+269|Lampu tembaga
+270|Lukisan laut
+271|Ambal belang
+272|Bunting
+273|Kotak bunga
+274|Jam bandul
+275|Sauh emas
+276|Balang ikan
+277|Peti muzik
+278|Glob lama
+279|Kerusi kapten
+280|Palma kecil
+281|Nanas
+282|Nuri
+283|Obor
+284|Topeng kayu
+285|Kelapa
+286|Papan luncur
+287|Bunga raya
+288|Dram
+289|Flamingo
+290|Siput gergasi
+291|Buaian
+292|Pelayaran Salji
+293|Pelayaran Hati
+294|Pelayaran Wau
+295|Pelayaran Musim Bunga
+296|Pelayaran Tulip
+297|Pelayaran Pantai
+298|Pelayaran Suria
+299|Pelayaran Tembikai
+300|Pelayaran Tuaian
+301|Pelayaran Labu
+302|Pelayaran Tanglung
+303|Pelayaran Spruce
+304|Merah corong
+305|Biru pelabuhan
+306|Hijau laut
+307|Kuning ceria
+308|Ungu senja
+309|Jambu karang
+310|Biru malam
+311|Tunaikan {0} hajat
+312|Tamatkan {0} pelayaran
+313|Kutip syiling dari bilik {0} kali
+314|Bina atau naik taraf {0} kali
+315|Baroness Plum
+316|Kapten Lumut
+317|Profesor Rumpai
+318|Nenek Olga
+319|Si Kecil Vera
+320|Encik Cawan
+321|Cik Marigold
+322|Peti Permulaan Kapten
+323|100 mutiara, loceng kapal emas dan bendahari Folke yang menunaikan satu hajat setiap minit.
+324|Semua di Kapal
+325|Berit, Pakej Tropika, tiga warna badan kapal dan 300 mutiara.
+326|Juru Pandu Berit
+327|Mengutip syiling di setiap bilik dan terus menjana selama 10 jam semasa awak tiada, bukan 4 jam sahaja.
+328|Pakej Tropika
+329|Bar tiki, kolam palma dan dua belas hiasan tropika.
+330|Uncang Mutiara
+331|170 mutiara.
+332|Harta Mutiara
+333|1,300 mutiara.
+334|Paling berbaloi
+335|Daratan di hadapan! Saltbullen sudah berlabuh di {0} dan para tetamu sudah menulis ulasan.
+336|{0} sedang berdiri di dermaga dan ada hajat yang sangat istimewa.
+337|Tross terjumpa pesanan dalam botol di dek. Ia sedang menunggu awak.
+338|Mak Cik Majvor sudah meletakkan hadiah di kabin awak.
+339|Laut tenang hari ini. Ke mana Saltbullen akan belayar selepas ini?
+340|Saya kapten kapal persiaran saya sendiri dalam Boat Games: Cruise Tycoon. Jom naik!
+341|Orang salji
+342|Hati kertas
+343|Wau
+344|Telur berwarna
+345|Tulip
+346|Bola pantai
+347|Payung
+348|Tembikai
+349|Bakul epal
+350|Labu
+351|Tanglung kertas
+352|Spruce kecil

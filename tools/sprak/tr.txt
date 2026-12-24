@@ -1,0 +1,352 @@
+1|{0} tane daha
+2|Bütün limanlar, odalar ve sınıflar senin!
+3|Sırada: {0}
+4|Seviye {0} / {1}
+5|{0}/dk
+6|{0}. seviyede yeni görünüm ve +%15
+7|Sonraki seviye: +{0}/dk
+8|Yükselt
+9|{0} altın kaldı · yaklaşık {1}
+10|Son seviyede!
+11|Süsle
+12|Taşı
+13|Odanın duracağı yere dokun.
+14|Odadaki bir eşya +%5 kazandırır. En sevdiğini seç.
+15|Kaldır
+16|Koy
+17|İnşa et
+18|Odalar
+19|Tersane
+20|Renkler
+21|Bütün yerler dolu. Daha büyük bir gemide daha çok oda olur.
+22|Sonraki kamara daha büyük bir gemiyle
+23|{0} kaldı
+24|Ekip
+25|Eğit
+26|İşe al
+27|{0} artık gemide!
+28|Son seviye
+29|Harita
+30|Kaptan kamarası
+31|Raf
+32|Konuk
+33|Sefer
+34|Dostlar
+35|Mağaza
+36|Teşekkürler!
+37|Şimdi dene
+38|Gemiyi boya
+39|Güverteye dön
+40|İnci yetmiyor
+41|Altın yetmiyor
+42|Bedava inciler: günlük hediye, şişe, onur konuğu, dolu bir hatıra sırası ve her yeni gemi sınıfı.
+43|Onur konuğunu gör
+44|Odaların bunu yaklaşık şu sürede kazanır: {0}.
+45|Yelken aç, daha çok kazan
+46|Odalardan topla
+47|Batık sandık: {0} altın
+48|Vardık: {0}!
+49|Biletler
+50|Tam puan!
+51|Yıldızlar
+52|Bonus
+53|Beş yıldız için yolda daha çok dilek yerine getir.
+54|Topla
+55|Yeni bir şey var!
+56|Harita
+57|Gemin büyüdü!
+58|Odalar için yeni yerler: {0}
+59|Her oda daha çok kazandırır
+60|{0} inci
+61|Oda inşa et
+62|Hatıra sırası tamam!
+63|{0} inci, {1} yıldız ve her odaya kalıcı +%2.
+64|Rafı gör
+65|Ayın süsü!
+66|Bir odaya koy
+67|Günlük hediye
+68|Gemide {0}. gün
+69|{0}. gün
+70|Hediyeyi aç
+71|Sonraki hediye yarın gelecek.
+72|Bir gün kaçırırsan hiçbir şey kaybetmezsin.
+73|Tekrar hoş geldin!
+74|Geminin altın kazandığı süre: {0}. Tek başına ancak bu kadar idare edebiliyor.
+75|Sen yokken geminin altın kazandığı süre: {0}.
+76|Kılavuz Berit gemiye 10 saat göz kulak olur. Bu sefer {0} altın daha kazanırdın.
+77|Berit'i işe al
+78|Tek seferlik teklif · {0} sa kaldı
+79|Al
+80|Gemi vardığında
+81|{0} göründüğünde Tross sana haber versin mi?
+82|Evet, lütfen
+83|Şimdi değil
+84|Önümüzdeki yol
+85|Yıldızlar: {0}
+86|Gemiye dön
+87|Yıldızlar için yelken aç
+88|Durakladı
+89|Devam et
+90|Müzik
+91|Sesler
+92|Rehber
+93|Dil
+94|Ayarlar
+95|Ana menü
+96|Diğer oyunlar
+97|Titreşim
+98|Hatırlatmalar
+99|Rehberi tekrar göster
+100|Satın alımları geri yükle
+101|Oyunu puanla
+102|Arkadaş davet et
+103|Gizlilik
+104|Destek
+105|Arkadaş verilerimi sil
+106|Arkadaş verilerini sil
+107|Arkadaş kodun, arkadaşların ve sonuçların sunucudan silinir. Bu telefondaki gemin kalır.
+108|Sil
+109|Arkadaş verileri
+110|Her şey silindi.
+111|Bağlantı yok. Daha sonra tekrar dene.
+112|8bitcat'ten diğer oyunlar
+113|Gör
+114|Arkadaş ekle
+115|Arkadaşının kodunu yaz
+116|Kod altı rakamdan oluşur.
+117|Bu koda sahip bir gemi yok.
+118|Bu senin kendi kodun.
+119|Arkadaş listen dolu.
+120|Oda
+121|Liman
+122|Gemi sınıfı
+123|Hayatımın en güzel yolculuğu!
+124|Her şey düşünülmüş.
+125|Bir daha asla karaya çıkmam.
+126|Tross yol boyunca kucağımda uyudu.
+127|Harika gemi, sakin deniz.
+128|Bir dahaki sefere kız kardeşimi de getireceğim.
+129|Kahve neredeyse benimki kadar güzeldi.
+130|Şapkam uçtu ama geri aldım.
+131|Güzel yolculuktu. Gemide birkaç şey eksikti.
+132|Bir şey istedim ama kimse gelmedi.
+133|Küçük gemi, kocaman yürek.
+134|Daha çok oda olursa yine gelirim.
+135|Berit altınları toplar ve 10 saat kazandırır
+136|Tiki bar, palmiyeli havuz ve 12 süs
+137|Üç yeni gövde rengi
+138|Köprü üstünde altın bir gemi çanı
+139|Folke her dakika bir dilek yerine getirir
+140|Gemilerin en büyüğü. Majvor Hala gurur duyuyor.
+141|Gemiyi inşa et
+142|Boyandı
+143|Boya
+144|Yoldasın! Rota: {0}.
+145|Seferin nasıl geçtiğini gör
+146|Uzun bir yolculuk. Sen yokken de gemi yoluna devam eder.
+147|Daha iyi bir puan için yolda dilekleri yerine getir.
+148|Yelken aç
+149|Sislerin ardında
+150|{0} / 48 hatıra
+151|Dolu bir sıra: her odaya +%2
+152|Günün onur konuğu
+153|Yarın gemiye yeni bir konuk gelecek.
+154|Güverteye
+155|Artık senin! Bir odaya koy.
+156|Bu ay {0} / {1} sefer
+157|Her ay yeni bir süs. Aldıkların hep senin kalır.
+158|Kodun
+159|Çağır
+160|Arkadaşlarının gemileri, günün yıldızlarıyla birlikte burada görünür.
+161|En çok {0} sandığa ya da tam yolda {1} uzun sefere yeter.
+162|Batık sandık
+163|{0} altın
+164|Devamı yarın
+165|Tek seferlik alımlar, abonelik yok.
+166|Satın alma tamamlandı ama yeni bir şey gelmedi. Mağazada Satın alımları geri yükle düğmesine dokun.
+167|Bekliyor
+168|Satın alma onay bekliyor. Onaylanınca kendiliğinden gelecek.
+169|Bu sefer olmadı
+170|Satın alma tamamlanmadı ve ücret alınmadı. Biraz sonra tekrar dene.
+171|Bu zaten senin.
+172|Satın alımlar App Store sürümünde yapılabilir.
+173|App Store yanıt vermedi. Biraz sonra tekrar dene.
+174|Satın aldıkların yeniden gemide.
+175|Satın aldığın her şey zaten burada.
+176|Günde üç sandık. Denizde yarın yenileri olacak.
+177|Onur konuğu çok mutlu! Ödülünü kamaradan topla.
+178|Suda bir şey var! Altın için dokun.
+179|Bir dilek! Baloncuk kaybolmadan ona dokun.
+180|Hoş geldin Kaptan! Ben Majvor Hala, Saltbullen artık senin. Resepsiyona dokun da misafirler gemiye binsin.
+181|Misafirler kamaraları için ödeme yapar. Altına dokun.
+182|Şimdi kamarayı güzelleştir. Ona dokun.
+183|Daha iyi bir kamara her dakika daha çok kazandırır.
+184|Harika! Kapat ve denize açılmaya hazırlan.
+185|Denizde odalar iki kat kazandırır. Düdüğü çek!
+186|Martı Koyu burnun hemen ardında. Yelken aç!
+187|İlk tam yol benden. Dokun!
+188|Altın, yıldız ve bir hatıra. Hepsi senin!
+189|Güvertede boş bir yer var. Ona dokun.
+190|Tabii ki bir havuz! İnşa et.
+191|Bir misafirin dileği var. Baloncuğa dokun!
+192|Sen doğuştan kaptansın! Odalar inşa et, yeni limanlara yelken aç ve rafı hatıralarla doldur. Resepsiyona ben bakarım.
+193|Majvor Hala {0} altınla katkıda bulunuyor.
+194|Altınlar odalarda birikir. Toplamak için dokun ya da kaydır, yükseltmek için odaya dokun.
+195|Yeni odalar, daha büyük bir gemi ve yeni bir renk için burası.
+196|Ekip sayesinde odalar daha çok kazandırır.
+197|Bir liman seç ve yelken aç. Uzun yolculuklar daha çok yıldız kazandırır.
+198|Hatıralar, onur konuğu ve arkadaşların burada.
+199|Rüzgârın bol olsun Kaptan!
+200|Dümene geç
+201|Geç
+202|Menü
+203|Hediye
+204|Şişe
+205|Tross şişede bir mesaj buldu!
+206|Rota: {0}
+207|Tam yol
+208|Kamara
+209|Yola çık
+210|Oyna
+211|Kahve köşesi
+212|Havuz
+213|Yemek salonu
+214|Güneşlik
+215|Oyun odası
+216|Hediyeci
+217|Meyve barı
+218|Kütüphane
+219|Sinema
+220|Fitness
+221|Spa
+222|Mini golf
+223|Tiyatro
+224|Dondurma barı
+225|Akvaryum
+226|Su kaydırağı
+227|Sanat galerisi
+228|Gözlemevi
+229|Balo salonu
+230|Küçük feribot
+231|Ada feribotu
+232|Kıyı vapuru
+233|Güneş gemisi
+234|Takımada kruvaziyeri
+235|Keyif gemisi
+236|Büyük kruvaziyer
+237|Okyanus gemisi
+238|Kraliyet gemisi
+239|Transatlantik
+240|Martı Koyu
+241|Fener Adası
+242|Mercan Koyu
+243|Limon Limanı
+244|Sisli Ada
+245|Kuzey Kayalığı
+246|Palmiye Geçidi
+247|Baharat Koyu
+248|Buz Fiyordu
+249|Kandil Şehri
+250|İnci Atolü
+251|Dünyanın Ucu Rıhtımı
+252|Kartpostal
+253|Kar küresi
+254|Kupa
+255|Minyatür
+256|Kamarot
+257|Kamaralar daha çok kazandırır.
+258|Aşçı
+259|Yemek odaları daha çok kazandırır.
+260|Cankurtaran
+261|Güneş ve havuz odaları daha çok kazandırır.
+262|Müzisyen
+263|Eğlence odaları daha çok kazandırır.
+264|Hostes
+265|Sakin odalar ve hediyeci daha çok kazandırır.
+266|Makinist
+267|Varışta biletler daha çok kazandırır.
+268|Saksı çiçeği
+269|Pirinç lamba
+270|Deniz tablosu
+271|Çizgili kilim
+272|Flamalar
+273|Çiçek kasası
+274|Sarkaçlı saat
+275|Altın çapa
+276|Balık fanusu
+277|Müzik kutusu
+278|Eski küre
+279|Kaptan koltuğu
+280|Küçük palmiye
+281|Ananas
+282|Papağan
+283|Meşale
+284|Ahşap maske
+285|Hindistan cevizi
+286|Sörf tahtası
+287|Hibiskus
+288|Davul
+289|Flamingo
+290|Dev kabuk
+291|Hamak
+292|Kar Seferi
+293|Kalp Seferi
+294|Uçurtma Seferi
+295|Bahar Seferi
+296|Lale Seferi
+297|Plaj Seferi
+298|Güneş Seferi
+299|Karpuz Seferi
+300|Hasat Seferi
+301|Balkabağı Seferi
+302|Fener Seferi
+303|Ladin Seferi
+304|Baca kızılı
+305|Liman mavisi
+306|Deniz yeşili
+307|Güneş sarısı
+308|Akşam moru
+309|Mercan rengi
+310|Gece laciverti
+311|{0} dilek yerine getir
+312|{0} sefer tamamla
+313|Odalardan {0} kez altın topla
+314|{0} kez inşa et ya da yükselt
+315|Barones Mürdüm
+316|Kaptan Liken
+317|Profesör Yosun
+318|Olga Nine
+319|Küçük Vera
+320|Bay Fincan
+321|Bayan Kadife
+322|Kaptanın Başlangıç Sandığı
+323|100 inci, altın bir gemi çanı ve her dakika bir dilek yerine getiren veznedar Folke.
+324|Hepsi Gemide
+325|Berit, Tropik Paket, üç gövde rengi ve 300 inci.
+326|Kılavuz Berit
+327|Bütün odalardaki altınları toplar ve sen yokken 4 yerine 10 saat kazandırır.
+328|Tropik Paket
+329|Bir tiki bar, palmiyeli bir havuz ve on iki tropik süs.
+330|İnci Kesesi
+331|170 inci.
+332|İnci Hazinesi
+333|1.300 inci.
+334|En avantajlı
+335|Kara göründü! Saltbullen limana yanaştı: {0}. Misafirler yorumlarını yazdı.
+336|{0} rıhtımda bekliyor ve çok özel bir dileği var.
+337|Tross güvertede, şişenin içinde bir mesaj buldu. Seni bekliyor.
+338|Majvor Hala kamarana bir hediye bıraktı.
+339|Deniz bugün sakin. Saltbullen şimdi nereye gidecek?
+340|Boat Games: Cruise Tycoon oyununda kendi yolcu gemimin kaptanıyım. Sen de gemiye gel!
+341|Kardan adam
+342|Kâğıt kalp
+343|Uçurtma
+344|Boyalı yumurta
+345|Laleler
+346|Plaj topu
+347|Şemsiye
+348|Karpuz
+349|Elma sepeti
+350|Balkabağı
+351|Kâğıt fener
+352|Küçük ladin

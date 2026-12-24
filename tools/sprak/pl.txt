@@ -1,0 +1,352 @@
+1|Jeszcze {0}
+2|Wszystkie porty, pokoje i klasy są twoje!
+3|Następnie: {0}
+4|Poziom {0} z {1}
+5|{0}/min
+6|Nowy wygląd i +15% na poziomie {0}
+7|Następny poziom: +{0}/min
+8|Ulepsz
+9|Brakuje {0} monet · około {1}
+10|W pełni ulepszone!
+11|Urządź
+12|Przenieś
+13|Dotknij miejsca, gdzie ma stanąć pokój.
+14|Jedna rzecz w pokoju daje +5%. Wybierz tę, która najbardziej ci się podoba.
+15|Usuń
+16|Postaw
+17|Buduj
+18|Pokoje
+19|Stocznia
+20|Kolory
+21|Wszystkie miejsca są zajęte. Na większym statku zmieści się więcej pokoi.
+22|Kolejna kabina na większym statku
+23|Brakuje {0}
+24|Załoga
+25|Szkol
+26|Najmij
+27|{0} jest na pokładzie!
+28|Maksimum
+29|Mapa morska
+30|Kajuta kapitana
+31|Półka
+32|Gość
+33|Rejs
+34|Znajomi
+35|Sklep
+36|Dzięki!
+37|Wypróbuj
+38|Pomaluj statek
+39|Na pokład
+40|Brakuje pereł
+41|Brakuje monet
+42|Darmowe perły: codzienny prezent, list w butelce, gość honorowy, pełny rząd pamiątek i każda nowa klasa statku.
+43|Zobacz gościa honorowego
+44|Pokoje zarobią to w około {0}.
+45|Wypłyń i zarób więcej
+46|Zbierz z pokoi
+47|Monety z wyłowionej skrzyni: {0}
+48|U celu: {0}!
+49|Bilety
+50|Super ocena!
+51|Gwiazdki
+52|Bonus
+53|Spełnij po drodze więcej życzeń, aby zdobyć pięć gwiazdek.
+54|Odbierz
+55|Coś nowego!
+56|Mapa
+57|Twój statek urósł!
+58|Nowe miejsca na pokoje: {0}
+59|Każdy pokój zarabia więcej
+60|Perły: {0}
+61|Zbuduj pokój
+62|Pełny rząd pamiątek!
+63|Perły: {0}, gwiazdki: {1} i +2% do każdego pokoju na zawsze.
+64|Zobacz półkę
+65|Ozdoba miesiąca!
+66|Postaw ją w pokoju
+67|Prezent dnia
+68|Dzień {0} na pokładzie
+69|Dzień {0}
+70|Otwórz prezent
+71|Następny prezent czeka jutro.
+72|Opuszczony dzień nigdy niczego ci nie odbiera.
+73|Witaj ponownie!
+74|Statek zarabiał monety przez {0}. Dłużej sam sobie nie poradzi.
+75|Statek zarabiał monety przez {0} podczas twojej nieobecności.
+76|Pilot Berit dogląda statku przez 10 godzin. Tym razem dodatkowe monety to {0}.
+77|Najmij Berit
+78|Jednorazowa oferta · zostało {0} h
+79|Kup
+80|Gdy statek dopłynie
+81|Czy Tross ma dać znać, gdy dopłyniesz do portu {0}?
+82|Tak, proszę
+83|Nie teraz
+84|Dalsza droga
+85|Gwiazdki: {0}
+86|Na statek
+87|Płyń po więcej gwiazdek
+88|Pauza
+89|Graj dalej
+90|Muzyka
+91|Dźwięki
+92|Poradnik
+93|Język
+94|Ustawienia
+95|Menu główne
+96|Więcej gier
+97|Wibracje
+98|Przypomnienia
+99|Pokaż poradnik ponownie
+100|Przywróć zakupy
+101|Oceń grę
+102|Zaproś znajomych
+103|Prywatność
+104|Pomoc
+105|Usuń moje dane znajomych
+106|Usuń dane znajomych
+107|Twój kod, lista znajomych i wyniki zostaną usunięte z serwera. Statek na tym telefonie zostanie.
+108|Usuń
+109|Dane znajomych
+110|Wszystko usunięte.
+111|Brak połączenia. Spróbuj ponownie później.
+112|Więcej gier od 8bitcat
+113|Zobacz
+114|Dodaj znajomego
+115|Wpisz kod znajomego
+116|Kod ma sześć cyfr.
+117|Żaden statek nie ma tego kodu.
+118|To twój własny kod.
+119|Twoja lista znajomych jest pełna.
+120|Pokój
+121|Port
+122|Klasa statku
+123|Najlepszy rejs w moim życiu!
+124|Ktoś tu pomyślał o wszystkim.
+125|Już nigdy nie zejdę na ląd.
+126|Tross przespał całą drogę na moich kolanach.
+127|Śliczny statek i spokojne morze.
+128|Następnym razem zabiorę siostrę.
+129|Kawa była prawie tak dobra jak moja.
+130|Wiatr porwał mi kapelusz, ale udało się go odzyskać.
+131|Miły rejs. Kilku rzeczy mi na pokładzie brakowało.
+132|Mimo mojej prośby nikt nie przyszedł.
+133|Mały statek, wielkie serce.
+134|Będzie więcej pokoi, to wrócę.
+135|Berit zbiera monety i zarabia przez 10 godzin
+136|Bar tiki, basen z palmami i 12 ozdób
+137|Trzy nowe kolory kadłuba
+138|Złoty dzwon okrętowy na mostku
+139|Folke co minutę spełnia życzenie
+140|Największy statek ze wszystkich. Ciocia Majvor pęka z dumy.
+141|Zbuduj statek
+142|Gotowe
+143|Maluj
+144|Płyniesz do portu {0}.
+145|Zobacz, jak minął rejs
+146|Długi rejs. Statek płynie dalej, gdy cię nie ma.
+147|Spełniaj po drodze życzenia, aby dostać lepszą ocenę.
+148|Wypłyń
+149|Ukryte we mgle
+150|Pamiątki: {0} z 48
+151|Pełny rząd: +2% do każdego pokoju
+152|Dzisiejszy gość honorowy
+153|Jutro na pokład wejdzie nowy gość.
+154|Na pokład
+155|Jest twoja! Postaw ją w pokoju.
+156|Rejsy w tym miesiącu: {0} z {1}
+157|Co miesiąc nowa ozdoba. Zdobyte zostają twoje na zawsze.
+158|Twój kod
+159|Zaproś
+160|Tu zobaczysz statki znajomych i ich gwiazdki z danego dnia.
+161|Starczy na skrzynie (do {0}) albo długie rejsy całą naprzód (do {1}).
+162|Wyłowiona skrzynia
+163|Monety: {0}
+164|Jutro więcej
+165|Zakupy jednorazowe, bez subskrypcji.
+166|Zakup się powiódł, ale nic nowego nie dotarło. Dotknij Przywróć zakupy w sklepie.
+167|Czeka
+168|Zakup czeka na zatwierdzenie. Po zatwierdzeniu dotrze sam.
+169|Nie tym razem
+170|Zakup się nie powiódł i nic nie pobrano. Spróbuj ponownie za chwilę.
+171|To już jest twoje.
+172|Zakupy są dostępne w wersji z App Store.
+173|App Store nie odpowiada. Spróbuj ponownie za chwilę.
+174|Twoje zakupy wróciły na pokład.
+175|Wszystkie twoje zakupy już tu są.
+176|Trzy skrzynie dziennie. Jutro morze da ich więcej.
+177|Gość honorowy jest zadowolony! Odbierz nagrodę w kajucie.
+178|Coś pływa w wodzie! Dotknij, aby zdobyć monety.
+179|Życzenie! Dotknij dymka, zanim zniknie.
+180|Witaj na pokładzie, kapitanie! Jestem ciocia Majvor, a Saltbullen należy teraz do ciebie. Dotknij recepcji i wpuść gości.
+181|Goście płacą za kabinę. Dotknij monety.
+182|A teraz upiększ kabinę. Dotknij jej.
+183|Ładniejsza kabina zarabia więcej co minutę.
+184|Pięknie! Zamknij i szykuj się do rejsu.
+185|Na morzu pokoje zarabiają dwa razy więcej. Pociągnij za gwizdek!
+186|Mewia Zatoka jest tuż za cyplem. Wypływamy!
+187|Pierwszy raz całą naprzód na mój koszt. Dotknij!
+188|Monety, gwiazdki i pamiątka. Wszystko twoje!
+189|Na pokładzie jest wolne miejsce. Dotknij go.
+190|Basen, oczywiście! Zbuduj go.
+191|Gość ma życzenie. Dotknij dymka!
+192|Masz kapitański talent! Buduj pokoje, pływaj do nowych portów i zapełniaj półkę pamiątkami. Ja zajmę się recepcją.
+193|Ciocia Majvor dorzuca monety: {0}.
+194|Monety zbierają się w pokojach. Dotknij lub przesuń palcem, aby je zebrać. Dotknij pokoju, aby go ulepszyć.
+195|Tutaj zbudujesz nowe pokoje i większy statek oraz zmienisz kolor.
+196|Dzięki załodze pokoje zarabiają więcej.
+197|Wybierz port i wypłyń. Dłuższe rejsy dają więcej gwiazdek.
+198|Tu są pamiątki, gość honorowy i twoi znajomi.
+199|Pomyślnych wiatrów!
+200|Chwyć za ster
+201|Pomiń
+202|Menu
+203|Prezent
+204|Butelka
+205|Tross znalazł list w butelce!
+206|Cel: {0}
+207|Cała naprzód
+208|Kajuta
+209|W morze
+210|Graj
+211|Kącik kawowy
+212|Basen
+213|Jadalnia
+214|Taras słońca
+215|Bawialnia
+216|Upominki
+217|Bar owocowy
+218|Biblioteka
+219|Kino
+220|Fitness
+221|Spa
+222|Minigolf
+223|Teatr
+224|Lodziarnia
+225|Akwarium
+226|Zjeżdżalnia
+227|Galeria sztuki
+228|Obserwatorium
+229|Sala balowa
+230|Mały prom
+231|Prom wyspowy
+232|Parowiec
+233|Statek słońca
+234|Wycieczkowiec wyspowy
+235|Statek zabaw
+236|Wielki liniowiec
+237|Liniowiec morski
+238|Królewski liniowiec
+239|Transatlantyk
+240|Mewia Zatoka
+241|Wyspa Latarni
+242|Koralowa Zatoka
+243|Cytrynowy Port
+244|Mglista Wyspa
+245|Północny Szkier
+246|Palmowa Cieśnina
+247|Korzenny Port
+248|Lodowy Fiord
+249|Miasto Lampionów
+250|Perłowy Atol
+251|Kraniec Świata
+252|Pocztówka
+253|Śnieżna kula
+254|Kubek
+255|Mały model
+256|Steward
+257|Kabiny zarabiają więcej.
+258|Kucharz
+259|Gastronomia zarabia więcej.
+260|Ratownik
+261|Miejsca do opalania i baseny zarabiają więcej.
+262|Muzyk
+263|Rozrywka zarabia więcej.
+264|Gospodyni
+265|Spokojne pokoje i sklep zarabiają więcej.
+266|Mechanik
+267|Bilety dają więcej po dopłynięciu.
+268|Kwiat w doniczce
+269|Mosiężna lampa
+270|Obraz z morzem
+271|Dywan w paski
+272|Girlanda
+273|Skrzynka kwiatów
+274|Zegar stojący
+275|Złota kotwica
+276|Kula z rybką
+277|Jukebox
+278|Globus
+279|Fotel kapitana
+280|Mała palma
+281|Ananas
+282|Papuga
+283|Pochodnia
+284|Drewniana maska
+285|Kokosy
+286|Deska surfera
+287|Hibiskus
+288|Bęben
+289|Flaming
+290|Wielka muszla
+291|Hamak
+292|Rejs śnieżny
+293|Rejs serc
+294|Rejs latawców
+295|Rejs wiosenny
+296|Rejs tulipanów
+297|Rejs plażowy
+298|Rejs słoneczny
+299|Rejs melonowy
+300|Rejs zbiorów
+301|Rejs dyniowy
+302|Rejs lampionów
+303|Rejs świerkowy
+304|Czerwień komina
+305|Portowy błękit
+306|Morska zieleń
+307|Słoneczny żółty
+308|Fiolet zmroku
+309|Koralowy róż
+310|Nocny granat
+311|Spełnij życzenia: {0}
+312|Ukończ rejsy: {0}
+313|Zbierz monety z pokoi {0} razy
+314|Zbuduj lub ulepsz {0} razy
+315|Baronowa Śliwka
+316|Kapitan Mech
+317|Profesor Glon
+318|Babcia Olga
+319|Mała Vera
+320|Pan Filiżanka
+321|Panna Nagietka
+322|Skrzynia startowa kapitana
+323|100 pereł, złoty dzwon okrętowy i intendent Folke, który co minutę spełnia życzenie.
+324|Pełny pokład
+325|Berit, Pakiet tropikalny, trzy kolory kadłuba i 300 pereł.
+326|Pilot Berit
+327|Zbiera monety z każdego pokoju i pod twoją nieobecność zarabia przez 10 godzin zamiast 4.
+328|Pakiet tropikalny
+329|Bar tiki, basen z palmami i dwanaście tropikalnych ozdób.
+330|Sakiewka pereł
+331|170 pereł.
+332|Perłowy skarb
+333|1300 pereł.
+334|Najlepsza cena
+335|Ziemia na horyzoncie! Saltbullen cumuje w porcie {0}, a goście napisali już swoje opinie.
+336|{0} czeka na nabrzeżu i ma wyjątkowe życzenie.
+337|Tross znalazł na pokładzie list w butelce. Czeka na ciebie.
+338|Ciocia Majvor zostawiła prezent w twojej kajucie.
+339|Morze jest dziś spokojne. Dokąd teraz popłynie Saltbullen?
+340|Mam własny statek wycieczkowy i jestem jego kapitanem w Boat Games: Cruise Tycoon. Wejdź na pokład!
+341|Bałwan
+342|Papierowe serce
+343|Latawiec
+344|Pisanka
+345|Tulipany
+346|Piłka plażowa
+347|Parasol
+348|Arbuz
+349|Kosz jabłek
+350|Dynia
+351|Papierowy lampion
+352|Mały świerk

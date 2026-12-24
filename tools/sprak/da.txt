@@ -1,0 +1,352 @@
+1|{0} mere
+2|Alle havne, rum og klasser er dine!
+3|Næste: {0}
+4|Niveau {0} af {1}
+5|{0}/min
+6|Nyt udseende og +15 % på niveau {0}
+7|Næste niveau: +{0}/min
+8|Opgrader
+9|Mangler {0} mønter · cirka {1}
+10|Fuldt opgraderet!
+11|Indret
+12|Flyt
+13|Tryk der, hvor rummet skal stå.
+14|Én ting i rummet giver +5 %. Vælg den, du bedst kan lide.
+15|Fjern
+16|Placer
+17|Byg
+18|Rum
+19|Værft
+20|Farver
+21|Alle pladser er optaget. Et større skib giver flere rum.
+22|Næste kahyt med et større skib
+23|Mangler {0}
+24|Mandskab
+25|Oplær
+26|Hyr
+27|{0} er om bord!
+28|Topniveau
+29|Søkort
+30|Kaptajnens kahyt
+31|Hylde
+32|Gæst
+33|Rejse
+34|Venner
+35|Butik
+36|Tak!
+37|Prøv nu
+38|Mal skibet
+39|Tilbage på dæk
+40|Mangler perler
+41|Mangler mønter
+42|Gratis perler: dagens gave, flaskeposten, æresgæsten, en fuld souvenirrække og hver ny skibsklasse.
+43|Se æresgæsten
+44|Dine rum tjener det på cirka {0}.
+45|Kast los og tjen mere
+46|Hent i rummene
+47|Bjærget kiste: {0} mønter
+48|Fremme: {0}!
+49|Billetter
+50|Topkarakter!
+51|Stjerner
+52|Bonus
+53|Opfyld flere ønsker undervejs for at få fem stjerner.
+54|Hent
+55|Noget nyt!
+56|Søkort
+57|Dit skib er vokset!
+58|Nye pladser til rum: {0}
+59|Alle rum tjener mere
+60|{0} perler
+61|Byg et rum
+62|Fuld souvenirrække!
+63|{0} perler, {1} stjerner og +2 % på alle rum for altid.
+64|Se hylden
+65|Månedens dekoration!
+66|Stil den i et rum
+67|Dagens gave
+68|Dag {0} om bord
+69|Dag {0}
+70|Åbn gaven
+71|Den næste gave kommer i morgen.
+72|En misset dag tager aldrig noget fra dig.
+73|Velkommen tilbage!
+74|Skibet tjente mønter i {0}. Længere klarer det sig ikke alene.
+75|Skibet tjente mønter i {0}, mens du var væk.
+76|Lods Berit passer skibet i 10 timer. Denne gang havde det givet {0} mønter mere.
+77|Hyr Berit
+78|Tilbydes én gang · {0} t tilbage
+79|Køb
+80|Når skibet er fremme
+81|Skal Tross sige til, når du er fremme ved {0}?
+82|Ja tak
+83|Ikke nu
+84|Vejen frem
+85|Stjerner: {0}
+86|Til skibet
+87|Sejl efter flere stjerner
+88|Pause
+89|Fortsæt
+90|Musik
+91|Lyde
+92|Guide
+93|Sprog
+94|Indstillinger
+95|Startmenu
+96|Flere spil
+97|Vibration
+98|Påmindelser
+99|Vis guiden igen
+100|Gendan køb
+101|Bedøm spillet
+102|Inviter en ven
+103|Privatliv
+104|Support
+105|Slet mine vennedata
+106|Slet vennedata
+107|Din vennekode, dine venner og dine resultater slettes fra serveren. Skibet på denne telefon bliver her.
+108|Slet
+109|Vennedata
+110|Alt er slettet.
+111|Ingen forbindelse. Prøv igen senere.
+112|Flere spil fra 8bitcat
+113|Vis
+114|Tilføj en ven
+115|Skriv din vens kode
+116|Koden har seks cifre.
+117|Intet skib har den kode.
+118|Det er din egen kode.
+119|Din venneliste er fuld.
+120|Rum
+121|Havn
+122|Skibsklasse
+123|Mit livs bedste rejse!
+124|Nogen havde tænkt på alt.
+125|Jeg går aldrig i land igen.
+126|Tross sov på mit skød hele vejen.
+127|Dejligt skib og rolig sø.
+128|Næste gang tager jeg min søster med.
+129|Kaffen var næsten lige så god som min.
+130|Min hat blæste af, men jeg fik den igen.
+131|God tur. Jeg savnede et par ting om bord.
+132|Jeg bad om noget, men der kom ingen.
+133|Lille skib, stort hjerte.
+134|Med flere rum kommer jeg igen.
+135|Berit henter mønterne og tjener i 10 timer
+136|Tikibar, palmepool og 12 dekorationer
+137|Tre nye skrogfarver
+138|En skibsklokke i guld på broen
+139|Folke opfylder et ønske i minuttet
+140|Det største skib af dem alle. Faster Majvor er så stolt.
+141|Byg skibet
+142|Malet
+143|Mal
+144|Du er på vej til {0}.
+145|Se, hvordan rejsen gik
+146|En lang tur. Skibet sejler videre, mens du er væk.
+147|Opfyld ønsker undervejs for at få en bedre bedømmelse.
+148|Kast los
+149|Skjult i disen
+150|{0} af 48 souvenirs
+151|En fuld række: +2 % på alle rum
+152|Dagens æresgæst
+153|En ny gæst kommer om bord i morgen.
+154|Ud på dæk
+155|Den er din! Stil den i et rum.
+156|{0} af {1} rejser denne måned
+157|En ny dekoration hver måned. Dem, du har, er dine for altid.
+158|Din kode
+159|Inviter
+160|Her ser du dine venners skibe med dagens stjerner.
+161|Rækker til {0} kister eller {1} lange ture for fuld fart.
+162|Bjærget kiste
+163|{0} mønter
+164|Flere i morgen
+165|Engangskøb, ingen abonnementer.
+166|Købet gik igennem, men der kom ikke noget nyt. Tryk på Gendan køb i butikken.
+167|Venter
+168|Købet venter på godkendelse. Det kommer af sig selv, når det er godkendt.
+169|Ikke denne gang
+170|Købet gik ikke igennem, og der er ikke trukket penge. Prøv igen om lidt.
+171|Den har du allerede.
+172|Køb findes i App Store-versionen.
+173|App Store svarede ikke. Prøv igen om lidt.
+174|Dine køb er tilbage om bord.
+175|Alt, hvad du har købt, er her allerede.
+176|Tre kister om dagen. Havet har flere i morgen.
+177|Æresgæsten er glad! Hent belønningen i kahytten.
+178|Noget i vandet! Tryk på det og få mønter.
+179|Et ønske! Tryk på boblen, før den forsvinder.
+180|Velkommen, kaptajn! Jeg er faster Majvor, og nu er Saltbullen din. Tryk på skranken, og luk gæsterne om bord.
+181|Gæsterne betaler for kahytten. Tryk på mønten.
+182|Gør nu kahytten finere. Tryk på den.
+183|En finere kahyt tjener mere hvert minut.
+184|Hvor flot! Luk, og gør klar til at sejle.
+185|Til søs tjener rummene dobbelt. Træk i fløjten!
+186|Mågevig ligger lige rundt om pynten. Kast los!
+187|Den første tur for fuld fart giver jeg. Tryk!
+188|Mønter, stjerner og en souvenir. Alt sammen dit!
+189|Der er en ledig plads på dækket. Tryk på den.
+190|En pool, selvfølgelig! Byg den.
+191|En gæst ønsker sig noget. Tryk på boblen!
+192|Du er født til at være kaptajn! Byg rum, sejl til nye havne, og fyld hylden med souvenirs. Jeg passer skranken.
+193|Faster Majvor giver {0} mønter i tilskud.
+194|Mønterne samler sig i rummene. Tryk eller stryg for at hente dem, og tryk på et rum for at opgradere det.
+195|Her bygger du nye rum, et større skib og en ny farve.
+196|Mandskabet får rummene til at tjene mere.
+197|Vælg en havn, og kast los. Længere rejser giver flere stjerner.
+198|Her er souvenirerne, æresgæsten og dine venner.
+199|God vind, kaptajn!
+200|Tag roret
+201|Spring over
+202|Menu
+203|Gave
+204|Flaske
+205|Tross fandt en flaskepost!
+206|Til {0}
+207|Fuld fart
+208|Kahyt
+209|Til søs
+210|Spil
+211|Kaffehjørne
+212|Pool
+213|Spisesal
+214|Soldæk
+215|Legerum
+216|Gavebutik
+217|Frugtbar
+218|Bibliotek
+219|Biograf
+220|Fitness
+221|Spa
+222|Minigolf
+223|Teater
+224|Isbar
+225|Akvarium
+226|Vandrutsjebane
+227|Kunstgalleri
+228|Observatorium
+229|Balsal
+230|Lille færge
+231|Øfærge
+232|Kystdamper
+233|Solskib
+234|Skærgårdskrydser
+235|Lystskib
+236|Storkrydser
+237|Havkrydser
+238|Kongekrydser
+239|Oceandamper
+240|Mågevig
+241|Fyrholmen
+242|Koralvig
+243|Citronhavn
+244|Tågeø
+245|Nordskær
+246|Palmesund
+247|Krydderihavn
+248|Isfjorden
+249|Lygteby
+250|Perleatollen
+251|Verdens Ende
+252|Postkort
+253|Snekugle
+254|Krus
+255|Minimodel
+256|Steward
+257|Kahytterne tjener mere.
+258|Kok
+259|Rum med mad tjener mere.
+260|Livredder
+261|Sol- og poolrum tjener mere.
+262|Musiker
+263|Underholdning tjener mere.
+264|Værtinde
+265|Rolige rum og butikken tjener mere.
+266|Maskinist
+267|Billetterne giver mere ved ankomst.
+268|Potteplante
+269|Messinglampe
+270|Havmaleri
+271|Stribet tæppe
+272|Vimpler
+273|Blomsterkasse
+274|Standur
+275|Guldanker
+276|Fiskebowle
+277|Jukebox
+278|Globus
+279|Kaptajnens stol
+280|Lille palme
+281|Ananas
+282|Papegøje
+283|Fakkel
+284|Træmaske
+285|Kokosnødder
+286|Surfbræt
+287|Hibiscus
+288|Tromme
+289|Flamingo
+290|Kæmpemusling
+291|Hængekøje
+292|Snerejsen
+293|Hjerterejsen
+294|Dragerejsen
+295|Forårsrejsen
+296|Tulipanrejsen
+297|Strandrejsen
+298|Solrejsen
+299|Melonrejsen
+300|Høstrejsen
+301|Græskarrejsen
+302|Lanternerejsen
+303|Granrejsen
+304|Skorstensrød
+305|Havneblå
+306|Søgrøn
+307|Solgul
+308|Skumringslilla
+309|Koralrosa
+310|Natteblå
+311|Opfyld {0} ønsker
+312|Gennemfør {0} rejser
+313|Hent mønter i rummene {0} gange
+314|Byg eller opgrader {0} gange
+315|Baronesse Blomme
+316|Kaptajn Mos
+317|Professor Tang
+318|Mormor Olga
+319|Lille Vera
+320|Hr. Tekop
+321|Frøken Morgenfrue
+322|Kaptajnens startkiste
+323|100 perler, en skibsklokke i guld og purser Folke, som opfylder et ønske i minuttet.
+324|Alt om bord
+325|Berit, Tropepakken, tre skrogfarver og 300 perler.
+326|Lods Berit
+327|Henter mønterne i alle rum og tjener i 10 timer, mens du er væk, i stedet for 4.
+328|Tropepakken
+329|En tikibar, en palmepool og tolv tropiske dekorationer.
+330|Perlepung
+331|170 perler.
+332|Perleskat
+333|1.300 perler.
+334|Bedste værdi
+335|Land i sigte! Saltbullen har lagt til ved {0}, og gæsterne har skrevet deres anmeldelser.
+336|{0} står på kajen og har et helt særligt ønske.
+337|Tross har fundet en flaskepost på dækket. Den venter på dig.
+338|Faster Majvor har lagt en gave i din kahyt.
+339|Havet er roligt i dag. Hvor sejler Saltbullen hen næste gang?
+340|Jeg er kaptajn på mit eget krydstogtskib i Boat Games: Cruise Tycoon. Kom om bord!
+341|Snemand
+342|Papirhjerte
+343|Drage
+344|Malet æg
+345|Tulipaner
+346|Badebold
+347|Parasol
+348|Vandmelon
+349|Æblekurv
+350|Græskar
+351|Papirlanterne
+352|Lille gran

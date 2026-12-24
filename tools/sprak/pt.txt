@@ -1,0 +1,352 @@
+1|Mais {0}
+2|Todos os portos, salas e classes são seus!
+3|Próximo: {0}
+4|Nível {0} de {1}
+5|{0}/min
+6|Novo visual e +15% no nível {0}
+7|Próximo nível: +{0}/min
+8|Melhorar
+9|Faltam {0} moedas · cerca de {1}
+10|Tudo no máximo!
+11|Decorar
+12|Mover
+13|Toque onde a sala deve ficar.
+14|Um objeto na sala dá +5%. Escolha o que você mais gosta.
+15|Tirar
+16|Colocar
+17|Construir
+18|Salas
+19|Estaleiro
+20|Cores
+21|Todos os lugares estão ocupados. Um navio maior tem mais salas.
+22|Próxima cabine com um navio maior
+23|Falta: {0}
+24|Equipe
+25|Treinar
+26|Contratar
+27|{0} está a bordo!
+28|Nível máx.
+29|Mapa náutico
+30|Cabine do capitão
+31|Estante
+32|Hóspede
+33|Viagem
+34|Amigos
+35|Loja
+36|Valeu!
+37|Testar agora
+38|Pintar o navio
+39|Voltar ao convés
+40|Faltam pérolas
+41|Faltam moedas
+42|Pérolas grátis: o presente do dia, a garrafa, o hóspede de honra, uma fileira completa de lembranças e cada nova classe de navio.
+43|Ver o hóspede de honra
+44|Suas salas juntam isso em cerca de {0}.
+45|Zarpar e ganhar mais
+46|Coletar nas salas
+47|Baú resgatado: {0} moedas
+48|Chegada em {0}!
+49|Bilhetes
+50|Nota máxima!
+51|Estrelas
+52|Bônus
+53|Realize mais desejos no caminho para ganhar cinco estrelas.
+54|Coletar
+55|Novidade!
+56|Mapa
+57|Seu navio cresceu!
+58|Novos lugares para salas: {0}
+59|Todas as salas ganham mais
+60|{0} pérolas
+61|Criar uma sala
+62|Fileira completa!
+63|{0} pérolas, {1} estrelas e +2% em todas as salas para sempre.
+64|Ver a estante
+65|Decoração do mês!
+66|Colocar em uma sala
+67|Presente diário
+68|Dia {0} a bordo
+69|Dia {0}
+70|Abrir o presente
+71|O próximo presente chega amanhã.
+72|Se você pular um dia, não perde nada.
+73|Que bom te ver!
+74|O navio ganhou moedas por {0}. É o máximo que ele aguenta sozinho.
+75|O navio ganhou moedas por {0} enquanto você estava fora.
+76|A piloto Berit cuida do navio por 10 horas. Desta vez, seriam {0} moedas a mais.
+77|Contratar Berit
+78|Oferta única · resta: {0} h
+79|Comprar
+80|Quando o navio chegar
+81|Quer que Tross avise quando você chegar em {0}?
+82|Sim, por favor
+83|Agora não
+84|O caminho à frente
+85|Estrelas: {0}
+86|Voltar ao navio
+87|Navegar por mais estrelas
+88|Em pausa
+89|Continuar
+90|Música
+91|Sons
+92|Guia
+93|Idioma
+94|Ajustes
+95|Menu inicial
+96|Mais jogos
+97|Vibração
+98|Lembretes
+99|Ver o guia de novo
+100|Restaurar compras
+101|Avaliar o jogo
+102|Convidar alguém
+103|Privacidade
+104|Suporte
+105|Apagar meus dados de amigos
+106|Apagar dados de amigos
+107|Seu código de amigo, seus amigos e seus resultados são apagados do servidor. O navio neste celular continua.
+108|Apagar
+109|Dados de amigos
+110|Tudo foi apagado.
+111|Sem conexão. Tente mais tarde.
+112|Mais jogos da 8bitcat
+113|Ver
+114|Adicionar amigo
+115|Digite o código do seu amigo
+116|O código tem seis números.
+117|Nenhum navio tem esse código.
+118|Esse é o seu próprio código.
+119|Sua lista de amigos está cheia.
+120|Sala
+121|Porto
+122|Classe
+123|A melhor viagem da minha vida!
+124|Pensaram em tudo.
+125|Nunca mais desço em terra firme.
+126|Tross dormiu no meu colo a viagem inteira.
+127|Navio lindo e mar calmo.
+128|Na próxima vez, trago minha irmã.
+129|O café estava quase tão bom quanto o meu.
+130|Meu chapéu voou, mas consegui pegar de volta.
+131|Boa viagem. Senti falta de algumas coisas a bordo.
+132|Pedi uma coisa, mas ninguém veio.
+133|Navio pequeno, grande coração.
+134|Com mais salas, eu volto.
+135|Berit coleta as moedas e ganha por 10 horas
+136|Bar tiki, piscina com palmeiras e 12 decorações
+137|Três novas cores para o casco
+138|Um sino de navio dourado na ponte
+139|Folke realiza um desejo por minuto
+140|O maior navio de todos. Tia Majvor está tão orgulhosa.
+141|Ampliar navio
+142|Pintado
+143|Pintar
+144|Você está a caminho de {0}.
+145|Ver como foi a viagem
+146|Uma viagem longa. O navio segue navegando enquanto você está fora.
+147|Realize desejos no caminho para ter uma nota melhor.
+148|Zarpar
+149|Escondido na névoa
+150|{0} de 48 lembranças
+151|Uma fileira completa: +2% em todas as salas
+152|Hóspede de honra de hoje
+153|Amanhã chega um novo hóspede a bordo.
+154|Ao convés
+155|É para você! Coloque em uma sala.
+156|{0} de {1} viagens este mês
+157|Uma decoração nova todo mês. As que você já tem são suas para sempre.
+158|Seu código
+159|Convidar
+160|Os navios dos seus amigos aparecem aqui, com as estrelas do dia.
+161|Até {0} baús ou {1} viagens longas a todo vapor.
+162|Baú resgatado
+163|{0} moedas
+164|Amanhã tem mais
+165|Compras únicas, sem assinaturas.
+166|A compra foi concluída, mas nada novo chegou. Toque em Restaurar compras na loja.
+167|Aguardando
+168|A compra está aguardando aprovação. Ela chega sozinha quando for aprovada.
+169|Desta vez, não
+170|A compra não foi concluída e nada foi cobrado. Tente de novo daqui a pouco.
+171|Isto já é seu.
+172|As compras estão disponíveis na versão da App Store.
+173|A App Store não respondeu. Tente de novo daqui a pouco.
+174|Suas compras estão de volta a bordo.
+175|Tudo o que você comprou já está aqui.
+176|Três baús por dia. Amanhã o mar traz mais.
+177|O hóspede de honra está feliz! Colete o prêmio na cabine.
+178|Tem algo na água! Toque para ganhar moedas.
+179|Um desejo! Toque na bolha antes que ela suma.
+180|Olá, capitão! Eu sou a tia Majvor, e agora o Saltbullen é seu. Toque no balcão e deixe os hóspedes embarcarem.
+181|Os hóspedes pagam pela cabine. Toque na moeda.
+182|Agora deixe a cabine mais bonita. Toque nela.
+183|Uma cabine melhor ganha mais a cada minuto.
+184|Que linda! Feche e prepare-se para zarpar.
+185|No mar, as salas ganham o dobro. Puxe o apito!
+186|Baía Gaivota fica logo depois da ponta. Vamos zarpar!
+187|A primeira vez a todo vapor é por minha conta. Toque!
+188|Moedas, estrelas e uma lembrança. Tudo seu!
+189|Tem um lugar vazio no convés. Toque nele.
+190|Uma piscina, claro! Construa.
+191|Um hóspede quer alguma coisa. Toque na bolha!
+192|Você nasceu para o mar! Construa salas, navegue para novos portos e encha a estante de lembranças. Eu cuido do balcão.
+193|Tia Majvor ajuda com {0} moedas.
+194|As moedas se juntam nas salas. Toque ou deslize para coletar, e toque em uma sala para melhorá-la.
+195|Aqui você constrói novas salas, um navio maior e escolhe uma nova cor.
+196|A equipe faz as salas ganharem mais.
+197|Escolha um porto e zarpe. Viagens mais longas dão mais estrelas.
+198|Aqui estão as lembranças, o hóspede de honra e seus amigos.
+199|Bons ventos, capitão!
+200|Assumir o leme
+201|Pular
+202|Menu
+203|Presente
+204|Garrafa
+205|Tross achou uma mensagem na garrafa!
+206|Para {0}
+207|Todo vapor
+208|Cabine
+209|Ao mar!
+210|Jogar
+211|Cantinho do café
+212|Piscina
+213|Restaurante
+214|Solário
+215|Sala infantil
+216|Presentes
+217|Sucos
+218|Biblioteca
+219|Cinema
+220|Gym
+221|Spa
+222|Minigolfe
+223|Teatro
+224|Sorveteria
+225|Aquário
+226|Toboágua
+227|Galeria
+228|Observatório
+229|Salão de baile
+230|Balsinha
+231|Balsa das ilhas
+232|Vapor costeiro
+233|Navio solar
+234|Cruzeiro das ilhas
+235|Navio de passeio
+236|Grande cruzeiro
+237|Cruzeiro oceânico
+238|Cruzeiro real
+239|Transatlântico
+240|Baía Gaivota
+241|Ilha do Farol
+242|Enseada Coral
+243|Porto Limão
+244|Ilha da Névoa
+245|Ilhote Norte
+246|Canal Palmeira
+247|Porto Especiaria
+248|Fiorde Gélido
+249|Cidade Lanterna
+250|Atol da Pérola
+251|Cais Fim do Mundo
+252|Postal
+253|Globo de neve
+254|Caneca
+255|Miniatura
+256|Camareiro
+257|As cabines ganham mais.
+258|Chef
+259|As salas de comida rendem mais.
+260|Salva-vidas
+261|As salas de sol e piscina ganham mais.
+262|Músico
+263|As salas de diversão ganham mais.
+264|Anfitriã
+265|As salas calmas e a loja ganham mais.
+266|Maquinista
+267|Os bilhetes rendem mais na chegada.
+268|Vaso de planta
+269|Lampião de latão
+270|Quadro do mar
+271|Tapete listrado
+272|Bandeirolas
+273|Floreira
+274|Relógio de pé
+275|Âncora dourada
+276|Aquário redondo
+277|Jukebox
+278|Globo antigo
+279|Cadeira do capitão
+280|Palmeirinha
+281|Abacaxi
+282|Papagaio
+283|Tocha
+284|Máscara tiki
+285|Cocos
+286|Prancha
+287|Hibisco
+288|Tambor
+289|Flamingo
+290|Concha enorme
+291|Rede
+292|Viagem da neve
+293|Viagem do coração
+294|Viagem da pipa
+295|Viagem da primavera
+296|Viagem das tulipas
+297|Viagem da praia
+298|Viagem do sol
+299|Viagem do melão
+300|Viagem da colheita
+301|Viagem da abóbora
+302|Viagem da lanterna
+303|Viagem do pinheiro
+304|Vermelho vivo
+305|Azul porto
+306|Verde mar
+307|Amarelo sol
+308|Violeta poente
+309|Rosa coral
+310|Azul noite
+311|Realize {0} desejos
+312|Complete {0} viagens
+313|Colete moedas nas salas {0} vezes
+314|Construa ou melhore {0} vezes
+315|Baronesa Ameixa
+316|Capitão Musgo
+317|Professor Alga
+318|Vovó Olga
+319|Pequena Vera
+320|Sr. Xícara
+321|Srta. Calêndula
+322|Baú inicial do capitão
+323|100 pérolas, um sino de navio dourado e o comissário Folke, que realiza um desejo por minuto.
+324|Tudo a bordo
+325|Berit, o Pacote tropical, três cores para o casco e 300 pérolas.
+326|Piloto Berit
+327|Coleta as moedas de todas as salas e ganha por 10 horas enquanto você está fora, em vez de 4.
+328|Pacote tropical
+329|Um bar tiki, uma piscina com palmeiras e doze decorações tropicais.
+330|Bolsa de pérolas
+331|170 pérolas.
+332|Tesouro de pérolas
+333|1.300 pérolas.
+334|Melhor oferta
+335|Terra à vista! O Saltbullen atracou em {0} e os hóspedes escreveram suas avaliações.
+336|{0} espera no cais e tem um desejo muito especial.
+337|Tross achou uma mensagem na garrafa no convés. Ela está esperando você.
+338|Tia Majvor deixou um presente na sua cabine.
+339|O mar está calmo hoje. Para onde vai o Saltbullen agora?
+340|Estou no comando do meu próprio cruzeiro em Boat Games: Cruise Tycoon. Venha a bordo!
+341|Boneco de neve
+342|Coração de papel
+343|Pipa
+344|Ovo pintado
+345|Tulipas
+346|Bola de praia
+347|Guarda-sol
+348|Melancia
+349|Cesta de maçãs
+350|Abóbora
+351|Lanterna de papel
+352|Pinheirinho

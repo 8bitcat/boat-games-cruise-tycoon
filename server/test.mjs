@@ -31,7 +31,7 @@ const ny = async (namn, sprak, tz, token) => {
 try {
   // ---- grunden ----
   const rot = await fetch(URL_ + '/');
-  check(rot.status === 200 && (await rot.text()).includes('Airport Tycoon'), 'GET / svarar 200 med en rad text');
+  check(rot.status === 200 && (await rot.text()).includes('Cruise Tycoon'), 'GET / svarar 200 med en rad text');
   const A = await ny('Foggy Owl', 'sv', TZ_DAG, tok());
   const B = await ny('Amber Fox', 'en', TZ_DAG, tok());
   const C = await ny('Quiet Heron', 'en', TZ_NATT, tok());
@@ -97,7 +97,7 @@ try {
   const d5a = await post('/dag', { id: G.id, dag: idag, stjarnor: 0, tips: 0, ledtradar: 0, nyckel, torr: true });
   check(d5a.ok && d5a.push.length === 0, '0 uppdrag klarade: ingen kompispush');
   const d5 = await post('/dag', { id: G.id, dag: idag, stjarnor: 1, tips: 1, ledtradar: 2, nyckel, torr: true });
-  check(d5.push?.[0]?.text === 'Copper Hare driver sin flygplats just nu och har flugit 1 resenär i dag. Dina resenärer väntar!', `svensk text till F: «${d5.push?.[0]?.text}»`);
+  check(d5.push?.[0]?.text === 'Copper Hare är ute till sjöss just nu och har fått 1 stjärna i dag. Vart seglar Saltbullen?', `svensk text till F: «${d5.push?.[0]?.text}»`);
   check((await post('/dag', { id: G.id, dag: idag, stjarnor: 3, tips: 1, ledtradar: 2 })).ok, '/dag utan testnyckel svarar { ok }');
   // tyska via sprak 'de-DE'
   const X = await ny('Rusty Lark', 'de-DE', TZ_DAG, tok());
@@ -124,7 +124,7 @@ try {
   // ---- tackguld: /tack + /tack/hamta (kvar från skalet, oanvänt i 1.0) ----
   const t1 = await post('/tack', { id: B.id, kod: A.kod, guld: 120, klass: 'knight', namn: 'Sir Bramble', nyckel, torr: true });
   check(t1.ok && t1.guld === 120 && t1.push?.kod === A.kod, '/tack: B tackar A, A (vaken, pushkod) får push');
-  check(t1.push?.text === 'Amber Fox skickade 120 mynt till dig som tack. Hämta dem på flygplatsen!', `svensk tacktext till A: «${t1.push?.text}»`);
+  check(t1.push?.text === 'Amber Fox skickade 120 mynt till dig som tack. Hämta dem ombord!', `svensk tacktext till A: «${t1.push?.text}»`);
   check((await post('/tack', { id: B.id, kod: A.kod, guld: 50, klass: 'knight', namn: 'Sir Bramble', nyckel, torr: true })).fel === 'grans', "samma par inom en timme → fel:'grans'");
   check((await post('/tack', { id: G.id, kod: A.kod, guld: 50, klass: 'knight', nyckel, torr: true })).fel === 'van', "tack från någon som inte är vän → fel:'van'");
   check((await post('/tack', { id: A.id, kod: A.kod, guld: 50, klass: 'knight', nyckel, torr: true })).fel === 'egen', "tack till sig själv → fel:'egen'");
@@ -183,7 +183,7 @@ try {
   check((await plan(nu + H)).length === 0, 'nyss sedd: ingen kom tillbaka-push');
   check((await plan(kl1730(3) + 5 * H)).length === 0, 'efter 3 dagar men 22:30 hos mottagaren: ingen push');
   const p3 = await plan(kl1730(3));
-  check(p3.length === 1 && p3[0].kod === F.kod && p3[0].steg === 1 && p3[0].text === 'Terminalen är full av resenärer och ett plan väntar vid gaten. Kom tillbaka till din flygplats!', `efter 3 dagar, 17:30: en push till F på svenska («${p3[0]?.text}»)`);
+  check(p3.length === 1 && p3[0].kod === F.kod && p3[0].steg === 1 && p3[0].text === 'Saltbullen ligger blankputsad vid kajen och Tross sover på bryggan. Ska vi hitta en ny hamn, kapten?', `efter 3 dagar, 17:30: en push till F på svenska («${p3[0]?.text}»)`);
   check((await plan(kl1730(4))).length === 0, 'dagen efter: ingen ny push');
   const p7 = await plan(kl1730(7));
   check(p7.length === 1 && p7[0].kod === F.kod && p7[0].steg === 2, 'efter 7 dagar: den andra pushen');
@@ -207,7 +207,7 @@ try {
 
   // ---- landningssidan och CORS ----
   const ls = await fetch(`${URL_}/v/${A.kod}`), html = await ls.text();
-  check(ls.status === 200 && html.includes(`cruisetycoon://v/${A.kod}`) && html.includes('Open Airport Tycoon') && html.includes('https://apps.apple.com/app/id6851410035'), 'GET /v/<kod>: landningssida med knappen och App Store-länken');
+  check(ls.status === 200 && html.includes(`cruisetycoon://v/${A.kod}`) && html.includes('Open Cruise Tycoon') && html.includes('https://apps.apple.com/app/id6851410035'), 'GET /v/<kod>: landningssida med knappen och App Store-länken');
   check((await fetch(`${URL_}/v/abc`)).status === 404, 'GET /v/<trasig kod> → 404');
   const o1 = await fetch(URL_ + '/reg', { method: 'OPTIONS', headers: { origin: 'capacitor://localhost', 'access-control-request-method': 'POST' } });
   check(o1.headers.get('access-control-allow-origin') === 'capacitor://localhost', 'CORS: capacitor://localhost släpps in');

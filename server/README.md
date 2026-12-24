@@ -1,14 +1,14 @@
 # Boat Games: Cruise Tycoon – servern
 
-`https://cruise.8bitcat.io` (även `https://hotel.pixelcity-kbk-push.workers.dev`) · Cloudflare Worker `hotel` + en
+`https://cruise.8bitcat.io` · Cloudflare Worker `cruise` + en
 SQLite-Durable Object (`Hub`). Ingen cron (`crons = []`): kom tillbaka-pushen körs av hubbens **larm** varje timme.
 Gratisnivån, ingen kostnad. Koden: [src/index.js](src/index.js). Kopierad från Dawnkeep Heroes server
 (`D:\GamesProjects\heroes-tycoon\server`) 2026-12-20; klientens förlaga är `heroes-tycoon/js/vanner.js` och `js/notify.js`.
 
-Servern gör tre saker: kompisar via sexsiffrig kod, dagens resultat (hur många gäster kompisen checkat in i dag, så att
-kompisar kan jämföra) och push (kompispush «din kompis driver sitt hotell nu» och kom tillbaka-push). Inget konto, ingen
+Servern gör tre saker: kompisar via sexsiffrig kod, dagens resultat (hur många stjärnor kompisen fått i dag, så att
+kompisar kan jämföra) och push (kompispush «din kompis är ute till sjöss nu» och kom tillbaka-push). Inget konto, ingen
 inloggning, inga namn som spelaren skriver själv. `/lana`, `/tack` och `/tack/hamta` finns kvar från skalet och
-fungerar, men Airport Tycoon 1.0 behöver dem inte (klientskalet vanner.js anropar dem bara om spelet ber om det).
+fungerar, men Cruise Tycoon 1.0 behöver dem inte (klientskalet vanner.js anropar dem bara om spelet ber om det).
 
 ## Kontraktet
 
@@ -26,7 +26,7 @@ JSON in och ut. CORS släpper in `capacitor://localhost`, `https://cruise.8bitca
 | `POST /tack` (oanvänd) | `{ id, kod, guld, klass, namn }` | `{ ok }` eller `{ ok:false, fel }` |
 | `POST /tack/hamta` (oanvänd) | `{ id }` | `{ guld, fran:[{ namn, klass, guld, hjalte, t }] }` |
 | `POST /bort` | `{ id }` | `{ ok }` – tar bort allt om installationen |
-| `GET /v/<kod>` | | landningssida med «Open Airport Tycoon» → `cruisetycoon://v/<kod>` + App Store-länk (id 6851410035) |
+| `GET /v/<kod>` | | landningssida med «Open Cruise Tycoon» → `cruisetycoon://v/<kod>` + App Store-länk (id 6851410035) |
 | `GET /handelse` | | `{ "id":"none", "start":"2099-12-30", "end":"2099-12-31" }` – ingen händelse i 1.0 (datumen ligger långt fram, så den är aldrig aktiv) |
 | `GET /` | | 200, en rad text |
 
@@ -41,19 +41,19 @@ JSON in och ut. CORS släpper in `capacitor://localhost`, `https://cruise.8bitca
   - `tz`: IANA-namn («Europe/Stockholm») eller `getTimezoneOffset()` i minuter.
   - `token`: APNs-enhetskoden (hex). Utelämnad = oförändrad, `null`/`''` = notiserna avstängda. En pushkod hör till
     en installation åt gången. Trasig kod → 400 `fel:'token'`.
-  - `rang`: tal eller kort text (museets betyg/stjärnor). `streak`: heltal.
+  - `rang`: tal eller kort text (skeppsklassen). `streak`: heltal.
 - **`/van`** gör relationen ömsesidig. `fel:'kod'` = koden finns inte, `'egen'` = din egen kod, `'full'` = någon av
   er har redan 30 kompisar, `'id'` = du har inte anropat `/reg` än.
 - **`/vanner`** – varje kompis: `{ kod, namn, rang, streak, idag, inne, lanad }`.
   - `idag` = `{ stjarnor, tips, ledtradar, t }` om kompisen har rapporterat för dagen `dag`, annars `null`.
-    `stjarnor` = antal gäster som checkats in i dag (0–99); `tips` och `ledtradar` är fria tal 0–99 som spelet
+    `stjarnor` = stjärnor i dag (0–99); `tips` och `ledtradar` är fria tal 0–99 som spelet
     bestämmer. `t` är när talen senast ändrades (ms). Utelämnas `dag` används dagens datum i din tidszon.
   - `inne` = hördes av de senaste 5 minuterna.
   - `lanad` = kompisens utlånade hjälte `{ namn, klass, niva }`, eller `null`.
   - Okänt id → `{ ok:false, fel:'id', kod:null, vanner:[] }`.
 - **`/dag`** – `dag` är spelarens kalenderdag `YYYY-MM-DD` och måste vara serverns UTC-datum ± 1, annars `fel:'dag'`.
-  Skicka gärna varje gång en gäst checkar in: samma dag **höjs** talen (stjärnor, tips, ledtrådar) men sänks aldrig.
-  Värdena kläms: stjärnor (gäster) 0–99, tips och ledtrådar 0–99. Kompispushen går första gången i dag som `stjarnor` ≥ 1 (första benet).
+  Skicka gärna varje gång stjärnor kommer in: samma dag **höjs** talen (stjärnor, tips, ledtrådar) men sänks aldrig.
+  Värdena kläms: stjärnor 0–99, tips och ledtrådar 0–99. Kompispushen går första gången i dag som `stjarnor` ≥ 1 .
 - **`/lana`** – hjälten spelaren lånar ut till sina vänner (en åt gången). `namn` tvättas som smeknamnet och kortas
   till 16 tecken, `klass` är en av `knight witch thief archer priest smith`, `niva` 1–50. Annars `fel:'hjalte'`.
   `hjalte: null` tar tillbaka hjälten.
@@ -65,27 +65,24 @@ JSON in och ut. CORS släpper in `capacitor://localhost`, `https://cruise.8bitca
 - **`/tack/hamta`** – långivaren hämtar och nollar sitt väntande tackguld: `guld` = summan, `fran` = varje tack
   (äldst först) med `namn` = **låntagarens smeknamn**, `klass` och `hjalte` = den utlånade hjälten, `guld`, `t` (ms).
   Inget väntande → `{ guld:0, fran:[] }`. Spelet lägger guldet i kassan och kan visa raderna i loggen.
-- **`/handelse`** – ingen nyckel, inget id. Airport Tycoon 1.0 har ingen händelse (en veckohändelse kan bli en), så standardsvaret är
+- **`/handelse`** – ingen nyckel, inget id. Cruise Tycoon 1.0 har ingen händelse (en veckohändelse kan bli en), så standardsvaret är
   `{ id:'none', start:'2099-12-30', end:'2099-12-31' }`. En händelse slås på utan appbygge med Worker-variablerna
   `HANDELSE_ID`, `HANDELSE_START` och `HANDELSE_END` (`YYYY-MM-DD`, t.ex. i `[vars]` i `wrangler.toml` och
   `bash tools/server-deploy.sh`). Ogiltiga värden ignoreras; blir `start` senare än `end` gäller standardvärdena.
 
 ## Push
 
-Titel «Airport Tycoon», texten på mottagarens språk (15 språk, se `TEXT` i koden). Pushens data:
+Titel «Cruise Tycoon», texten på mottagarens språk (15 språk, se `TEXT` i koden). Pushens data:
 `{ djup: 'dagens' | 'tack', typ: 'van' | 'tack' | 'tillbaka' }`. **Tysta timmar 21–08** i mottagarens tid
 (spelens notisregel).
 
-- **Kompispush, «din kompis driver sitt hotell nu»** (vid `/dag`, typ `van`): när en kompis checkar in sin första gäst för dagen,
-  till kompisar som har pushkod och inte själva har spelat i dag. «{namn} is running their hotel right now and has checked in
-  {n} guests today. Your guests are waiting!» / «{namn} driver sitt hotell just nu och har checkat in {n} gäster i dag. Dina gäster väntar!». Högst en
+- **Kompispush, «din kompis är ute till sjöss nu»** (vid `/dag`, typ `van`): när en kompis får dagens första stjärnor,
+  till kompisar som har pushkod och inte själva har spelat i dag. «{n} is out at sea right now with {k} stars today. Where will Saltbullen sail?». Högst en
   per mottagare och dag (mottagarens datum), aldrig 21–08 i mottagarens tid.
 - **Kom tillbaka** (typ `tillbaka`): en gång efter 3 dagar utan besök, en gång efter 7 och en gång efter 14, sedan tyst
-  tills spelaren öppnar spelet igen. Skickas 17–20 i mottagarens tid, högst 40 per varv. «The bus is full of new guests
-  and the reception bell is ringing. Come back to your hotel!» / «Bussen är full av nya gäster och det plingar i receptionen.
-  Kom tillbaka till ditt hotell!». Körs av `Hub.alarm()` varje timme (larmet sätts av `/reg`).
+  tills spelaren öppnar spelet igen. Skickas 17–20 i mottagarens tid, högst 40 per varv. «Saltbullen is shining at the quay and Tross is asleep on the bridge. Shall we find a new harbour, Captain?». Körs av `Hub.alarm()` varje timme (larmet sätts av `/reg`).
 - **Tackpush** (vid `/tack`, typ `tack`, djup `tack`, oanvänd i 1.0): «{namn} sent you {guld} coins as thanks. Collect
-  them at the hotel!». Inte 21–08 i mottagarens tid.
+  them on board!». Inte 21–08 i mottagarens tid.
 - Svarar Apple 410, `BadDeviceToken` eller `Unregistered` tas pushkoden bort.
 
 ## Vad som lagras
@@ -118,12 +115,12 @@ Appen behöver också push på App ID:t, `aps-environment = production` i `App.e
 
 ```bash
 node server/test.mjs                                    # mot https://cruise.8bitcat.io
-QM_SERVER=https://hotel.pixelcity-kbk-push.workers.dev node server/test.mjs   # om DNS-cachen inte hittar domänen
+QM_SERVER=https://cruise.pixelcity-kbk-push.workers.dev node server/test.mjs   # om DNS-cachen inte hittar domänen
 QM_SERVER=http://127.0.0.1:8787 QM_TEST_NYCKEL=… node server/test.mjs   # mot `npx wrangler dev --var TEST_NYCKEL:…` (eller .dev.vars)
 ```
 
 Testet skapar låtsasinstallationer, provar alla vägar och städar bort dem med `/bort`. Med testnyckeln
-(`C:\Users\palss\.secrets\hotel-test.txt`) torrkörs pushen: `POST /dag` och `POST /tack` med `{ nyckel, torr:true }`
+(`C:\Users\palss\.secrets\cruise-test.txt`) torrkörs pushen: `POST /dag` och `POST /tack` med `{ nyckel, torr:true }`
 svarar med vem som skulle fått push och texten. `POST /test/tillbaka { nyckel, nu, koder:[…] }` kör kom
 tillbaka-planen vid tiden `nu` för de uppräknade koderna, `POST /test/texter { nyckel, sprak }` visar alla texter på
 ett språk, `POST /test/larm { nyckel }` visar när larmet går nästa gång, och `POST /test/skicka { nyckel, token }`
