@@ -77,7 +77,7 @@ try {
   check(!till.includes(Q.kod), 'Q får ingen push (klockan är 21 hos Q, tyst från 21)');
   check(!till.includes(D.kod), 'D får ingen push (ingen pushkod)');
   const tB = (d1.push || []).find((x) => x.kod === B.kod)?.text;
-  check(tB === 'Foggy Owl is running their cruise right now and has flown 3 travellers today. Your passengers are waiting!', `engelsk text till B: «${tB}»`);
+  check(tB === 'Foggy Owl is out at sea right now with 3 stars today. Where will Saltbullen sail?', `engelsk text till B: «${tB}»`);
   const bl2 = await get(`/vanner?id=${B.id}&dag=${idag}`);
   const a2 = bl2.vanner.find((x) => x.kod === A.kod);
   check(a2 && a2.idag && a2.idag.stjarnor === 3 && a2.idag.tips === 2 && a2.idag.ledtradar === 7 && a2.idag.t > 0 && a2.streak === 5 && a2.rang === 2, 'B ser A:s klarade uppdrag i dag (stjärnor, tips, ledtrådar, t) + streak och rang');
@@ -105,7 +105,7 @@ try {
   const Y = await ny('Mossy Toad', 'en', TZ_DAG);
   await post('/van', { id: Y.id, kod: X.kod });
   const d6 = await post('/dag', { id: Y.id, dag: idag, stjarnor: 2, tips: 0, ledtradar: 0, nyckel, torr: true });
-  check(d6.push?.[0]?.text === 'Mossy Toad leitet gerade den eigenen Flughafen und hat heute 2 Reisende geflogen. Deine Passagiere warten!', `sprak 'de-DE' → tysk text: «${d6.push?.[0]?.text}»`);
+  check(d6.push?.[0]?.text === 'Mossy Toad ist gerade auf See und hat heute 2 Sterne bekommen. Wohin fährt die Saltbullen?', `sprak 'de-DE' → tysk text: «${d6.push?.[0]?.text}»`);
 
   // ---- låna ut en hjälte: /lana + lanad i /vanner (kvar från skalet, oanvänt i 1.0) ----
   check((await post('/lana', { id: A.id, hjalte: { namn: 'Sir Bramble', klass: 'knight', niva: 7 } })).ok, '/lana: A lånar ut riddaren Sir Bramble (nivå 7)');
@@ -145,7 +145,7 @@ try {
   const tsvar = [];
   for (const x of lantagare) tsvar.push(await post('/tack', { id: x.id, kod: L.kod, guld: 999, klass: 'smith', namn: 'Ash', nyckel, torr: true }));
   check(tsvar[0].guld === 500, `guldet kläms till 500 (fick ${tsvar[0].guld})`);
-  check(tsvar[0].push?.text === 'Borrower 1 sent you 500 coins as thanks. Collect them at the cruise!', `engelsk tacktext: «${tsvar[0].push?.text}»`);
+  check(tsvar[0].push?.text === 'Borrower 1 sent you 500 coins as thanks. Collect them on board!', `engelsk tacktext: «${tsvar[0].push?.text}»`);
   check(tsvar.slice(0, 10).every((r) => r.ok) && tsvar[10].fel === 'grans', "tio tack per långivare och dygn, det elfte → fel:'grans'");
   const hL = await post('/tack/hamta', { id: L.id });
   check(hL.guld === 5000 && hL.fran.length === 10 && hL.fran[0].namn === 'Borrower 1', `L hämtar 5000 guld från 10 vänner`);
@@ -160,7 +160,7 @@ try {
   for (const r of tx) console.log(`     ${r.sprak}: ${r.van[1]}  |  ${r.tillbaka}`);
   check((await post('/test/texter', { nyckel, sprak: 'ja' })).sprak === 'en' && (await post('/test/texter', { nyckel, sprak: 'nn-NO' })).sprak === 'nb', 'okänt språk → en, nn/no → nb');
   const pl = await post('/test/texter', { nyckel, sprak: 'pl' });
-  check(pl.van[0].includes('1 podróżnego') && pl.van[1].includes('2 podróżnych') && pl.van[2].includes('5 podróżnych') && pl.van[3].includes('22 podróżnych'), 'polska pluralformer (1, 2, 5, 22)');
+  check(pl.van[0].includes('1 gwiazdkę') && pl.van[1].includes('2 gwiazdki') && pl.van[2].includes('5 gwiazdek') && pl.van[3].includes('22 gwiazdki'), 'polska pluralformer (1, 2, 5, 22)');
   const larm = (await post('/test/larm', { nyckel })).larm;
   check(larm > Date.now() - MIN && larm <= Date.now() + H + MIN, `hubbens larm (kom tillbaka-rundan) är satt inom en timme (${larm ? new Date(larm).toISOString() : larm})`);
 

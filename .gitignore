@@ -10,3 +10,4 @@ tools/ljud/ut/
 .secrets/
 tools/out/
 *.log
+app/www/
