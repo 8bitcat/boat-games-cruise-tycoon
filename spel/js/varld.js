@@ -153,9 +153,9 @@ function liv(typ, x, y, t){
   else if(typ === 'observatorium'){ const n = (t * .25) % 1; if(n < .2) R.rect(x + 8 + n * 160, y + 3 + n * 40, 3, 1, 0xffffff); }
 }
 function kajen(t, o){
-  const dy = Math.round((1 - E.kaj) * 150), y = wy + 9 + dy; R.spr(FA.kaj(), Math.floor((R.W - 240) / 2), y); R.spr(FA.pollare(), ox + 92, y - 5); R.spr(FA.pollare(), ox + 178, y - 5);
+  const dy = Math.round((1 - E.kaj) * 150), y = wy + 9 + dy; R.spr(FA.kaj(), Math.floor((R.W - 240) / 2), y); R.spr(FA.pollare(), ox + 92, y - 5); R.spr(FA.pollare(), ox + 162, y - 5);
   if(E.kaj > .9){ R.rect(ox + 97, y - 14, 1, 10, 0xc8a062); R.spr(FA.landgang(), ox + 30, wy - 11 + E.gunga); }
-  for(const [n, x] of [[1, 4], [2, 78], [3, 162], [0, 190]]) if(ox + x < R.W) R.spr(FA.kajsak(n), ox + x, y - 28);
+  for(const [n, x] of [[1, 4], [3, 172], [0, 196]]) if(ox + x < R.W) R.spr(FA.kajsak(n), ox + x, y - 28);
   for(const q of E.ko) if(!(q.v > 0)){ const p = Math.max(0, Math.min(1, (ox + 74 - q.x) / 42)); R.spr(FI.gastBild(q.n, Math.floor(q.f) % 4, q.l === 'in' ? -1 : 1), q.x, y - 21 - Math.round(p * 15)); }
   const dx = ox + 118; if(E.visaKo){ R.spr(FI.npc('majvor', o.vinkar && Math.floor(t * 3) % 2 ? 6 : 4, -1), dx + 10, y - 25); R.spr(FA.disken(), dx, y - 25 + (E.disk > 0 && Math.floor(E.disk * 20) % 2 ? 1 : 0));
     if(o.vantar) for(let i = 0; i < 3; i++) R.spr(FI.gastBild(i, i === 1 && Math.floor(t * 2) % 3 === 0 ? 6 : 4, 1), dx - 22 - i * 17, y - 21); o.hit?.('disk', dx - 2, y - 28, 44, 38); }

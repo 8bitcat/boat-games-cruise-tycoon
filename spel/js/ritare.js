@@ -67,7 +67,7 @@ export function knapp(id, x, y, w, h, o, fn){
   if(o.puls && !n && Math.floor(performance.now() / 400) % 2) { rect(x - 1, y + 2, w + 2, h - 3, 0xfff0a0); rect(x + 1, y - 1, w - 2, h + 2, 0xfff0a0); }
   rect(x + 2, y + 2, w - 4, h - 1, r[3]); rect(x, y + 3, w, h - 4, r[3]); rect(x + 1, y + 3, w - 2, h - 3, r[3]); platta(x, y + dy, w, h - 1 - dy, [r[0], r[1], r[1], r[3]]);
   if(!n){ rect(x + 2, y + h - 3, w - 4, 1, r[2]); rect(x + 1, y + h - 5, w - 2, 2, r[2]); } const gl = mix(r[0], 0xffffff, .55); rect(x + 4, y + 2 + dy, Math.min(12, w * .22), 1, gl); rect(x + 6 + Math.min(12, w * .22), y + 2 + dy, 2, 1, gl);
-  const c = TC[f], iw = o.i ? 18 : 0, s = o.s || 7, tw = o.t ? Math.min(bredd(o.t, s, 1), w - iw - 6) : 0; let vx = x + (w - tw - (o.i ? iw + (o.t ? 0 : 0) : 0)) / 2; const my = y + dy + (h - 2) / 2;
+  const c = TC[f], iw = o.i ? (o.t && w < 60 ? 18 : 20) : 0, s = o.s || 7, tw = o.t ? Math.min(bredd(o.t, s, 1), w - iw - 6) : 0; let vx = x + (w - tw - (o.i ? iw + (o.t ? 0 : 0) : 0)) / 2; const my = y + dy + (h - 2) / 2;
   if(o.i){ spr(o.i, o.t ? vx - 1 : x + (w - 18) / 2, my - 9); vx += iw; }
   if(o.t) txt(o.t, vx, my + s * .35, { s, c, max: w - iw - 6 });
   hit(id, x, y, w, h, fn, { knapp: 1 });
