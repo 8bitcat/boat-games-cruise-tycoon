@@ -350,3 +350,165 @@
 350|Dynia
 351|Papierowy lampion
 352|Mały świerk
+353|Rozbuduj teraz
+354|Znalezione na lądzie, port: {0}.
+355|Miesiąc
+356|Bilety +{0}%
+357|Za pięć gwiazdek
+358|Pięć gwiazdek! +25% gwiazdek w tym rejsie.
+359|Odbierz i płyń dalej
+360|Tylko odbierz
+361|Lodowy bar, sauna i 12 zimowych ozdób
+362|Dobry wybór
+363|Znajomi zostawili prezenty. Monety: +{0}!
+364|Rejs tygodnia
+365|Stali goście
+366|Rejsy w tym miesiącu: {0} z {1}
+367|Tu zobaczysz statki znajomych. Dotknij statku, by zajrzeć do środka i zostawić prezent.
+368|Z pakietem
+369|Teraz
+370|Skrzynie: {0} albo długie rejsy całą naprzód: {1}
+371|pereł
+372|Użyj pereł
+373|Rejs tygodnia: porty {0} z 3!
+374|{0} ma życzenie. Stali goście opowiadają swoją historię, gdy spełnisz ich dość.
+375|{0} to dzisiejszy gość honorowy. Dotknij twarzy, by zobaczyć życzenie.
+376|Anuluj
+377|Życzenia {0}/{1}
+378|Przybij
+379|Na ląd
+380|Cynamon
+381|Bita śmietana
+382|Szafran
+383|Pingwin
+384|Miś polarny
+385|Igloo
+386|Narty
+387|Sanki
+388|Lodowa latarnia
+389|Gorąca czekolada
+390|Renifer
+391|Kryształ lodu
+392|Zorza polarna
+393|Łyżwy
+394|Mała foka
+395|Mała latarnia morska
+396|Drzewko cytrynowe
+397|Kamień runiczny
+398|Słoiki przypraw
+399|Papierowy smok
+400|Małża z perłą
+401|Sprzedawaj bułeczki na plaży
+402|Nakarm mewy ze Starym Nilsem
+403|Wypoleruj lampę latarni
+404|Wejdź na wszystkie 212 stopni
+405|Wypożyczaj maski do nurkowania
+406|Nurkuj z Carlą
+407|Wyciskaj lemoniadę
+408|Przejdź się po gaju cytrynowym
+409|Prowadź ludzi przez mgłę
+410|Poszukaj starych kamieni
+411|Sprzedawaj gorącą zupę
+412|Pojeździj z Ailą na nartach
+413|Otwórz stoisko z kokosami
+414|Bębnij z Kiko
+415|Noś worki na targu
+416|Powąchaj sto przypraw
+417|Wypożyczaj ciepłe rękawice
+418|Odwiedź doktora Frosta
+419|Składaj papierowe lampiony
+420|Idź w paradzie lampionów
+421|Zagrab plażę
+422|Zanurkuj po perłę
+423|Sprzedawaj bilety na krawędź
+424|Napij się herbaty z kapitanem Zephyrem
+425|Listonosz Edvin
+426|Edvin od 40 lat nosi listy, ale nigdy nie był tam, dokąd trafiają.
+427|W torbie ma jeden niewysłany list. Jest do Signe.
+428|Dał Signe list przy kawie. Wiedziała od dawna.
+429|Signe z drutami
+430|Signe robi pasek za każdy port. Szalik ma już cztery metry.
+431|Tross śpi na szaliku. Signe robi na drutach dookoła niego.
+432|Szalik gotowy. Starczy dla dwojga, jeśli usiądą blisko.
+433|Piekarz Boris
+434|Boris ma urlop, ale co noc zakrada się do kuchni.
+435|Ciocia Majvor go przyłapała. Teraz pieką razem o czwartej rano.
+436|Ich bułeczka zdobyła pierwszą nagrodę. Nazwali ją jak statek.
+437|Pływaczka Lotta
+438|Lotta chce pływać w każdym morzu, ale zaczyna od basenu.
+439|Delfin ścigał się z nią w Koralowej Zatoce. Przegrała o włos.
+440|Dopłynęła ze statku na nabrzeże, zanim wysunięto trap.
+441|Szachista Ahmed
+442|Ahmed gra w szachy sam ze sobą. Zawsze źle znosi porażki.
+443|Folke chciał spróbować. Partia trwa już sześć rejsów.
+444|Był remis. Obaj mówią, że dali drugiemu fory.
+445|Astronomka Mira
+446|Mira śpi cały dzień i całą noc liczy gwiazdy.
+447|Znalazła gwiazdę, której nie ma na żadnej mapie.
+448|Gwiazda ma już imię: Kapitan. Nazwano ją na twoją cześć.
+449|Stary Nils
+450|Stary Nils zna po imieniu każdą mewę w Mewiej Zatoce.
+451|Jedna mewa leci za statkiem. To Berta i chce bułeczek.
+452|Berta zniosła jajko w szalupie. Nils jest bardzo dumnym dziadkiem.
+453|Nurkini Carla
+454|Carla szuka dzwonu, który zatonął sto lat temu.
+455|Słyszała, jak dzwoni w głębinie, ale tylko przy spokojnym morzu.
+456|Znalazła go i zostawiła. Teraz nurkuje, by się przywitać.
+457|Narciarka Aila
+458|Aila nigdy nie była tam, gdzie nie ma śniegu. Wzięła trzy czapki.
+459|Przejechała na nartach przez taras słońca. Goście bili brawo.
+460|Wysłała do domu słoik piasku. Rodzina myśli, że to ciepły śnieg.
+461|Perkusista Kiko
+462|Kiko bębni na wszystkim: stołach, beczkach, kapeluszu kapitana.
+463|Silnik gubi rytm, mówi Kiko i bębni razem z nim.
+464|Teraz cały statek płynie w rytmie. Nawet Tross stuka ogonem.
+465|Doktor Frost
+466|Doktor Frost bada lód, ale wciąż marznie.
+467|Signe zrobiła mu czapkę. Napisał o niej cztery strony.
+468|Jego książka już wyszła. Jest o przyjaciołach, a jeden rozdział o lodzie.
+469|Kapitan Zephyr
+470|Kapitan Zephyr opłynął świat, ale nigdy nie był na wakacjach.
+471|Ciągle poprawia kurs. Nikt mu nie mówi, że to karta dań.
+472|Dał ci swój stary kompas. Zawsze wskazuje drogę do domu.
+473|Berit ({0}), Pakiet tropikalny ({1}), trzy kolory kadłuba i 300 pereł.
+474|Pakiet polarny
+475|Lodowy bar, sauna z jacuzzi i dwanaście zimowych ozdób.
+476|Tydzień {0}
+477|Nowy znajomy: {0}!
+478|Nowy stały gość. Spełniaj życzenia, by poznać całą historię.
+479|Tylko tutaj. Postaw w pokoju i zyskaj +5%.
+480|Zobacz stałych gości
+481|Wróć na pokład
+482|Na lądzie: {0}
+483|Nowy gość
+484|Coś dla statku
+485|Idź
+486|Wyjścia na ląd dzisiaj: {0} z {1}
+487|Przybij do brzegu
+488|Idealnie! +{0}% do biletów
+489|Dobra robota! +{0}% do biletów
+490|Bum! Tross rozlał mleko.
+491|Dotknij, gdy statek jest na zielonym polu.
+492|Rzuć linę
+493|Rozdziały: {0} z 36
+494|Spełniaj ich życzenia na morzu, by poznać więcej.
+495|Po rejsach: {0}
+496|Ulubiony pokój: {0}
+497|Cała historia! Dziękuję, kapitanie.
+498|Po życzeniach: {0}
+499|Plakietka stoi na twojej półce. Nowy rejs zaczyna się w poniedziałek.
+500|Odwiedź trzy porty po kolei. Plakietka jest tylko w tym tygodniu.
+501|Płyń: {0}
+502|{0} pływa dalej i daje +{1}% do każdego pokoju.
+503|Nowy statek zaczyna skromnie: nowe pokoje, załoga i gwiazdki.
+504|Perły, ozdoby, pamiątki i zakupy płyną z tobą.
+505|Zwoduj: {0}
+506|{0} jest twój. Zaczyna się nowa podróż!
+507|Statek znajomego
+508|Patrzę przez lunetę …
+509|Statku nie widać. Pojawi się, gdy znajomy zaktualizuje grę.
+510|Zostaw prezent
+511|Zwoduj nowy statek
+512|{0} jest gotowy. Zacznij od nowa z nowym statkiem, a stary będzie dalej zarabiał.
+513|Zwoduj
+514|Statek musi najpierw przybić do brzegu. Zakończ rejs i wróć.

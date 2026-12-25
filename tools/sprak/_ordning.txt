@@ -350,3 +350,165 @@ Apple basket
 Pumpkin
 Paper lantern
 Little spruce
+Build now
+Found on a trip ashore in {0}.
+Month
+Tickets +{0}%
+For five stars
+Five stars! +25% stars on this trip.
+Collect and sail again
+Just collect
+Ice bar, sauna and 12 winter decorations
+Good choice
+Your friends left presents: +{0} coins!
+Cruise of the week
+Regulars
+Voyages this month: {0} of {1}
+Friends' ships show up here. Tap one to look inside and leave a present.
+With the pack
+Now
+{0} chests or {1} long trips at full speed
+pearls
+Use pearls
+Cruise of the week: {0} of 3 harbours!
+{0} has a wish. Regulars tell their story when you grant enough of them.
+{0} is today's guest of honour. Tap the face to see the wish.
+Cancel
+Wishes {0}/{1}
+Dock
+Ashore
+Cinnamon
+Whipped cream
+Saffron
+Penguin
+Polar bear
+Igloo
+Skis
+Sledge
+Ice lantern
+Hot chocolate
+Reindeer
+Ice crystal
+Northern lights
+Ice skates
+Seal pup
+Little lighthouse
+Lemon tree
+Rune stone
+Spice jars
+Paper dragon
+Pearl clam
+Sell buns on the beach
+Feed the gulls with Old Nils
+Polish the lighthouse lamp
+Climb all 212 steps
+Rent out diving masks
+Snorkel with Carla
+Squeeze lemonade
+Walk through the lemon grove
+Guide people through the mist
+Look for the old stones
+Sell hot soup
+Go skiing with Aila
+Open a coconut stand
+Drum with Kiko
+Carry sacks at the market
+Smell a hundred spices
+Rent out warm mittens
+Visit Doctor Frost
+Fold paper lanterns
+Join the lantern parade
+Rake the beach
+Dive for a pearl
+Sell tickets to the edge
+Drink tea with Captain Zephyr
+Edvin the postman
+Edvin has carried letters for 40 years, but never been where they went.
+In his bag is one letter he never posted. It is to Signe.
+He gave Signe the letter over coffee. She had known all along.
+Signe the knitter
+Signe knits one stripe for every harbour. The scarf is four metres long.
+Tross sleeps on the scarf. She knits around him.
+The scarf is finished. It fits two people, if they sit close.
+Boris the baker
+Boris is on holiday, but sneaks into the galley every night.
+Aunt Majvor caught him. Now they bake together at four in the morning.
+Their bun won first prize. They named it after the ship.
+Lotta the swimmer
+Lotta wants to swim in every sea, but starts in the pool.
+A dolphin raced her at Coral Cove. She lost by a nose.
+She swam from the ship to the quay before the gangway was out.
+Ahmed the chess player
+Ahmed plays chess against himself. He is always a bad loser.
+Folke wanted to try. The game has lasted six voyages.
+It was a draw. Both say they let the other one off.
+Mira the stargazer
+Mira sleeps all day and counts stars all night.
+She has found a star that is on no chart.
+The star has a name now: Captain. It is named after you.
+Old Nils
+Old Nils knows every gull in Gull Bay by name.
+One gull follows the ship. Its name is Berta and it wants buns.
+Berta laid an egg in the lifeboat. Nils is a very proud grandad.
+Carla the diver
+Carla is looking for a bell that sank a hundred years ago.
+She heard it ring down there, but only when the sea was calm.
+She found it and let it stay. Now she dives down to say hello.
+Aila the skier
+Aila has never been anywhere without snow. She packed three hats.
+She skied across the sun deck. The guests clapped.
+She sent sand home in a jar. Her family thinks it is warm snow.
+Kiko the drummer
+Kiko drums on everything: tables, barrels, the captain's hat.
+The engine is out of tune, says Kiko, and drums along with it.
+Now the whole ship sails in time. Even Tross taps his tail.
+Doctor Frost
+Doctor Frost studies ice, but is always cold.
+Signe knitted him a hat. He wrote four pages about it.
+His book is out. It is about friends, and one chapter is about ice.
+Captain Zephyr
+Captain Zephyr has sailed around the world but never taken a holiday.
+He keeps correcting the course. Nobody has told him it is a menu.
+He gave you his old compass. It always points towards home.
+Berit ({0}), the Tropical Pack ({1}), three hull colours and 300 pearls.
+Polar Pack
+An ice bar, a sauna with a hot tub and twelve winter decorations.
+Week {0}
+You met {0}!
+A new regular. Grant wishes to hear the whole story.
+Only found here. Place it in a room for +5%.
+See the regulars
+Back on board
+Ashore in {0}
+A new guest
+Something for the ship
+Go
+Trips ashore today: {0} of {1}
+Dock the ship
+Perfect! +{0}% on the tickets
+Nicely done! +{0}% on the tickets
+Bump! Tross spilled his milk.
+Tap when the ship is in the green.
+Throw the rope
+{0} of 36 chapters
+Grant their wishes at sea to hear more.
+After {0} voyages
+Favourite room: {0}
+The whole story! Thank you, Captain.
+After {0} wishes
+The plaque is on your shelf. A new cruise starts on Monday.
+Sail to the three harbours in order. The plaque only exists this week.
+Sail to {0}
+{0} sails on and gives +{1}% on every room.
+The new ship starts small: new rooms, crew and stars.
+Pearls, decorations, souvenirs and purchases come along.
+Launch {0}
+{0} is yours. A new voyage begins!
+A friend's ship
+Looking through the spyglass …
+The ship is out of sight. It shows up when your friend has updated the game.
+Leave a present
+Launch a new ship
+{0} is finished. Start over with a new ship while the old one keeps earning.
+Launch
+The ship has to be moored first. Finish the voyage and come back.

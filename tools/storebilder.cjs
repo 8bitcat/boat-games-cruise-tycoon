@@ -12,7 +12,7 @@ require('./prov/pw.cjs').kor(async (_, b, __, bl) => {
     await p.route(/8bitcat\.io|github\.io/, (r) => r.fulfill({ status: 503, body: '' })); await p.addInitScript(`(${spar.toString().replace('IAPF', IAP)})()`);
     await p.goto(b + `/index.html?lang=${L}&notch=${IAP ? '59,34' : '0,0'}&spela=1&testkop=1&testnotis=1`); await p.waitForFunction(() => window.__spel); await p.waitForTimeout(700); await p.evaluate(() => { __spel.KO.length = 0; __spel.stang(); });
     const ta = async (ms) => { await p.waitForTimeout(ms); return p.screenshot(); }, gor = (f, a) => p.evaluate(f, a), S = [];
-    if (IAP) { await gor(() => { __spel.KO.length = 0; __spel.forsta(false); __spel.byt('butik', {}); }); await p.waitForTimeout(700); fs.mkdirSync(path.join(ROT, 'app/store/iap'), { recursive: true }); await p.screenshot({ path: path.join(ROT, 'app/store/iap/granskning.jpg'), type: 'jpeg', quality: 92 }); await c.close(); return; }
+    if (IAP) { await gor(() => { __spel.KO.length = 0; __spel.forsta(false); __spel.byt('butik', {}); }); await p.waitForTimeout(700); fs.mkdirSync(path.join(ROT, 'app/store/iap'), { recursive: true }); await p.screenshot({ path: path.join(ROT, 'app/store/iap/granskning.jpg'), type: 'jpeg', quality: 92 }); await gor(() => { __spel.byt('erbj', { k: 'polar' }); }); await p.waitForTimeout(2600); await p.screenshot({ path: path.join(ROT, 'app/store/iap/granskning-polar.jpg'), type: 'jpeg', quality: 92 }); await c.close(); return; }
     S.push(await ta(1800));
     S.push(null); S.push(await (async () => { await gor(() => { __spel.KO.length = 0; __spel.byt('karta', {}); }); return ta(700); })());
     await gor(() => { __spel.byt('rum', { i: 2 }); }); S.push(await ta(700));

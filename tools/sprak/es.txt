@@ -350,3 +350,165 @@
 350|Calabaza
 351|Farolillo de papel
 352|Abeto pequeño
+353|Ampliar ya
+354|Encontrado en una visita a {0}.
+355|Mes
+356|Billetes +{0}%
+357|Para cinco estrellas
+358|¡Cinco estrellas! +25% de estrellas en este viaje.
+359|Recoger y zarpar de nuevo
+360|Solo recoger
+361|Bar de hielo, sauna y 12 decoraciones de invierno
+362|Buena elección
+363|Tus amigos te han dejado regalos: ¡+{0} monedas!
+364|Crucero de la semana
+365|Habituales
+366|Viajes este mes: {0} de {1}
+367|Aquí aparecen los barcos de tus amigos. Toca uno para verlo por dentro y dejar un regalo.
+368|Con el pack
+369|Ahora
+370|{0} cofres o {1} viajes largos a todo vapor
+371|perlas
+372|Usar perlas
+373|Crucero de la semana: ¡{0} de 3 puertos!
+374|{0} tiene un deseo. Los habituales cuentan su historia cuando cumples unos cuantos.
+375|{0} es hoy huésped de honor. Toca la cara para ver el deseo.
+376|Cancelar
+377|Deseos {0}/{1}
+378|Atracar
+379|A tierra
+380|Canela
+381|Nata montada
+382|Azafrán
+383|Pingüino
+384|Oso polar
+385|Iglú
+386|Esquís
+387|Trineo
+388|Farol de hielo
+389|Chocolate caliente
+390|Reno
+391|Cristal de hielo
+392|Aurora boreal
+393|Patines de hielo
+394|Cría de foca
+395|Pequeño faro
+396|Limonero
+397|Piedra rúnica
+398|Tarros de especias
+399|Dragón de papel
+400|Ostra con perla
+401|Vender bollos en la playa
+402|Dar de comer a las gaviotas con el viejo Nils
+403|Pulir la lámpara del faro
+404|Subir los 212 escalones
+405|Alquilar gafas de buceo
+406|Bucear con Carla
+407|Exprimir limonada
+408|Pasear entre limoneros
+409|Guiar a la gente por la niebla
+410|Buscar las piedras antiguas
+411|Vender sopa caliente
+412|Esquiar con Aila
+413|Abrir un puesto de cocos
+414|Tocar el tambor con Kiko
+415|Cargar sacos en el mercado
+416|Oler cien especias
+417|Alquilar manoplas calentitas
+418|Visitar al doctor Frost
+419|Plegar farolillos de papel
+420|Ir al desfile de farolillos
+421|Rastrillar la playa
+422|Bucear en busca de una perla
+423|Vender billetes al borde
+424|Tomar té con el capitán Zephyr
+425|Edvin, el cartero
+426|Edvin lleva 40 años repartiendo cartas, pero nunca ha ido a donde van.
+427|En su bolsa hay una carta que nunca envió. Es para Signe.
+428|Le dio la carta a Signe con el café. Ella lo sabía desde siempre.
+429|Signe, la tejedora
+430|Signe teje una raya por cada puerto. La bufanda mide cuatro metros.
+431|Tross duerme en la bufanda. Ella teje a su alrededor.
+432|La bufanda está lista. Caben dos, si se sientan muy juntos.
+433|Boris, el panadero
+434|Boris está de vacaciones, pero se cuela en la cocina cada noche.
+435|La tía Majvor lo pilló. Ahora hornean juntos a las cuatro de la mañana.
+436|Su bollo ganó el primer premio. Le pusieron el nombre del barco.
+437|Lotta, la nadadora
+438|Lotta quiere nadar en todos los mares, pero empieza por la piscina.
+439|Un delfín le echó una carrera en Cala Coral. Perdió por una nariz.
+440|Nadó del barco al muelle antes de que bajaran la pasarela.
+441|Ahmed, el ajedrecista
+442|Ahmed juega al ajedrez contra sí mismo. Siempre tiene mal perder.
+443|Folke quiso probar. La partida dura ya seis viajes.
+444|Quedaron en tablas. Los dos dicen que se dejaron ganar.
+445|Mira, la astrónoma
+446|Mira duerme todo el día y cuenta estrellas toda la noche.
+447|Ha encontrado una estrella que no está en ningún mapa.
+448|La estrella ya tiene nombre: Capitán. Se llama así por ti.
+449|El viejo Nils
+450|El viejo Nils conoce por su nombre a cada gaviota de Cala Gaviota.
+451|Una gaviota sigue al barco. Se llama Berta y quiere bollos.
+452|Berta puso un huevo en el bote salvavidas. Nils es un abuelo muy orgulloso.
+453|Carla, la buceadora
+454|Carla busca una campana que se hundió hace cien años.
+455|La oyó sonar allá abajo, pero solo con el mar en calma.
+456|La encontró y la dejó allí. Ahora baja a saludarla.
+457|Aila, la esquiadora
+458|Aila nunca ha estado en un sitio sin nieve. Trajo tres gorros.
+459|Cruzó el solárium esquiando. Los huéspedes aplaudieron.
+460|Mandó arena a casa en un tarro. Su familia cree que es nieve caliente.
+461|Kiko, el tamborilero
+462|Kiko toca el tambor en todo: mesas, barriles, el sombrero del capitán.
+463|El motor va a destiempo, dice Kiko, y lo acompaña con el tambor.
+464|Ahora todo el barco navega al compás. Hasta Tross mueve la cola.
+465|Doctor Frost
+466|El doctor Frost estudia el hielo, pero siempre tiene frío.
+467|Signe le tejió un gorro. Él escribió cuatro páginas sobre él.
+468|Ya salió su libro. Trata de amigos, y un capítulo, de hielo.
+469|Capitán Zephyr
+470|El capitán Zephyr ha dado la vuelta al mundo, pero nunca tuvo vacaciones.
+471|No para de corregir el rumbo. Nadie le ha dicho que es la carta del menú.
+472|Te dio su vieja brújula. Siempre señala a casa.
+473|Berit ({0}), el Pack tropical ({1}), tres colores para el casco y 300 perlas.
+474|Pack polar
+475|Un bar de hielo, una sauna con jacuzzi y doce decoraciones de invierno.
+476|Semana {0}
+477|¡Has conocido a {0}!
+478|Nuevo huésped habitual. Cumple deseos para oír toda la historia.
+479|Solo se encuentra aquí. Ponlo en una sala y gana +5%.
+480|Ver a los habituales
+481|Volver a bordo
+482|En tierra: {0}
+483|Un huésped nuevo
+484|Algo para el barco
+485|Ir
+486|Visitas a tierra hoy: {0} de {1}
+487|Atraca el barco
+488|¡Perfecto! +{0}% en los billetes
+489|¡Muy bien! +{0}% en los billetes
+490|¡Pum! Tross ha derramado la leche.
+491|Toca cuando el barco esté en la zona verde.
+492|Lanzar el cabo
+493|{0} de 36 capítulos
+494|Cumple sus deseos en el mar para saber más.
+495|Tras {0} viajes
+496|Sala favorita: {0}
+497|¡La historia completa! Gracias, capitán.
+498|Tras {0} deseos
+499|La placa está en tu estante. El lunes empieza otro crucero.
+500|Navega a los tres puertos en orden. La placa solo existe esta semana.
+501|Navegar a {0}
+502|{0} sigue navegando y da +{1}% en todas las salas.
+503|El barco nuevo empieza pequeño: salas, tripulación y estrellas nuevas.
+504|Las perlas, decoraciones, recuerdos y compras se vienen contigo.
+505|Botar {0}
+506|{0} es tuyo. ¡Empieza un nuevo viaje!
+507|El barco de un amigo
+508|Mirando por el catalejo …
+509|El barco no está a la vista. Aparecerá cuando tu amigo actualice el juego.
+510|Dejar un regalo
+511|Botar un barco nuevo
+512|{0} está terminado. Empieza con un barco nuevo mientras el viejo sigue ganando.
+513|Botar
+514|Primero hay que amarrar el barco. Termina el viaje y vuelve.

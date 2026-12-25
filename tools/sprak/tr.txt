@@ -350,3 +350,165 @@
 350|Balkabağı
 351|Kâğıt fener
 352|Küçük ladin
+353|Şimdi büyüt
+354|Kara gezisinde bulundu: {0}.
+355|Ay
+356|Biletler +{0}%
+357|Beş yıldız için
+358|Beş yıldız! Bu seferde +25% yıldız.
+359|Topla ve yine yelken aç
+360|Sadece topla
+361|Buz barı, sauna ve 12 kış süsü
+362|İyi seçim
+363|Arkadaşların hediye bıraktı: +{0} altın!
+364|Haftanın turu
+365|Müdavimler
+366|Bu ayki seferler: {0} / {1}
+367|Arkadaşlarının gemileri burada görünür. İçine bakmak ve hediye bırakmak için birine dokun.
+368|Paketle
+369|Şimdi
+370|{0} sandık ya da tam yol {1} uzun sefer
+371|inci
+372|İnci kullan
+373|Haftanın turu: {0} / 3 liman!
+374|{0} bir dilek tutuyor. Yeterince dilek gerçekleşince müdavimler hikâyelerini anlatır.
+375|{0} bugünün onur konuğu. Dileğini görmek için yüzüne dokun.
+376|Vazgeç
+377|Dilekler {0}/{1}
+378|Yanaş
+379|Karaya
+380|Tarçın
+381|Krema
+382|Safran
+383|Penguen
+384|Kutup ayısı
+385|İglo
+386|Kayak
+387|Kızak
+388|Buz feneri
+389|Sıcak çikolata
+390|Ren geyiği
+391|Buz kristali
+392|Kuzey ışıkları
+393|Buz pateni
+394|Yavru fok
+395|Küçük deniz feneri
+396|Limon ağacı
+397|Rün taşı
+398|Baharat kavanozları
+399|Kâğıt ejderha
+400|İnci istiridyesi
+401|Plajda çörek sat
+402|Yaşlı Nils'le martıları besle
+403|Deniz fenerinin lambasını parlat
+404|212 basamağın hepsini çık
+405|Dalış maskesi kirala
+406|Carla'yla şnorkelle yüz
+407|Limonata sık
+408|Limon bahçesinde yürü
+409|Sisin içinde yol göster
+410|Eski taşları ara
+411|Sıcak çorba sat
+412|Aila'yla kayak yap
+413|Hindistan cevizi tezgâhı aç
+414|Kiko'yla davul çal
+415|Pazarda çuval taşı
+416|Yüz baharatı kokla
+417|Sıcak eldiven kirala
+418|Doktor Frost'u ziyaret et
+419|Kâğıt fener katla
+420|Fener alayına katıl
+421|Plajı tırmıkla
+422|İnci için dal
+423|Dünyanın ucuna bilet sat
+424|Kaptan Zephyr'le çay iç
+425|Postacı Edvin
+426|Edvin 40 yıldır mektup taşıyor ama gittikleri yerleri hiç görmedi.
+427|Çantasında hiç göndermediği bir mektup var. Signe'ye.
+428|Mektubu kahve içerken Signe'ye verdi. O zaten biliyordu.
+429|Örgücü Signe
+430|Signe her liman için bir şerit örüyor. Atkı dört metre oldu.
+431|Tross atkının üstünde uyuyor. Signe onun etrafından örüyor.
+432|Atkı bitti. Yakın oturulursa iki kişiye yetiyor.
+433|Fırıncı Boris
+434|Boris tatilde ama her gece gizlice mutfağa giriyor.
+435|Majvor Hala onu yakaladı. Artık sabahın dördünde birlikte pişiriyorlar.
+436|Çörekleri birinci oldu. Ona geminin adını verdiler.
+437|Yüzücü Lotta
+438|Lotta her denizde yüzmek istiyor ama havuzdan başlıyor.
+439|Mercan Koyu'nda bir yunus onunla yarıştı. Kıl payı kaybetti.
+440|İskele indirilmeden gemiden rıhtıma yüzdü.
+441|Satranççı Ahmed
+442|Ahmed kendisiyle satranç oynuyor. Kaybetmeye hiç dayanamıyor.
+443|Folke denemek istedi. Oyun altı seferdir sürüyor.
+444|Berabere bitti. İkisi de karşısındakini kolladığını söylüyor.
+445|Yıldız gözcüsü Mira
+446|Mira bütün gün uyuyor, bütün gece yıldız sayıyor.
+447|Hiçbir haritada olmayan bir yıldız buldu.
+448|Yıldızın artık bir adı var: Kaptan. Adını senden aldı.
+449|Yaşlı Nils
+450|Yaşlı Nils, Martı Koyu'ndaki her martıyı adıyla tanır.
+451|Bir martı gemiyi izliyor. Adı Berta ve çörek istiyor.
+452|Berta cankurtaran sandalına yumurtladı. Nils çok gururlu bir dede.
+453|Dalgıç Carla
+454|Carla yüz yıl önce batan bir çanı arıyor.
+455|Aşağıda çaldığını duydu ama yalnızca deniz sakinken.
+456|Çanı buldu ve yerinde bıraktı. Artık selam vermeye dalıyor.
+457|Kayakçı Aila
+458|Aila hiç karsız bir yere gitmedi. Yanına üç bere aldı.
+459|Güneşlikte boydan boya kaydı. Konuklar alkışladı.
+460|Eve kavanozda kum yolladı. Ailesi onu sıcak kar sanıyor.
+461|Davulcu Kiko
+462|Kiko her şeye vuruyor: masalara, fıçılara, kaptanın şapkasına.
+463|Motor ritmi kaçırıyor, diyor Kiko ve ona eşlik ediyor.
+464|Artık bütün gemi ritimle gidiyor. Tross bile kuyruğuyla tempo tutuyor.
+465|Doktor Frost
+466|Doktor Frost buzu inceliyor ama hep üşüyor.
+467|Signe ona bir bere ördü. O da bere hakkında dört sayfa yazdı.
+468|Kitabı çıktı. Arkadaşları anlatıyor, bir bölümü de buzu.
+469|Kaptan Zephyr
+470|Kaptan Zephyr dünyayı dolaştı ama hiç tatil yapmadı.
+471|Durmadan rotayı düzeltiyor. Kimse onun menü olduğunu söylemedi.
+472|Sana eski pusulasını verdi. Hep evi gösteriyor.
+473|Berit ({0}), Tropik Paket ({1}), üç gövde rengi ve 300 inci.
+474|Kutup Paketi
+475|Bir buz barı, jakuzili bir sauna ve on iki kış süsü.
+476|{0}. hafta
+477|{0} ile tanıştın!
+478|Yeni bir müdavim. Bütün hikâyeyi duymak için dileklerini gerçekleştir.
+479|Yalnızca burada var. +5% için bir odaya koy.
+480|Müdavimleri gör
+481|Gemiye dön
+482|Karada: {0}
+483|Yeni bir konuk
+484|Gemi için bir şey
+485|Git
+486|Bugünkü kara gezileri: {0} / {1}
+487|Gemiyi yanaştır
+488|Mükemmel! Biletlere +{0}%
+489|Güzel iş! Biletlere +{0}%
+490|Güm! Tross sütünü döktü.
+491|Gemi yeşil alandayken dokun.
+492|Halatı at
+493|{0} / 36 bölüm
+494|Devamı için denizde dileklerini gerçekleştir.
+495|{0} sefer sonra
+496|En sevdiği oda: {0}
+497|Bütün hikâye! Teşekkürler Kaptan.
+498|{0} dilekten sonra
+499|Plaket rafında. Yeni tur pazartesi başlıyor.
+500|Üç limana sırayla git. Plaket yalnızca bu hafta var.
+501|Rota: {0}
+502|{0} yoluna devam ediyor ve her odaya +{1}% veriyor.
+503|Yeni gemi küçük başlar: yeni odalar, mürettebat ve yıldızlar.
+504|İnciler, süsler, hatıralar ve satın aldıkların seninle gelir.
+505|Denize indir: {0}
+506|{0} artık senin. Yeni bir yolculuk başlıyor!
+507|Bir arkadaşın gemisi
+508|Dürbünle bakılıyor …
+509|Gemi görünürde yok. Arkadaşın oyunu güncelleyince belirir.
+510|Hediye bırak
+511|Yeni bir gemi indir
+512|{0} tamamlandı. Eskisi kazandırmaya devam ederken yeni bir gemiyle başla.
+513|Denize indir
+514|Önce geminin yanaşması gerek. Seferi bitir ve geri dön.

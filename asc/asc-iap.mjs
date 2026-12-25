@@ -17,7 +17,7 @@ const HAR = path.dirname(fileURLToPath(import.meta.url)), STORE = path.join(HAR,
 const ISS = '08e19ca3-bbeb-4a09-8096-06f1e3eb6e4b', KID = '94H7H2CY53', APP = '6851410035';   // Boat Games: Cruise Tycoon
 const KEYFILE = 'C:/Users/palss/Downloads/AuthKey_94H7H2CY53.p8';
 const BILD = path.join(STORE, 'iap', 'granskning.jpg');   // butiken i spelet, iPhone 1206×2622 (tools/storebilder.cjs iap)
-const REVIEW = 'Open the game, finish or skip the short guide, then tap "Shop" in the bottom bar: all purchases are listed there. Captain\'s Starter Chest: 100 pearls, a golden bell on the bridge and purser Folke. Pilot Berit: collects coins and earns for 10 hours while away. Tropical Pack: tiki bar and palm pool looks and 12 decorations (tap a room, Decorate). All Aboard: Berit, the Tropical Pack, three hull colours (Build, Colours) and 300 pearls. Pearl Pouch and Pearl Treasure: pearls for full speed, decorations, hull colours and coin chests. "Restore purchases" is at the bottom of the Shop.';
+const REVIEW = 'Open the game, finish or skip the short guide, then tap "Shop" in the bottom bar: all purchases are listed there. Captain\'s Starter Chest: 100 pearls, a golden bell on the bridge and purser Folke. Pilot Berit: collects coins and earns for 10 hours while away. Tropical Pack: tiki bar and palm pool looks and 12 decorations (tap a room, Decorate). Polar Pack: ice bar and sauna looks and 12 winter decorations (tap a room, Decorate). All Aboard: Berit, the Tropical Pack, three hull colours (Build, Colours) and 300 pearls. Pearl Pouch and Pearl Treasure: pearls for full speed, decorations, hull colours and coin chests. "Restore purchases" is at the bottom of the Shop.';
 const key = fs.readFileSync(KEYFILE, 'utf8');
 const b64 = (o) => Buffer.from(typeof o === 'string' ? o : JSON.stringify(o)).toString('base64url');
 function jwt() {
@@ -47,6 +47,7 @@ const PRODUKTER = [
   { sku: PFX + 'startkista', typ: 'NON_CONSUMABLE', usd: 0.99, loc: { 'en-US': ["Captain's Starter Chest", "100 pearls, a golden bell and Folke"], sv: ["Kaptenens startkista", "100 pärlor, en guldklocka och Folke"] } },
   { sku: PFX + 'berit', typ: 'NON_CONSUMABLE', usd: 4.99, loc: { 'en-US': ["Pilot Berit", "Collects coins and earns for 10 hours"], sv: ["Lotsen Berit", "Hämtar mynten och tjänar i 10 timmar"] } },
   { sku: PFX + 'tropik', typ: 'NON_CONSUMABLE', usd: 6.99, loc: { 'en-US': ["Tropical Pack", "Tiki bar, palm pool and 12 decorations"], sv: ["Tropikpaketet", "Tikibar, palmpool och 12 dekorationer"] } },
+  { sku: PFX + 'polar', typ: 'NON_CONSUMABLE', usd: 6.99, bild: 'granskning-polar.jpg', loc: { 'en-US': ["Polar Pack", "Ice bar, sauna and 12 winter decorations"], sv: ["Polarpaketet", "Isbar, bastu och 12 vinterdekorationer"] } },
   { sku: PFX + 'alltombord', typ: 'NON_CONSUMABLE', usd: 9.99, loc: { 'en-US': ["All Aboard", "Berit, Tropical Pack, colours, 300 pearls"], sv: ["Allt ombord", "Berit, Tropikpaketet, färger och 300 pärlor"] } },
   { sku: PFX + 'parlpase', typ: 'CONSUMABLE', usd: 2.99, loc: { 'en-US': ["Pearl Pouch", "170 pearls"], sv: ["Pärlpåse", "170 pärlor"] } },
   { sku: PFX + 'parlskatt', typ: 'CONSUMABLE', usd: 19.99, loc: { 'en-US': ["Pearl Treasure", "1,300 pearls"], sv: ["Pärlskatt", "1 300 pärlor"] } },

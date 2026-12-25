@@ -350,3 +350,165 @@
 350|Kurpitsa
 351|Paperilyhty
 352|Pikkukuusi
+353|Laajenna nyt
+354|Löytyi maissa käydessä: {0}.
+355|Kuukausi
+356|Liput +{0}%
+357|Viiteen tähteen
+358|Viisi tähteä! +25% tähtiä tältä matkalta.
+359|Nouda ja lähde uudelleen
+360|Nouda vain
+361|Jääbaari, sauna ja 12 talvikoristetta
+362|Hyvä valinta
+363|Ystäväsi jättivät lahjoja: +{0} kolikkoa!
+364|Viikon risteily
+365|Kantavieraat
+366|Matkoja tässä kuussa: {0}/{1}
+367|Täällä näet ystäviesi laivat. Napauta laivaa, niin voit kurkistaa sisään ja jättää lahjan.
+368|Paketin kanssa
+369|Nyt
+370|{0} arkkua tai {1} pitkää matkaa täysillä
+371|helmeä
+372|Käytä helmiä
+373|Viikon risteily: {0}/3 satamaa!
+374|{0} esittää toiveen. Kantavieraat kertovat tarinansa, kun täytät niitä tarpeeksi.
+375|{0} on päivän kunniavieras. Napauta kasvoja, niin näet toiveen.
+376|Peruuta
+377|Toiveet {0}/{1}
+378|Rantaudu
+379|Maihin
+380|Kaneli
+381|Kermavaahto
+382|Sahrami
+383|Pingviini
+384|Jääkarhu
+385|Iglu
+386|Sukset
+387|Reki
+388|Jäälyhty
+389|Kuuma kaakao
+390|Poro
+391|Jääkristalli
+392|Revontulet
+393|Luistimet
+394|Hylkeenpoikanen
+395|Pieni majakka
+396|Sitruunapuu
+397|Riimukivi
+398|Maustepurkit
+399|Paperilohikäärme
+400|Helmisimpukka
+401|Myy pullia rannalla
+402|Ruoki lokkeja Vanhan Nilsin kanssa
+403|Kiillota majakan lamppu
+404|Kiipeä kaikki 212 askelmaa
+405|Vuokraa sukellusmaskeja
+406|Snorklaa Carlan kanssa
+407|Purista sitruunamehua
+408|Kävele sitruunalehdossa
+409|Opasta väkeä sumussa
+410|Etsi vanhoja kiviä
+411|Myy kuumaa keittoa
+412|Hiihdä Ailan kanssa
+413|Avaa kookoskoju
+414|Rummuta Kikon kanssa
+415|Kanna säkkejä torilla
+416|Haistele sataa maustetta
+417|Vuokraa lämpimiä lapasia
+418|Käy tohtori Frostin luona
+419|Taittele paperilyhtyjä
+420|Liity lyhtykulkueeseen
+421|Haravoi ranta
+422|Sukella helmeä
+423|Myy lippuja reunalle
+424|Juo teetä kapteeni Zephyrin kanssa
+425|Postinkantaja Edvin
+426|Edvin on kantanut kirjeitä 40 vuotta, muttei ole käynyt niiden perillä.
+427|Laukussa on yksi lähettämätön kirje. Se on Signelle.
+428|Hän antoi kirjeen Signelle kahvilla. Signe oli tiennyt aina.
+429|Neuloja Signe
+430|Signe neuloo raidan joka satamasta. Kaulaliina on neljä metriä pitkä.
+431|Tross nukkuu kaulaliinan päällä. Signe neuloo sen ympäri.
+432|Kaulaliina on valmis. Se riittää kahdelle, jos istuu lähekkäin.
+433|Leipuri Boris
+434|Boris on lomalla, mutta hiipii keittiöön joka yö.
+435|Majvor-täti yllätti hänet. Nyt he leipovat yhdessä aamuneljältä.
+436|Heidän pullansa voitti ykköspalkinnon. Se sai nimensä laivasta.
+437|Uimari Lotta
+438|Lotta haluaa uida joka meressä, mutta aloittaa altaasta.
+439|Delfiini kisasi hänen kanssaan Korallilahdella. Hän hävisi kuononmitalla.
+440|Hän ui laivasta laituriin ennen kuin laskusilta oli paikallaan.
+441|Shakinpelaaja Ahmed
+442|Ahmed pelaa shakkia itseään vastaan. Hän on aina huono häviäjä.
+443|Folke halusi kokeilla. Peli on kestänyt kuusi matkaa.
+444|Tuli tasapeli. Kumpikin sanoo päästäneensä toisen helpolla.
+445|Tähtientutkija Mira
+446|Mira nukkuu päivät ja laskee tähtiä yöt.
+447|Hän on löytänyt tähden, jota ei ole missään kartassa.
+448|Tähdellä on nyt nimi: Kapteeni. Se on nimetty sinun mukaasi.
+449|Vanha Nils
+450|Vanha Nils tuntee Lokkilahden jokaisen lokin nimeltä.
+451|Yksi lokki seuraa laivaa. Se on Berta, ja se haluaa pullaa.
+452|Berta muni pelastusveneeseen. Nils on hyvin ylpeä vaari.
+453|Sukeltaja Carla
+454|Carla etsii kelloa, joka upposi sata vuotta sitten.
+455|Hän kuuli sen soivan syvyydessä, mutta vain tyynellä merellä.
+456|Hän löysi kellon ja jätti sen sinne. Nyt hän käy moikkaamassa sitä.
+457|Hiihtäjä Aila
+458|Aila ei ole ikinä ollut missään ilman lunta. Hän pakkasi kolme pipoa.
+459|Hän hiihti aurinkokannen poikki. Vieraat taputtivat.
+460|Hän lähetti hiekkaa kotiin purkissa. Perhe luulee sitä lämpimäksi lumeksi.
+461|Rumpali Kiko
+462|Kiko rummuttaa kaikkea: pöytiä, tynnyreitä, kapteenin hattua.
+463|Moottori on epätahdissa, sanoo Kiko ja rummuttaa mukana.
+464|Nyt koko laiva kulkee tahdissa. Trosskin naputtaa hännällään.
+465|Tohtori Frost
+466|Tohtori Frost tutkii jäätä, mutta palelee aina.
+467|Signe neuloi hänelle pipon. Hän kirjoitti siitä neljä sivua.
+468|Hänen kirjansa ilmestyi. Se kertoo ystävistä, ja yksi luku jäästä.
+469|Kapteeni Zephyr
+470|Kapteeni Zephyr on purjehtinut maailman ympäri, muttei ole lomaillut.
+471|Hän korjaa kurssia koko ajan. Kukaan ei ole kertonut, että se on ruokalista.
+472|Hän antoi sinulle vanhan kompassinsa. Se osoittaa aina kotiin.
+473|Berit ({0}), Trooppinen paketti ({1}), kolme runkoväriä ja 300 helmeä.
+474|Napapaketti
+475|Jääbaari, sauna porealtaineen ja kaksitoista talvikoristetta.
+476|Viikko {0}
+477|Tapasit uuden vieraan: {0}!
+478|Uusi kantavieras. Täytä toiveita, niin kuulet koko tarinan.
+479|Löytyy vain täältä. Aseta huoneeseen ja saat +5%.
+480|Katso kantavieraat
+481|Takaisin laivaan
+482|Maissa: {0}
+483|Uusi vieras
+484|Jotain laivalle
+485|Mene
+486|Maissa käynnit tänään: {0}/{1}
+487|Rantaudu laivalla
+488|Täydellistä! +{0}% lippuihin
+489|Hienosti tehty! +{0}% lippuihin
+490|Tömps! Trossin maito läikkyi.
+491|Napauta, kun laiva on vihreällä.
+492|Heitä köysi
+493|{0}/36 lukua
+494|Täytä heidän toiveitaan merellä, niin kuulet lisää.
+495|{0} matkan jälkeen
+496|Lempihuone: {0}
+497|Koko tarina! Kiitos, kapteeni.
+498|{0} toiveen jälkeen
+499|Laatta on hyllylläsi. Uusi risteily alkaa maanantaina.
+500|Käy kolmessa satamassa järjestyksessä. Laatan saa vain tällä viikolla.
+501|Määränpää: {0}
+502|{0} jatkaa matkaa ja antaa +{1}% joka huoneeseen.
+503|Uusi laiva alkaa pienestä: uudet huoneet, miehistö ja tähdet.
+504|Helmet, koristeet, matkamuistot ja ostokset tulevat mukaan.
+505|Laske vesille {0}
+506|{0} on sinun. Uusi matka alkaa!
+507|Ystävän laiva
+508|Katsotaan kaukoputkella …
+509|Laiva ei ole näkyvissä. Se ilmestyy, kun ystäväsi on päivittänyt pelin.
+510|Jätä lahja
+511|Laske uusi laiva vesille
+512|{0} on valmis. Aloita uudella laivalla, kun vanha tienaa edelleen.
+513|Vesille
+514|Laivan pitää olla ensin laiturissa. Päätä matka ja palaa.

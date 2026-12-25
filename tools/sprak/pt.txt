@@ -350,3 +350,165 @@
 350|Abóbora
 351|Lanterna de papel
 352|Pinheirinho
+353|Ampliar agora
+354|Achado em um passeio em {0}.
+355|Mês
+356|Bilhetes +{0}%
+357|Para cinco estrelas
+358|Cinco estrelas! +25% de estrelas nesta viagem.
+359|Coletar e zarpar de novo
+360|Só coletar
+361|Bar de gelo, sauna e 12 decorações de inverno
+362|Boa escolha
+363|Seus amigos deixaram presentes: +{0} moedas!
+364|Cruzeiro da semana
+365|Fregueses
+366|Viagens este mês: {0} de {1}
+367|Os navios dos seus amigos aparecem aqui. Toque em um para ver por dentro e deixar um presente.
+368|Com o pacote
+369|Agora
+370|{0} baús ou {1} viagens longas a todo vapor
+371|pérolas
+372|Usar pérolas
+373|Cruzeiro da semana: {0} de 3 portos!
+374|{0} tem um desejo. Os fregueses contam sua história quando você realiza vários.
+375|{0} é hóspede de honra hoje. Toque no rosto para ver o desejo.
+376|Cancelar
+377|Desejos {0}/{1}
+378|Atracar
+379|Em terra
+380|Canela
+381|Chantilly
+382|Açafrão
+383|Pinguim
+384|Urso-polar
+385|Iglu
+386|Esquis
+387|Trenó
+388|Lanterna de gelo
+389|Chocolate quente
+390|Rena
+391|Cristal de gelo
+392|Aurora boreal
+393|Patins de gelo
+394|Filhote de foca
+395|Pequeno farol
+396|Limoeiro
+397|Pedra rúnica
+398|Potes de temperos
+399|Dragão de papel
+400|Ostra com pérola
+401|Vender pãezinhos na praia
+402|Alimentar as gaivotas com o velho Nils
+403|Polir a lâmpada do farol
+404|Subir os 212 degraus
+405|Alugar máscaras de mergulho
+406|Mergulhar com Carla
+407|Espremer limonada
+408|Passear entre os limoeiros
+409|Guiar pessoas pela neblina
+410|Procurar as pedras antigas
+411|Vender sopa quente
+412|Esquiar com Aila
+413|Abrir uma barraca de coco
+414|Tocar tambor com Kiko
+415|Carregar sacos na feira
+416|Cheirar cem temperos
+417|Alugar luvas quentinhas
+418|Visitar o doutor Frost
+419|Dobrar lanternas de papel
+420|Entrar no desfile de lanternas
+421|Varrer a praia
+422|Mergulhar atrás de uma pérola
+423|Vender bilhetes para a borda
+424|Tomar chá com o capitão Zephyr
+425|Edvin, o carteiro
+426|Edvin entrega cartas há 40 anos, mas nunca foi aonde elas vão.
+427|Na bolsa há uma carta que ele nunca enviou. É para Signe.
+428|Ele deu a carta a Signe no café. Ela sempre soube.
+429|Signe, a tricoteira
+430|Signe tricota uma listra por porto. O cachecol tem quatro metros.
+431|Tross dorme no cachecol. Ela tricota em volta dele.
+432|O cachecol ficou pronto. Cabe em dois, se sentarem juntinhos.
+433|Boris, o padeiro
+434|Boris está de férias, mas entra escondido na cozinha toda noite.
+435|Tia Majvor o pegou no flagra. Agora assam juntos às quatro da manhã.
+436|O pãozinho deles ganhou o primeiro prêmio. Tem o nome do navio.
+437|Lotta, a nadadora
+438|Lotta quer nadar em todos os mares, mas começa pela piscina.
+439|Um golfinho apostou corrida com ela na Enseada Coral. Perdeu por pouco.
+440|Ela nadou do navio ao cais antes de baixarem a passarela.
+441|Ahmed, o enxadrista
+442|Ahmed joga xadrez contra si mesmo. É sempre um mau perdedor.
+443|Folke quis tentar. A partida já dura seis viagens.
+444|Deu empate. Os dois dizem que pegaram leve.
+445|Mira, a astrônoma
+446|Mira dorme o dia todo e conta estrelas a noite toda.
+447|Ela achou uma estrela que não está em mapa nenhum.
+448|A estrela agora tem nome: Capitão. É uma homenagem a você.
+449|O velho Nils
+450|O velho Nils conhece pelo nome cada gaivota da Baía Gaivota.
+451|Uma gaivota segue o navio. Ela se chama Berta e quer pãezinhos.
+452|Berta botou um ovo no bote salva-vidas. Nils é um avô muito orgulhoso.
+453|Carla, a mergulhadora
+454|Carla procura um sino que afundou há cem anos.
+455|Ela o ouviu tocar lá embaixo, mas só com o mar calmo.
+456|Ela o achou e o deixou lá. Agora mergulha para dizer oi.
+457|Aila, a esquiadora
+458|Aila nunca esteve em um lugar sem neve. Trouxe três gorros.
+459|Ela atravessou o solário de esqui. Os hóspedes aplaudiram.
+460|Ela mandou areia em um pote. A família acha que é neve quente.
+461|Kiko, o percussionista
+462|Kiko batuca em tudo: mesas, barris, o chapéu do capitão.
+463|O motor está fora do ritmo, diz Kiko, e batuca junto.
+464|Agora o navio inteiro vai no ritmo. Até Tross bate o rabo.
+465|Doutor Frost
+466|O doutor Frost estuda o gelo, mas vive com frio.
+467|Signe tricotou um gorro para ele. Ele escreveu quatro páginas sobre isso.
+468|O livro dele saiu. É sobre amigos, com um capítulo sobre gelo.
+469|Capitão Zephyr
+470|O capitão Zephyr deu a volta ao mundo, mas nunca tirou férias.
+471|Ele vive corrigindo a rota. Ninguém contou que é o cardápio.
+472|Ele deu a você sua velha bússola. Ela sempre aponta para casa.
+473|Berit ({0}), o Pacote tropical ({1}), três cores para o casco e 300 pérolas.
+474|Pacote polar
+475|Um bar de gelo, uma sauna com ofurô e doze decorações de inverno.
+476|Semana {0}
+477|Você conheceu {0}!
+478|Um novo freguês. Realize desejos para ouvir a história toda.
+479|Só existe aqui. Coloque em uma sala e ganhe +5%.
+480|Ver os fregueses
+481|Voltar a bordo
+482|Em terra: {0}
+483|Um novo hóspede
+484|Algo para o navio
+485|Ir
+486|Passeios em terra hoje: {0} de {1}
+487|Atraque o navio
+488|Perfeito! +{0}% nos bilhetes
+489|Muito bem! +{0}% nos bilhetes
+490|Tum! Tross derramou o leite.
+491|Toque quando o navio estiver no verde.
+492|Jogar a corda
+493|{0} de 36 capítulos
+494|Realize os desejos deles no mar para saber mais.
+495|Após {0} viagens
+496|Sala favorita: {0}
+497|A história toda! Obrigado, capitão.
+498|Após {0} desejos
+499|A placa está na sua estante. Um novo cruzeiro começa na segunda.
+500|Navegue aos três portos em ordem. A placa só existe nesta semana.
+501|Navegar: {0}
+502|{0} segue navegando e dá +{1}% em todas as salas.
+503|O novo navio começa pequeno: novas salas, tripulação e estrelas.
+504|Pérolas, decorações, lembranças e compras vão junto.
+505|Lançar {0}
+506|{0} é seu. Uma nova viagem começa!
+507|Navio de um amigo
+508|Olhando pela luneta …
+509|O navio está fora de vista. Ele aparece quando seu amigo atualizar o jogo.
+510|Deixar um presente
+511|Lançar um novo navio
+512|{0} está pronto. Recomece com um novo navio enquanto o antigo segue rendendo.
+513|Lançar
+514|O navio precisa estar atracado. Termine a viagem e volte.

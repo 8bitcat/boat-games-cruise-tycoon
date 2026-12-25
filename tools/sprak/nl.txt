@@ -350,3 +350,165 @@
 350|Pompoen
 351|Papieren lampion
 352|Kleine spar
+353|Bouw nu uit
+354|Gevonden op een uitstapje in {0}.
+355|Maand
+356|Tickets +{0}%
+357|Voor vijf sterren
+358|Vijf sterren! +25% sterren op deze reis.
+359|Ophalen en weer uitvaren
+360|Alleen ophalen
+361|IJsbar, sauna en 12 winterdecoraties
+362|Goede keuze
+363|Je vrienden lieten cadeaus achter: +{0} munten!
+364|Cruise van de week
+365|Stamgasten
+366|Reizen deze maand: {0} van {1}
+367|Hier zie je de schepen van je vrienden. Tik er een aan om binnen te kijken en een cadeau achter te laten.
+368|Met het pakket
+369|Nu
+370|{0} kisten of {1} lange reizen op volle kracht
+371|parels
+372|Gebruik parels
+373|Cruise van de week: {0} van 3 havens!
+374|{0} heeft een wens. Stamgasten vertellen hun verhaal als je er genoeg vervult.
+375|{0} is vandaag de eregast. Tik op het gezicht om de wens te zien.
+376|Annuleer
+377|Wensen {0}/{1}
+378|Aanleggen
+379|Aan wal
+380|Kaneel
+381|Slagroom
+382|Saffraan
+383|Pinguïn
+384|IJsbeer
+385|Iglo
+386|Ski's
+387|Slee
+388|IJslantaarn
+389|Warme chocomel
+390|Rendier
+391|IJskristal
+392|Noorderlicht
+393|Schaatsen
+394|Zeehondenpup
+395|Kleine vuurtoren
+396|Citroenboom
+397|Runensteen
+398|Kruidenpotjes
+399|Papieren draak
+400|Pareloester
+401|Verkoop broodjes op het strand
+402|Voer de meeuwen met Oude Nils
+403|Poets de lamp van de vuurtoren
+404|Beklim alle 212 treden
+405|Verhuur duikbrillen
+406|Snorkel met Carla
+407|Pers limonade
+408|Wandel door de citroengaard
+409|Gids mensen door de mist
+410|Zoek de oude stenen
+411|Verkoop warme soep
+412|Ga skiën met Aila
+413|Open een kokoskraam
+414|Trommel met Kiko
+415|Sjouw zakken op de markt
+416|Ruik aan honderd kruiden
+417|Verhuur warme wanten
+418|Ga langs bij Dokter Frost
+419|Vouw papieren lantaarns
+420|Loop mee in de lantaarnoptocht
+421|Hark het strand
+422|Duik naar een parel
+423|Verkoop tickets naar de rand
+424|Drink thee met Kapitein Zephyr
+425|Edvin de postbode
+426|Edvin bezorgt al 40 jaar brieven, maar was nooit waar ze heen gingen.
+427|In zijn tas zit een brief die hij nooit verstuurde. Voor Signe.
+428|Hij gaf Signe de brief bij de koffie. Ze wist het allang.
+429|Signe de breister
+430|Signe breit een streep voor elke haven. De sjaal is vier meter lang.
+431|Tross slaapt op de sjaal. Ze breit om hem heen.
+432|De sjaal is af. Hij past om twee mensen, als ze dicht bij elkaar zitten.
+433|Boris de bakker
+434|Boris heeft vakantie, maar sluipt elke nacht de kombuis in.
+435|Tante Majvor betrapte hem. Nu bakken ze samen om vier uur 's nachts.
+436|Hun broodje won de eerste prijs. Het is naar het schip vernoemd.
+437|Lotta de zwemster
+438|Lotta wil in elke zee zwemmen, maar begint in het zwembad.
+439|Een dolfijn zwom een wedstrijd met haar in Koraalbaai. Ze verloor nipt.
+440|Ze zwom van het schip naar de kade voordat de loopplank uit was.
+441|Ahmed de schaker
+442|Ahmed schaakt tegen zichzelf. Hij kan nooit tegen zijn verlies.
+443|Folke wilde het proberen. De partij duurt al zes reizen.
+444|Het werd remise. Allebei zeggen ze dat ze de ander spaarden.
+445|Mira de sterrenkijker
+446|Mira slaapt de hele dag en telt de hele nacht sterren.
+447|Ze heeft een ster gevonden die op geen enkele kaart staat.
+448|De ster heet nu Kapitein. Hij is naar jou vernoemd.
+449|Oude Nils
+450|Oude Nils kent elke meeuw in Meeuwenbaai bij naam.
+451|Eén meeuw volgt het schip. Ze heet Berta en wil broodjes.
+452|Berta legde een ei in de reddingsboot. Nils is een heel trotse opa.
+453|Carla de duiker
+454|Carla zoekt een bel die honderd jaar geleden zonk.
+455|Ze hoorde hem daar beneden luiden, maar alleen bij kalme zee.
+456|Ze vond hem en liet hem liggen. Nu duikt ze om hallo te zeggen.
+457|Aila de skiër
+458|Aila is nooit ergens zonder sneeuw geweest. Ze nam drie mutsen mee.
+459|Ze skiede over het zonnedek. De gasten klapten.
+460|Ze stuurde zand naar huis in een potje. Haar familie denkt: warme sneeuw.
+461|Kiko de trommelaar
+462|Kiko trommelt op alles: tafels, tonnen, de hoed van de kapitein.
+463|De motor is uit de maat, zegt Kiko, en hij trommelt mee.
+464|Nu vaart het hele schip op de maat. Zelfs Tross tikt met zijn staart.
+465|Dokter Frost
+466|Dokter Frost bestudeert ijs, maar heeft het altijd koud.
+467|Signe breide een muts voor hem. Hij schreef er vier pagina's over.
+468|Zijn boek is uit. Het gaat over vrienden, en één hoofdstuk over ijs.
+469|Kapitein Zephyr
+470|Kapitein Zephyr zeilde de wereld rond, maar had nooit vakantie.
+471|Hij corrigeert steeds de koers. Niemand zegt dat het een menukaart is.
+472|Hij gaf je zijn oude kompas. Het wijst altijd naar huis.
+473|Berit ({0}), het Tropenpakket ({1}), drie rompkleuren en 300 parels.
+474|Poolpakket
+475|Een ijsbar, een sauna met bubbelbad en twaalf winterdecoraties.
+476|Week {0}
+477|Je hebt {0} ontmoet!
+478|Een nieuwe stamgast. Vervul wensen om het hele verhaal te horen.
+479|Alleen hier te vinden. Zet het in een ruimte voor +5%.
+480|Bekijk de stamgasten
+481|Terug aan boord
+482|Aan wal in {0}
+483|Een nieuwe gast
+484|Iets voor het schip
+485|Ga
+486|Uitstapjes vandaag: {0} van {1}
+487|Leg het schip aan
+488|Perfect! +{0}% op de tickets
+489|Goed gedaan! +{0}% op de tickets
+490|Boem! Tross heeft zijn melk gemorst.
+491|Tik als het schip in het groen is.
+492|Gooi het touw
+493|{0} van 36 hoofdstukken
+494|Vervul hun wensen op zee om meer te horen.
+495|Na {0} reizen
+496|Favoriete ruimte: {0}
+497|Het hele verhaal! Dank je, kapitein.
+498|Na {0} wensen
+499|De plaquette staat op je plank. Maandag begint een nieuwe cruise.
+500|Vaar op volgorde naar de drie havens. De plaquette bestaat alleen deze week.
+501|Vaar naar {0}
+502|{0} vaart verder en geeft +{1}% op elke ruimte.
+503|Het nieuwe schip begint klein: nieuwe ruimtes, crew en sterren.
+504|Parels, decoraties, souvenirs en aankopen gaan mee.
+505|Doop {0}
+506|{0} is van jou. Een nieuwe reis begint!
+507|Schip van een vriend
+508|Turen door de verrekijker …
+509|Het schip is uit zicht. Het verschijnt als je vriend het spel heeft bijgewerkt.
+510|Laat een cadeau achter
+511|Doop een nieuw schip
+512|{0} is klaar. Begin opnieuw met een nieuw schip terwijl het oude blijft verdienen.
+513|Te water laten
+514|Het schip moet eerst aangemeerd zijn. Maak de reis af en kom terug.

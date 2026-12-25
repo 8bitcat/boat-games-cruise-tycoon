@@ -350,3 +350,165 @@
 350|Gresskar
 351|Papirlykt
 352|Liten gran
+353|Bygg ut nå
+354|Funnet på en tur i land i {0}.
+355|Måned
+356|Billetter +{0}%
+357|For fem stjerner
+358|Fem stjerner! +25% stjerner på denne turen.
+359|Hent og seil igjen
+360|Bare hent
+361|Isbar, badstue og 12 vinterdekorasjoner
+362|Godt valg
+363|Vennene dine har lagt igjen gaver: +{0} mynter!
+364|Ukens cruise
+365|Stamgjester
+366|Reiser denne måneden: {0} av {1}
+367|Her ser du skipene til vennene dine. Trykk på et for å kikke inn og legge igjen en gave.
+368|Med pakken
+369|Nå
+370|{0} kister eller {1} lange reiser i full fart
+371|perler
+372|Bruk perler
+373|Ukens cruise: {0} av 3 havner!
+374|{0} har et ønske. Stamgjester forteller historien sin når du oppfyller nok av dem.
+375|{0} er dagens æresgjest. Trykk på ansiktet for å se ønsket.
+376|Avbryt
+377|Ønsker {0}/{1}
+378|Legg til
+379|I land
+380|Kanel
+381|Pisket krem
+382|Safran
+383|Pingvin
+384|Isbjørn
+385|Iglo
+386|Ski
+387|Kjelke
+388|Islykt
+389|Varm sjokolade
+390|Reinsdyr
+391|Iskrystall
+392|Nordlys
+393|Skøyter
+394|Selunge
+395|Lite fyrtårn
+396|Sitrontre
+397|Runestein
+398|Krydderkrukker
+399|Papirdrage
+400|Perlemusling
+401|Selg boller på stranda
+402|Mat måkene med Gamle Nils
+403|Puss lampen i fyrtårnet
+404|Gå opp alle 212 trinnene
+405|Lei ut dykkermasker
+406|Snorkle med Carla
+407|Press sitronsaft
+408|Gå gjennom sitronlunden
+409|Vis folk vei i tåka
+410|Let etter de gamle steinene
+411|Selg varm suppe
+412|Gå på ski med Aila
+413|Åpne en kokosbod
+414|Tromme med Kiko
+415|Bær sekker på markedet
+416|Lukt på hundre krydder
+417|Lei ut varme votter
+418|Besøk Doktor Frost
+419|Brett papirlykter
+420|Bli med i lyktetoget
+421|Rak stranda
+422|Dykk etter en perle
+423|Selg billetter til kanten
+424|Drikk te med Kaptein Zephyr
+425|Postmann Edvin
+426|Edvin har båret brev i 40 år, men aldri vært der de skulle.
+427|I vesken ligger et brev han aldri sendte. Det er til Signe.
+428|Han ga Signe brevet over kaffen. Hun hadde visst det hele tiden.
+429|Signe med strikketøyet
+430|Signe strikker en stripe for hver havn. Skjerfet er fire meter langt.
+431|Tross sover på skjerfet. Hun strikker rundt ham.
+432|Skjerfet er ferdig. Det passer til to, hvis de sitter tett.
+433|Baker Boris
+434|Boris har ferie, men sniker seg inn i byssa hver natt.
+435|Tante Majvor tok ham på fersken. Nå baker de sammen klokka fire.
+436|Bollen deres vant førsteprisen. De oppkalte den etter skipet.
+437|Svømmeren Lotta
+438|Lotta vil svømme i alle hav, men begynner i bassenget.
+439|En delfin svømte om kapp med henne i Korallvik. Hun tapte med en nese.
+440|Hun svømte fra skipet til kaia før landgangen var ute.
+441|Sjakkspiller Ahmed
+442|Ahmed spiller sjakk mot seg selv. Han er alltid en dårlig taper.
+443|Folke ville prøve. Partiet har vart i seks reiser.
+444|Det ble remis. Begge sier at de lot den andre slippe unna.
+445|Stjernekikker Mira
+446|Mira sover hele dagen og teller stjerner hele natten.
+447|Hun har funnet en stjerne som ikke er på noe kart.
+448|Stjernen har fått et navn: Kaptein. Den er oppkalt etter deg.
+449|Gamle Nils
+450|Gamle Nils kjenner hver eneste måke i Måkevik ved navn.
+451|En måke følger skipet. Den heter Berta og vil ha boller.
+452|Berta la et egg i livbåten. Nils er en veldig stolt bestefar.
+453|Dykker Carla
+454|Carla leter etter en klokke som sank for hundre år siden.
+455|Hun hørte den ringe der nede, men bare når havet var stille.
+456|Hun fant den og lot den bli. Nå dykker hun ned for å si hei.
+457|Skiløper Aila
+458|Aila har aldri vært et sted uten snø. Hun pakket tre luer.
+459|Hun gikk på ski over soldekket. Gjestene klappet.
+460|Hun sendte sand hjem i et glass. Familien tror det er varm snø.
+461|Trommeslager Kiko
+462|Kiko trommer på alt: bord, tønner og kapteinens hatt.
+463|Motoren er i utakt, sier Kiko og trommer med.
+464|Nå seiler hele skipet i takt. Selv Tross slår med halen.
+465|Doktor Frost
+466|Doktor Frost forsker på is, men fryser alltid.
+467|Signe strikket en lue til ham. Han skrev fire sider om den.
+468|Boken hans er ute. Den handler om venner, og ett kapittel om is.
+469|Kaptein Zephyr
+470|Kaptein Zephyr har seilt jorda rundt, men aldri hatt ferie.
+471|Han retter stadig på kursen. Ingen har sagt at det er en meny.
+472|Han ga deg det gamle kompasset sitt. Det peker alltid hjem.
+473|Berit ({0}), Tropepakken ({1}), tre skrogfarger og 300 perler.
+474|Polarpakken
+475|En isbar, en badstue med boblebad og tolv vinterdekorasjoner.
+476|Uke {0}
+477|Du møtte {0}!
+478|En ny stamgjest. Oppfyll ønsker for å høre hele historien.
+479|Finnes bare her. Sett den i et rom og få +5%.
+480|Se stamgjestene
+481|Om bord igjen
+482|I land i {0}
+483|En ny gjest
+484|Noe til skipet
+485|Gå
+486|Turer i land i dag: {0} av {1}
+487|Legg skipet til kai
+488|Perfekt! +{0}% på billettene
+489|Bra jobbet! +{0}% på billettene
+490|Dunk! Tross sølte melken sin.
+491|Trykk når skipet er i det grønne feltet.
+492|Kast tauet
+493|{0} av 36 kapitler
+494|Oppfyll ønskene deres til sjøs for å høre mer.
+495|Etter {0} reiser
+496|Yndlingsrom: {0}
+497|Hele historien! Takk, kaptein.
+498|Etter {0} ønsker
+499|Plaketten står på hylla di. Et nytt cruise begynner mandag.
+500|Seil til de tre havnene i rekkefølge. Plaketten finnes bare denne uken.
+501|Seil til {0}
+502|{0} seiler videre og gir +{1}% på alle rom.
+503|Det nye skipet begynner smått: nye rom, mannskap og stjerner.
+504|Perler, dekorasjoner, suvenirer og kjøp blir med.
+505|Sjøsett {0}
+506|{0} er ditt. En ny reise begynner!
+507|Skipet til en venn
+508|Kikker i kikkerten …
+509|Skipet er ute av syne. Det dukker opp når vennen din har oppdatert spillet.
+510|Legg igjen en gave
+511|Sjøsett et nytt skip
+512|{0} er ferdig. Begynn på nytt med et nytt skip mens det gamle tjener videre.
+513|Sjøsett
+514|Skipet må ligge til kai først. Fullfør reisen og kom tilbake.

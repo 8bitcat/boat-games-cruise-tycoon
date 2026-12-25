@@ -350,3 +350,165 @@
 350|Kürbis
 351|Papierlaterne
 352|Kleine Fichte
+353|Jetzt ausbauen
+354|Bei einem Landgang in {0} gefunden.
+355|Monat
+356|Tickets +{0}%
+357|Für fünf Sterne
+358|Fünf Sterne! +25% Sterne auf dieser Reise.
+359|Abholen und weitersegeln
+360|Nur abholen
+361|Eisbar, Sauna und 12 Winterdekos
+362|Gute Wahl
+363|Deine Freunde haben Geschenke dagelassen: +{0} Münzen!
+364|Kreuzfahrt der Woche
+365|Stammgäste
+366|Reisen in diesem Monat: {0} von {1}
+367|Hier siehst du die Schiffe deiner Freunde. Tippe eins an, um hineinzuschauen und ein Geschenk dazulassen.
+368|Mit dem Paket
+369|Jetzt
+370|{0} Truhen oder {1} lange Reisen mit voller Kraft
+371|Perlen
+372|Perlen nutzen
+373|Kreuzfahrt der Woche: {0} von 3 Häfen!
+374|{0} hat einen Wunsch. Stammgäste erzählen ihre Geschichte, wenn du genug davon erfüllst.
+375|{0} ist heute Ehrengast. Tippe auf das Gesicht, um den Wunsch zu sehen.
+376|Abbrechen
+377|Wünsche {0}/{1}
+378|Anlegen
+379|An Land
+380|Zimt
+381|Schlagsahne
+382|Safran
+383|Pinguin
+384|Eisbär
+385|Iglu
+386|Ski
+387|Schlitten
+388|Eislaterne
+389|Heiße Schokolade
+390|Rentier
+391|Eiskristall
+392|Nordlicht
+393|Schlittschuhe
+394|Robbenbaby
+395|Kleiner Leuchtturm
+396|Zitronenbaum
+397|Runenstein
+398|Gewürzgläser
+399|Papierdrache
+400|Perlmuschel
+401|Brötchen am Strand verkaufen
+402|Mit dem alten Nils Möwen füttern
+403|Die Leuchtturmlampe polieren
+404|Alle 212 Stufen hochsteigen
+405|Taucherbrillen verleihen
+406|Mit Carla schnorcheln
+407|Limonade pressen
+408|Durch den Zitronenhain gehen
+409|Leute durch den Nebel führen
+410|Die alten Steine suchen
+411|Heiße Suppe verkaufen
+412|Mit Aila Ski fahren
+413|Einen Kokosstand eröffnen
+414|Mit Kiko trommeln
+415|Säcke auf dem Markt tragen
+416|An hundert Gewürzen riechen
+417|Warme Handschuhe verleihen
+418|Doktor Frost besuchen
+419|Papierlaternen falten
+420|Beim Laternenumzug mitgehen
+421|Den Strand harken
+422|Nach einer Perle tauchen
+423|Tickets zum Rand verkaufen
+424|Mit Kapitän Zephyr Tee trinken
+425|Edvin der Postbote
+426|Edvin trägt seit 40 Jahren Briefe aus, war aber nie dort, wo sie hingehen.
+427|In seiner Tasche ist ein Brief, den er nie abschickte. Er ist für Signe.
+428|Beim Kaffee gab er Signe den Brief. Sie wusste es schon immer.
+429|Signe die Strickerin
+430|Signe strickt für jeden Hafen einen Streifen. Der Schal ist vier Meter lang.
+431|Tross schläft auf dem Schal. Sie strickt um ihn herum.
+432|Der Schal ist fertig. Er reicht für zwei, wenn sie eng sitzen.
+433|Boris der Bäcker
+434|Boris hat Urlaub, schleicht sich aber jede Nacht in die Kombüse.
+435|Tante Majvor hat ihn erwischt. Jetzt backen sie zusammen um vier Uhr früh.
+436|Ihr Brötchen gewann den ersten Preis. Es heißt jetzt wie das Schiff.
+437|Lotta die Schwimmerin
+438|Lotta will in jedem Meer schwimmen, fängt aber im Pool an.
+439|In der Korallenbucht schwamm ein Delfin mit ihr um die Wette. Er gewann knapp.
+440|Sie schwamm vom Schiff zum Kai, bevor die Gangway draußen war.
+441|Ahmed der Schachspieler
+442|Ahmed spielt Schach gegen sich selbst. Er ist immer ein schlechter Verlierer.
+443|Folke wollte es versuchen. Die Partie dauert schon sechs Reisen.
+444|Es wurde ein Remis. Beide sagen, sie hätten den anderen geschont.
+445|Mira die Sternguckerin
+446|Mira schläft den ganzen Tag und zählt die ganze Nacht Sterne.
+447|Sie hat einen Stern gefunden, der auf keiner Karte steht.
+448|Der Stern heißt jetzt Käpt'n. Er ist nach dir benannt.
+449|Der alte Nils
+450|Der alte Nils kennt jede Möwe der Möwenbucht beim Namen.
+451|Eine Möwe folgt dem Schiff. Sie heißt Berta und will Brötchen.
+452|Berta hat ein Ei ins Rettungsboot gelegt. Nils ist ein sehr stolzer Opa.
+453|Carla die Taucherin
+454|Carla sucht eine Glocke, die vor hundert Jahren versunken ist.
+455|Sie hörte sie dort unten läuten, aber nur bei ruhiger See.
+456|Sie fand sie und ließ sie dort. Jetzt taucht sie hinab und sagt Hallo.
+457|Aila die Skifahrerin
+458|Aila war noch nie an einem Ort ohne Schnee. Sie hat drei Mützen dabei.
+459|Sie fuhr auf Skiern übers Sonnendeck. Die Gäste klatschten.
+460|Sie schickte Sand im Glas nach Hause. Ihre Familie hält ihn für warmen Schnee.
+461|Kiko der Trommler
+462|Kiko trommelt auf allem: Tischen, Fässern, dem Hut des Kapitäns.
+463|Der Motor ist aus dem Takt, sagt Kiko und trommelt mit.
+464|Jetzt fährt das ganze Schiff im Takt. Sogar Tross klopft mit dem Schwanz.
+465|Doktor Frost
+466|Doktor Frost erforscht Eis, friert aber immer.
+467|Signe hat ihm eine Mütze gestrickt. Er schrieb vier Seiten darüber.
+468|Sein Buch ist da. Es handelt von Freunden, und ein Kapitel von Eis.
+469|Kapitän Zephyr
+470|Kapitän Zephyr ist um die Welt gesegelt, hatte aber nie Urlaub.
+471|Er korrigiert ständig den Kurs. Keiner sagt ihm, dass es die Speisekarte ist.
+472|Er gab dir seinen alten Kompass. Der zeigt immer nach Hause.
+473|Berit ({0}), das Tropenpaket ({1}), drei Rumpffarben und 300 Perlen.
+474|Polarpaket
+475|Eine Eisbar, eine Sauna mit Whirlpool und zwölf Winterdekos.
+476|Woche {0}
+477|Du hast {0} getroffen!
+478|Ein neuer Stammgast. Erfülle Wünsche, um die ganze Geschichte zu hören.
+479|Gibt es nur hier. Stell es in einen Raum für +5%.
+480|Zu den Stammgästen
+481|Zurück an Bord
+482|An Land in {0}
+483|Ein neuer Gast
+484|Etwas fürs Schiff
+485|Los
+486|Landgänge heute: {0} von {1}
+487|Schiff anlegen
+488|Perfekt! +{0}% auf die Tickets
+489|Gut gemacht! +{0}% auf die Tickets
+490|Rums! Tross hat seine Milch verschüttet.
+491|Tippe, wenn das Schiff im grünen Bereich ist.
+492|Leine werfen
+493|{0} von 36 Kapiteln
+494|Erfülle ihre Wünsche auf See, um mehr zu hören.
+495|Nach {0} Reisen
+496|Lieblingsraum: {0}
+497|Die ganze Geschichte! Danke, Käpt'n.
+498|Nach {0} Wünschen
+499|Die Plakette steht in deinem Regal. Am Montag beginnt eine neue Kreuzfahrt.
+500|Fahre die drei Häfen der Reihe nach an. Die Plakette gibt es nur diese Woche.
+501|Nach {0} fahren
+502|{0} fährt weiter und bringt +{1}% auf jeden Raum.
+503|Das neue Schiff fängt klein an: neue Räume, Crew und Sterne.
+504|Perlen, Dekos, Souvenirs und Käufe kommen mit.
+505|{0} vom Stapel lassen
+506|{0} gehört dir. Eine neue Reise beginnt!
+507|Schiff eines Freundes
+508|Blick durchs Fernrohr …
+509|Das Schiff ist außer Sicht. Es erscheint, sobald dein Freund das Spiel aktualisiert hat.
+510|Geschenk dalassen
+511|Neues Schiff bauen
+512|{0} ist fertig. Fang mit einem neuen Schiff an, während das alte weiter verdient.
+513|Stapellauf
+514|Das Schiff muss erst anlegen. Beende die Reise und komm wieder.

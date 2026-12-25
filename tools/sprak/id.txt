@@ -350,3 +350,165 @@
 350|Labu
 351|Lampion kertas
 352|Cemara kecil
+353|Bangun sekarang
+354|Ditemukan saat turun ke darat di {0}.
+355|Bulan
+356|Tiket +{0}%
+357|Demi lima bintang
+358|Lima bintang! +25% bintang untuk perjalanan ini.
+359|Ambil dan berlayar lagi
+360|Ambil saja
+361|Bar es, sauna, dan 12 dekorasi musim dingin
+362|Pilihan bagus
+363|Teman-temanmu meninggalkan hadiah: +{0} koin!
+364|Pesiar minggu ini
+365|Pelanggan
+366|Pelayaran bulan ini: {0} dari {1}
+367|Kapal teman-temanmu muncul di sini. Ketuk satu untuk melihat isinya dan meninggalkan hadiah.
+368|Dengan paket
+369|Sekarang
+370|{0} peti atau {1} perjalanan jauh dengan laju penuh
+371|mutiara
+372|Pakai mutiara
+373|Pesiar minggu ini: {0} dari 3 pelabuhan!
+374|{0} punya keinginan. Pelanggan bercerita kalau cukup banyak keinginannya terkabul.
+375|{0} adalah tamu kehormatan hari ini. Ketuk wajahnya untuk melihat keinginannya.
+376|Batal
+377|Keinginan {0}/{1}
+378|Sandar
+379|Ke darat
+380|Kayu manis
+381|Krim kocok
+382|Safron
+383|Penguin
+384|Beruang kutub
+385|Iglo
+386|Papan ski
+387|Kereta luncur
+388|Lentera es
+389|Cokelat panas
+390|Rusa kutub
+391|Kristal es
+392|Aurora
+393|Sepatu es
+394|Anak anjing laut
+395|Mercusuar kecil
+396|Pohon lemon
+397|Batu rune
+398|Stoples rempah
+399|Naga kertas
+400|Kerang mutiara
+401|Jual roti di pantai
+402|Beri makan camar bersama Nils Tua
+403|Gosok lampu mercusuar
+404|Naiki semua 212 anak tangga
+405|Sewakan masker selam
+406|Snorkeling bersama Carla
+407|Peras limun
+408|Jalan-jalan di kebun lemon
+409|Pandu orang menembus kabut
+410|Cari batu-batu kuno
+411|Jual sup panas
+412|Main ski bersama Aila
+413|Buka kios kelapa
+414|Main drum bersama Kiko
+415|Angkut karung di pasar
+416|Cium seratus rempah
+417|Sewakan sarung tangan hangat
+418|Kunjungi Dokter Frost
+419|Lipat lentera kertas
+420|Ikut pawai lentera
+421|Garu pantai
+422|Selami sebutir mutiara
+423|Jual tiket ke tepi dunia
+424|Minum teh bersama Kapten Zephyr
+425|Edvin si tukang pos
+426|Edvin mengantar surat selama 40 tahun, tapi tak pernah melihat tujuannya.
+427|Di tasnya ada satu surat yang tak pernah dikirim. Untuk Signe.
+428|Ia memberikan surat itu saat minum kopi. Signe sudah lama tahu.
+429|Signe si perajut
+430|Signe merajut satu garis untuk tiap pelabuhan. Syalnya empat meter.
+431|Tross tidur di atas syal. Signe merajut di sekelilingnya.
+432|Syalnya selesai. Cukup untuk dua orang, kalau duduk berdekatan.
+433|Boris si tukang roti
+434|Boris sedang libur, tapi menyelinap ke dapur setiap malam.
+435|Bibi Majvor memergokinya. Kini mereka memanggang bersama jam empat pagi.
+436|Roti mereka juara pertama. Namanya diambil dari nama kapal.
+437|Lotta si perenang
+438|Lotta ingin berenang di semua laut, tapi mulai dari kolam.
+439|Seekor lumba-lumba mengajaknya lomba di Teluk Karang. Ia kalah tipis.
+440|Ia berenang dari kapal ke dermaga sebelum tangga diturunkan.
+441|Ahmed si pecatur
+442|Ahmed main catur melawan dirinya sendiri. Ia selalu sulit terima kalah.
+443|Folke ingin mencoba. Permainannya sudah enam pelayaran.
+444|Hasilnya seri. Keduanya bilang sengaja mengalah.
+445|Mira si pengamat bintang
+446|Mira tidur sepanjang hari dan menghitung bintang sepanjang malam.
+447|Ia menemukan bintang yang tak ada di peta mana pun.
+448|Bintang itu kini bernama Kapten. Namanya diambil darimu.
+449|Nils Tua
+450|Nils Tua hafal nama setiap camar di Teluk Camar.
+451|Seekor camar mengikuti kapal. Namanya Berta dan ia mau roti.
+452|Berta bertelur di sekoci. Nils jadi kakek yang sangat bangga.
+453|Carla si penyelam
+454|Carla mencari lonceng yang tenggelam seratus tahun lalu.
+455|Ia mendengarnya berdentang di bawah sana, hanya saat laut tenang.
+456|Ia menemukannya dan membiarkannya di sana. Kini ia menyelam untuk menyapa.
+457|Aila si pemain ski
+458|Aila belum pernah ke tempat tanpa salju. Ia membawa tiga topi.
+459|Ia bermain ski di dek surya. Para tamu bertepuk tangan.
+460|Ia mengirim pasir dalam stoples. Keluarganya mengira itu salju hangat.
+461|Kiko si penabuh drum
+462|Kiko menabuh semuanya: meja, tong, topi kapten.
+463|Mesinnya tidak seirama, kata Kiko, lalu ia ikut menabuh.
+464|Kini seluruh kapal berlayar seirama. Tross pun mengetukkan ekornya.
+465|Dokter Frost
+466|Dokter Frost meneliti es, tapi selalu kedinginan.
+467|Signe merajut topi untuknya. Ia menulis empat halaman tentang topi itu.
+468|Bukunya terbit. Isinya tentang teman, dan satu bab tentang es.
+469|Kapten Zephyr
+470|Kapten Zephyr sudah keliling dunia, tapi tak pernah liburan.
+471|Ia terus membetulkan arah. Tak ada yang bilang kalau itu daftar menu.
+472|Ia memberimu kompas tuanya. Arahnya selalu ke rumah.
+473|Berit ({0}), Paket Tropis ({1}), tiga warna lambung, dan 300 mutiara.
+474|Paket Kutub
+475|Bar es, sauna dengan bak air panas, dan dua belas dekorasi musim dingin.
+476|Minggu {0}
+477|Kamu bertemu {0}!
+478|Pelanggan baru. Kabulkan keinginannya untuk mendengar seluruh cerita.
+479|Hanya ada di sini. Taruh di ruangan untuk +5%.
+480|Lihat para pelanggan
+481|Kembali ke kapal
+482|Di darat: {0}
+483|Tamu baru
+484|Sesuatu untuk kapal
+485|Pergi
+486|Turun ke darat hari ini: {0} dari {1}
+487|Sandarkan kapal
+488|Sempurna! +{0}% untuk tiket
+489|Bagus! +{0}% untuk tiket
+490|Duk! Susu Tross tumpah.
+491|Ketuk saat kapal di area hijau.
+492|Lempar tali
+493|{0} dari 36 bab
+494|Kabulkan keinginan mereka di laut untuk tahu lebih banyak.
+495|Setelah {0} pelayaran
+496|Ruangan favorit: {0}
+497|Cerita lengkap! Terima kasih, Kapten.
+498|Setelah {0} keinginan
+499|Plakatnya ada di rakmu. Pesiar baru dimulai hari Senin.
+500|Berlayarlah ke tiga pelabuhan secara berurutan. Plakat ini hanya ada minggu ini.
+501|Berlayar ke {0}
+502|{0} terus berlayar dan memberi +{1}% untuk semua ruangan.
+503|Kapal baru mulai dari kecil: ruangan, awak, dan bintang baru.
+504|Mutiara, dekorasi, suvenir, dan pembelian ikut serta.
+505|Luncurkan {0}
+506|{0} milikmu. Pelayaran baru dimulai!
+507|Kapal teman
+508|Mengintip lewat teropong …
+509|Kapalnya tidak terlihat. Kapal muncul setelah temanmu memperbarui game.
+510|Tinggalkan hadiah
+511|Luncurkan kapal baru
+512|{0} sudah selesai. Mulai lagi dengan kapal baru sementara yang lama terus menghasilkan.
+513|Luncurkan
+514|Kapal harus sandar dulu. Selesaikan pelayaran lalu kembali.

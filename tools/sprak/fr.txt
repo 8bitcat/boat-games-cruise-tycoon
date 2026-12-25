@@ -248,7 +248,7 @@
 248|Fjord-Glacé
 249|Ville-Lanterne
 250|Atoll-Perle
-251|Quai-du-Bout-du-Monde
+251|Quai du Bout-du-Monde
 252|Carte postale
 253|Boule à neige
 254|Tasse
@@ -350,3 +350,165 @@
 350|Citrouille
 351|Lampion
 352|Petit sapin
+353|Agrandir
+354|Trouvé lors d'une escale à {0}.
+355|Mois
+356|Billets +{0}%
+357|Pour cinq étoiles
+358|Cinq étoiles ! +25% d'étoiles sur ce voyage.
+359|Récupérer et repartir
+360|Juste récupérer
+361|Bar de glace, sauna et 12 décorations d'hiver
+362|Bon choix
+363|Tes amis ont laissé des cadeaux : +{0} pièces !
+364|Croisière de la semaine
+365|Habitués
+366|Voyages ce mois-ci : {0} sur {1}
+367|Les navires de tes amis s'affichent ici. Touche-en un pour le visiter et laisser un cadeau.
+368|Avec le pack
+369|Maintenant
+370|{0} coffres ou {1} longs voyages à pleine vitesse
+371|perles
+372|Utiliser des perles
+373|Croisière de la semaine : {0} ports sur 3 !
+374|{0} a un souhait. Les habitués racontent leur histoire quand tu en exauces assez.
+375|{0} est l'invité d'honneur du jour. Touche le visage pour voir le souhait.
+376|Annuler
+377|Souhaits {0}/{1}
+378|Accoster
+379|À terre
+380|Cannelle
+381|Chantilly
+382|Safran
+383|Manchot
+384|Ours polaire
+385|Igloo
+386|Skis
+387|Luge
+388|Lanterne de glace
+389|Chocolat chaud
+390|Renne
+391|Cristal de glace
+392|Aurore boréale
+393|Patins à glace
+394|Bébé phoque
+395|Petit phare
+396|Citronnier
+397|Pierre runique
+398|Pots d'épices
+399|Dragon de papier
+400|Huître perlière
+401|Vendre des brioches sur la plage
+402|Nourrir les mouettes avec le vieux Nils
+403|Astiquer la lampe du phare
+404|Monter les 212 marches
+405|Louer des masques de plongée
+406|Plonger avec Carla
+407|Presser de la citronnade
+408|Se promener parmi les citronniers
+409|Guider les gens dans la brume
+410|Chercher les vieilles pierres
+411|Vendre de la soupe chaude
+412|Skier avec Aila
+413|Ouvrir un stand de noix de coco
+414|Jouer du tambour avec Kiko
+415|Porter des sacs au marché
+416|Sentir cent épices
+417|Louer des moufles bien chaudes
+418|Rendre visite au docteur Frost
+419|Plier des lanternes en papier
+420|Suivre le défilé des lanternes
+421|Ratisser la plage
+422|Plonger pour une perle
+423|Vendre des billets pour le bord
+424|Prendre le thé avec le capitaine Zephyr
+425|Edvin le facteur
+426|Edvin porte des lettres depuis 40 ans, mais n'a jamais vu où elles vont.
+427|Dans son sac, une lettre jamais postée. Elle est pour Signe.
+428|Il a donné la lettre à Signe autour d'un café. Elle le savait déjà.
+429|Signe la tricoteuse
+430|Signe tricote une rayure par port. L'écharpe fait quatre mètres.
+431|Tross dort sur l'écharpe. Elle tricote autour de lui.
+432|L'écharpe est finie. Elle va à deux personnes, bien serrées.
+433|Boris le boulanger
+434|Boris est en vacances, mais se faufile en cuisine chaque nuit.
+435|Tante Majvor l'a surpris. Ils cuisinent ensemble à quatre heures du matin.
+436|Leur brioche a eu le premier prix. Elle porte le nom du navire.
+437|Lotta la nageuse
+438|Lotta veut nager dans toutes les mers, mais commence par la piscine.
+439|Un dauphin a fait la course avec elle à Anse-Corail. Elle a perdu de peu.
+440|Elle a nagé du navire au quai avant que la passerelle soit sortie.
+441|Ahmed le joueur d'échecs
+442|Ahmed joue aux échecs contre lui-même. Il est toujours mauvais perdant.
+443|Folke a voulu essayer. La partie dure depuis six voyages.
+444|Match nul. Chacun dit avoir laissé une chance à l'autre.
+445|Mira l'astronome
+446|Mira dort toute la journée et compte les étoiles toute la nuit.
+447|Elle a trouvé une étoile qui n'est sur aucune carte.
+448|L'étoile a un nom : Capitaine. Elle s'appelle ainsi grâce à toi.
+449|Le vieux Nils
+450|Le vieux Nils connaît chaque mouette de Baie-Mouette par son nom.
+451|Une mouette suit le navire. Elle s'appelle Berta et veut des brioches.
+452|Berta a pondu dans le canot de sauvetage. Nils est un papi très fier.
+453|Carla la plongeuse
+454|Carla cherche une cloche qui a coulé il y a cent ans.
+455|Elle l'a entendue sonner au fond, mais seulement par mer calme.
+456|Elle l'a trouvée et laissée là. Elle plonge pour lui dire bonjour.
+457|Aila la skieuse
+458|Aila n'a jamais été dans un endroit sans neige. Elle a pris trois bonnets.
+459|Elle a traversé le pont soleil à skis. Les invités ont applaudi.
+460|Elle a envoyé du sable en bocal. Sa famille croit que c'est de la neige chaude.
+461|Kiko le percussionniste
+462|Kiko tape sur tout : tables, tonneaux, chapeau du capitaine.
+463|Le moteur n'est pas en rythme, dit Kiko, et il l'accompagne.
+464|Maintenant, tout le navire va en rythme. Même Tross bat de la queue.
+465|Docteur Frost
+466|Le docteur Frost étudie la glace, mais a toujours froid.
+467|Signe lui a tricoté un bonnet. Il a écrit quatre pages dessus.
+468|Son livre est sorti. Il parle d'amis, et un chapitre parle de glace.
+469|Capitaine Zephyr
+470|Le capitaine Zephyr a fait le tour du monde, mais jamais de vacances.
+471|Il corrige sans cesse le cap. Personne ne lui a dit que c'est le menu.
+472|Il t'a donné sa vieille boussole. Elle indique toujours la maison.
+473|Berit ({0}), le Pack tropical ({1}), trois couleurs de coque et 300 perles.
+474|Pack polaire
+475|Un bar de glace, un sauna avec jacuzzi et douze décorations d'hiver.
+476|Semaine {0}
+477|Tu as rencontré {0} !
+478|Un nouvel habitué. Exauce des souhaits pour entendre toute l'histoire.
+479|Ne se trouve qu'ici. Place-le dans une salle pour +5%.
+480|Voir les habitués
+481|Retour à bord
+482|À terre : {0}
+483|Un nouvel invité
+484|Quelque chose pour le navire
+485|Y aller
+486|Sorties à terre aujourd'hui : {0} sur {1}
+487|Accoste le navire
+488|Parfait ! +{0}% sur les billets
+489|Bien joué ! +{0}% sur les billets
+490|Boum ! Tross a renversé son lait.
+491|Touche quand le navire est dans le vert.
+492|Lancer l'amarre
+493|{0} chapitres sur 36
+494|Exauce leurs souhaits en mer pour en savoir plus.
+495|Après {0} voyages
+496|Salle préférée : {0}
+497|Toute l'histoire ! Merci, capitaine.
+498|Après {0} souhaits
+499|La plaque est sur ton étagère. Une nouvelle croisière commence lundi.
+500|Va dans les trois ports, dans l'ordre. La plaque n'existe que cette semaine.
+501|Aller à {0}
+502|{0} continue sa route et donne +{1}% à chaque salle.
+503|Le nouveau navire commence petit : salles, équipage et étoiles à refaire.
+504|Perles, décorations, souvenirs et achats te suivent.
+505|Mettre à l'eau {0}
+506|{0} est à toi. Un nouveau voyage commence !
+507|Le navire d'un ami
+508|Un œil dans la longue-vue …
+509|Le navire est hors de vue. Il apparaîtra quand ton ami aura mis le jeu à jour.
+510|Laisser un cadeau
+511|Lancer un nouveau navire
+512|{0} est terminé. Repars avec un nouveau navire pendant que l'ancien rapporte.
+513|Mettre à l'eau
+514|Le navire doit d'abord être à quai. Termine le voyage et reviens.

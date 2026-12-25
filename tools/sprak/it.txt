@@ -350,3 +350,165 @@
 350|Zucca
 351|Lanterna di carta
 352|Piccolo abete
+353|Amplia ora
+354|Trovato durante una gita a {0}.
+355|Mese
+356|Biglietti +{0}%
+357|Per cinque stelle
+358|Cinque stelle! +25% di stelle in questo viaggio.
+359|Ritira e salpa di nuovo
+360|Ritira soltanto
+361|Bar di ghiaccio, sauna e 12 decorazioni invernali
+362|Ottima scelta
+363|I tuoi amici ti hanno lasciato regali: +{0} monete!
+364|Crociera della settimana
+365|Abituali
+366|Viaggi questo mese: {0} di {1}
+367|Qui compaiono le navi dei tuoi amici. Toccane una per guardarci dentro e lasciare un regalo.
+368|Con il pack
+369|Ora
+370|{0} forzieri o {1} viaggi lunghi a tutta forza
+371|perle
+372|Usa le perle
+373|Crociera della settimana: {0} porti su 3!
+374|{0} ha un desiderio. Gli ospiti abituali raccontano la loro storia se ne esaudisci abbastanza.
+375|{0} è l'ospite d'onore di oggi. Tocca il viso per vedere il desiderio.
+376|Annulla
+377|Desideri {0}/{1}
+378|Attracca
+379|A terra
+380|Cannella
+381|Panna montata
+382|Zafferano
+383|Pinguino
+384|Orso polare
+385|Igloo
+386|Sci
+387|Slitta
+388|Lanterna di ghiaccio
+389|Cioccolata calda
+390|Renna
+391|Cristallo di ghiaccio
+392|Aurora boreale
+393|Pattini da ghiaccio
+394|Cucciolo di foca
+395|Piccolo faro
+396|Albero di limoni
+397|Pietra runica
+398|Barattoli di spezie
+399|Drago di carta
+400|Ostrica con perla
+401|Vendi panini dolci in spiaggia
+402|Dai da mangiare ai gabbiani col vecchio Nils
+403|Lucida la lampada del faro
+404|Sali tutti i 212 gradini
+405|Noleggia maschere da sub
+406|Fai snorkeling con Carla
+407|Spremi la limonata
+408|Passeggia nel limoneto
+409|Guida la gente nella nebbia
+410|Cerca le antiche pietre
+411|Vendi zuppa calda
+412|Scia con Aila
+413|Apri un banco di cocco
+414|Suona il tamburo con Kiko
+415|Porta sacchi al mercato
+416|Annusa cento spezie
+417|Noleggia muffole calde
+418|Fai visita al dottor Frost
+419|Piega lanterne di carta
+420|Unisciti alla sfilata di lanterne
+421|Rastrella la spiaggia
+422|Tuffati a cercare una perla
+423|Vendi biglietti per il bordo
+424|Bevi un tè col capitano Zephyr
+425|Edvin il postino
+426|Edvin porta lettere da 40 anni, ma non è mai stato dove arrivano.
+427|Nella borsa c'è una lettera mai spedita. È per Signe.
+428|Ha dato la lettera a Signe davanti a un caffè. Lei lo sapeva da sempre.
+429|Signe la magliaia
+430|Signe fa una riga per ogni porto. La sciarpa è lunga quattro metri.
+431|Tross dorme sulla sciarpa. Lei lavora intorno a lui.
+432|La sciarpa è finita. Va bene per due, se stanno vicini.
+433|Boris il fornaio
+434|Boris è in vacanza, ma ogni notte sgattaiola in cambusa.
+435|Zia Majvor l'ha scoperto. Ora infornano insieme alle quattro del mattino.
+436|Il loro dolce ha vinto il primo premio. Porta il nome della nave.
+437|Lotta la nuotatrice
+438|Lotta vuole nuotare in ogni mare, ma comincia dalla piscina.
+439|Un delfino l'ha sfidata a Cala Corallo. Ha perso per un soffio.
+440|Ha nuotato dalla nave al molo prima che calassero la passerella.
+441|Ahmed lo scacchista
+442|Ahmed gioca a scacchi contro se stesso. È sempre un cattivo perdente.
+443|Folke ha voluto provare. La partita dura da sei viaggi.
+444|È finita pari. Entrambi dicono di aver graziato l'altro.
+445|Mira l'astronoma
+446|Mira dorme tutto il giorno e conta le stelle tutta la notte.
+447|Ha trovato una stella che non è su nessuna carta.
+448|Ora la stella ha un nome: Capitano. Si chiama così per te.
+449|Il vecchio Nils
+450|Il vecchio Nils conosce per nome ogni gabbiano di Cala Gabbiani.
+451|Un gabbiano segue la nave. Si chiama Berta e vuole dolcetti.
+452|Berta ha fatto un uovo nella scialuppa. Nils è un nonno molto fiero.
+453|Carla la sub
+454|Carla cerca una campana affondata cent'anni fa.
+455|L'ha sentita suonare laggiù, ma solo col mare calmo.
+456|L'ha trovata e l'ha lasciata lì. Ora si tuffa per salutarla.
+457|Aila la sciatrice
+458|Aila non è mai stata in un posto senza neve. Ha portato tre berretti.
+459|Ha attraversato il solarium con gli sci. Gli ospiti hanno applaudito.
+460|Ha spedito a casa sabbia in un vasetto. Per i suoi è neve calda.
+461|Kiko il percussionista
+462|Kiko tamburella su tutto: tavoli, barili, il cappello del capitano.
+463|Il motore è fuori tempo, dice Kiko, e lo accompagna.
+464|Ora tutta la nave va a tempo. Perfino Tross batte la coda.
+465|Dottor Frost
+466|Il dottor Frost studia il ghiaccio, ma ha sempre freddo.
+467|Signe gli ha fatto un berretto. Lui ci ha scritto quattro pagine.
+468|È uscito il suo libro. Parla di amici, e un capitolo di ghiaccio.
+469|Capitano Zephyr
+470|Il capitano Zephyr ha girato il mondo, ma non è mai andato in vacanza.
+471|Continua a correggere la rotta. Nessuno gli dice che è il menù.
+472|Ti ha dato la sua vecchia bussola. Indica sempre casa.
+473|Berit ({0}), il Pack tropicale ({1}), tre colori per lo scafo e 300 perle.
+474|Pack polare
+475|Un bar di ghiaccio, una sauna con idromassaggio e dodici decorazioni invernali.
+476|Settimana {0}
+477|Hai conosciuto {0}!
+478|Un nuovo ospite abituale. Esaudisci desideri per sentire tutta la storia.
+479|Si trova solo qui. Mettilo in una stanza per +5%.
+480|Vedi gli ospiti abituali
+481|Torna a bordo
+482|A terra: {0}
+483|Un nuovo ospite
+484|Qualcosa per la nave
+485|Vai
+486|Gite a terra oggi: {0} di {1}
+487|Attracca la nave
+488|Perfetto! +{0}% sui biglietti
+489|Ben fatto! +{0}% sui biglietti
+490|Bum! Tross ha rovesciato il latte.
+491|Tocca quando la nave è nel verde.
+492|Lancia la cima
+493|{0} capitoli su 36
+494|Esaudisci i loro desideri in mare per saperne di più.
+495|Dopo {0} viaggi
+496|Stanza preferita: {0}
+497|Tutta la storia! Grazie, capitano.
+498|Dopo {0} desideri
+499|La targa è sulla tua mensola. Lunedì inizia una nuova crociera.
+500|Naviga nei tre porti in ordine. La targa esiste solo questa settimana.
+501|Salpa per {0}
+502|{0} continua a navigare e dà +{1}% a ogni stanza.
+503|La nuova nave parte in piccolo: nuove stanze, equipaggio e stelle.
+504|Perle, decorazioni, souvenir e acquisti vengono con te.
+505|Vara {0}
+506|{0} è tua. Inizia un nuovo viaggio!
+507|La nave di un amico
+508|Uno sguardo dal cannocchiale …
+509|La nave non è in vista. Apparirà quando il tuo amico aggiornerà il gioco.
+510|Lascia un regalo
+511|Vara una nuova nave
+512|{0} è finita. Ricomincia con una nuova nave mentre la vecchia continua a rendere.
+513|Vara
+514|Prima la nave deve essere ormeggiata. Finisci il viaggio e torna.

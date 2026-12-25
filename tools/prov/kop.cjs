@@ -1,7 +1,7 @@
 // provköp av varje produkt från varje plats: tacktexten, vad som låstes upp och vad som skickas till statistiken
 // node kop.cjs [1|avbrutet|fel] [bara den här varan]
 const SV = process.argv[2] || '1';
-const FALL = [['startkista', 'butik'], ['alltombord', 'butik'], ['berit', 'butik'], ['tropik', 'butik'], ['parlpase', 'butik'], ['parlskatt', 'butik'], ['startkista', 'erbj'], ['tropik', 'erbj'], ['berit', 'borta'], ['parlpase', 'brist'], ['alltombord', 'butik', 'berit'], ['berit', 'butik', 'alltombord']].filter((f) => !process.argv[3] || f[0] === process.argv[3]);
+const FALL = [['startkista', 'butik'], ['alltombord', 'butik'], ['berit', 'butik'], ['tropik', 'butik'], ['polar', 'butik'], ['polar', 'erbj'], ['parlpase', 'butik'], ['parlskatt', 'butik'], ['startkista', 'erbj'], ['tropik', 'erbj'], ['berit', 'borta'], ['parlpase', 'brist'], ['alltombord', 'butik', 'berit'], ['berit', 'butik', 'alltombord']].filter((f) => !process.argv[3] || f[0] === process.argv[3]);
 require('./pw.cjs').kor(async (_, b, __, bl) => {
   const ett = async ([k, plats, fore]) => { const c = await bl.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 1, hasTouch: true }), p = await c.newPage(); p.on('pageerror', (e) => console.log('SIDFEL', e.message));
     await p.goto(b + `/index.html?lang=en&notch=59,34&spela=1&utanguide=1&testkop=${SV}&testnotis=1`); await p.waitForFunction(() => window.__spel); await p.waitForTimeout(400);
