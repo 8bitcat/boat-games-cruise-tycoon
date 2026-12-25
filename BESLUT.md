@@ -74,3 +74,9 @@ sak, tacktexten visar bara det som låstes upp och `kopStart`, `kop`, `kopAvbrut
 - Kontroller: rutor i tre mått, guiden, avklippta texter på 15 språk, provköp, 60 bilder per sekund, balans 19 av 19, likhetskoll högst 5 %.
 - Före och efter: https://kingensdator.taildec823.ts.net/rapport/boat-games-cruise-tycoon-omritning/
 - Bygge 2 är VALID och `IN_BETA_TESTING` 24 dec kl. 04:37. Inskickskollen: 0 fel. Carls testarläge är INVITED, inbjudan skickad igen.
+
+## 25 dec 2026 – 1.0 ute, 1.0.1 inskickad
+- 1.0 godkändes och är ute. 1.0.1 bygge 5 skickades in kl. 19:03, inskick `3e85c546-196d-49d4-bcdd-55a65ab32b03`, AFTER_APPROVAL.
+- Den nya appikonen kräver ett nytt bygge, därför en ny version och inte en självuppdatering.
+- Namnet är oförändrat, eftersom spelet inte står i NAMNVAL.md. Priserna är oförändrade.
+- Provköpet hittade först inte Pärlskatten. Den ligger sist i butikens rullista, så provet rullar nu ner.

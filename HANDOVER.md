@@ -1,37 +1,32 @@
 # Överlämning – Boat Games: Cruise Tycoon
 
-## Läget nu (25 dec 2026 kl. 11:25, läst hos Apple)
-- **App Store:** 1.0 med bygge 1 är `WAITING_FOR_REVIEW`, inskick `2342e2c4-0e71-4d28-918c-c192b6e8da37` (24 dec kl. 02:38), med de sex köpen. Går ut av sig själv efter godkännande (AFTER_APPROVAL). Rör inte inskicket.
-- **TestFlight:** 1.0 bygge 4 är VALID och `IN_BETA_TESTING`. Carl står som `INSTALLED`.
-- **Inget arbete pågår.** Inga egna vakter, inget i byggkön eller grafikkortets kö från den här sessionen.
+## Läget nu (25 dec 2026 kl. 19:05, läst hos Apple)
+- **App Store:** 1.0 (bygge 1) är ute, med alla sex köpen godkända.
+- **1.0.1 (bygge 5) är `WAITING_FOR_REVIEW`**, inskick `3e85c546-196d-49d4-bcdd-55a65ab32b03`, skickat 25 dec kl. 19:03. Går ut av sig själv (AFTER_APPROVAL).
+- **TestFlight:** 1.0.1 bygge 5 är `IN_BETA_TESTING`. Carl står som `INSTALLED`.
+- **Butiksbilderna byttes 25 dec** i 1.0.1: 75 bilder på 15 språk, alla COMPLETE med rätt kontrollsumma.
+- **Apprapporten är beställd i tornet** 25 dec kl. 18:45.
 
-**Klart sedan bygge 1** (byggnumren är kopplade till ändringarna via tiderna, det finns ingen egen logg för bygge 3 och 4):
-- Bygge 2: all grafik omritad (`1fe3fc4`, `31f40f0`).
-- Bygge 3: köpskyddet, sena köp går inte förlorade (`990884a`).
-- Bygge 4: «Visa guiden igen» syns på höga fartyg och från startmenyn, flytta rum störs inte av önskningar (`dee979a`).
-- Spelservern ligger på egna servern, inte hos Cloudflare (`851955b`).
+**Nytt i 1.0.1:** omritad grafik, ny appikon, köpskyddet, guiden kan visas igen på höga fartyg och från startmenyn, flytta rum störs inte av önskningar.
 
 ## Nästa steg
-1. **Beställ apprapporten.** Villkoret är uppfyllt (Carl `INSTALLED`) och ingen rapport finns. Den beställdes inte 25 dec, eftersom uppdraget då var att inte starta något nytt:
-   `curl -s -X POST http://127.0.0.1:7377/api/rapport -H "x-tornet: 1" -H "Content-Type: application/json" -d '{"app":"Boat Games: Cruise Tycoon","extra":"Första rapporten efter 1.0 i TestFlight"}'`
-   Ta sedan bort minnesnoten `apprapport-vantar-pa-testflight`.
-2. **När 1.0 är godkänd:** gör 1.0.1 enligt avsnittet «Att göra när 1.0 är godkänd» längst ner.
-3. **Om 1.0 får avslag:** läs Apples skäl och `D:\GamesProjects\APPLE-FEL.md`, rätta och skicka in igen med det senaste bygget och de nya butiksbilderna.
-4. **Pusha.** Commitarna från 24 dec (`990884a`, `dee979a`, `851955b`) och den här överlämningen finns bara lokalt: `bash tools/push.sh origin master`.
+1. **Godkänns 1.0.1:** inget måste göras. Nya ändringar går ut som självuppdatering, `node tools/slapp.mjs 1.0.2 "Vad som är nytt"`, om inget i `app/` har ändrats.
+2. **Får 1.0.1 avslag:** läs Apples skäl och `D:\GamesProjects\APPLE-FEL.md`, rätta och skicka in igen.
+3. **När apprapporten är klar:** bygg det Carl kryssar i.
+4. **Medan 1.0.1 granskas:** ändringar byggs som 1.0.1 med nästa byggnummer, bara till TestFlight. Rör inte inskicket.
 
 ## Öppna frågor
 - AI-ljud kräver Carls skriftliga ja (`AI_LJUD=false`).
-- Riktiga köp i TestFlight är inte bekräftade, bara provköp i webbversionen.
+- Riktiga köp är inte bekräftade, bara provköp i webbversionen. Kolla köpfelen i `stats.8bitcat.io/r` dagen efter släppet (26 dec).
 
 ## Bevis
-- Apples läge: `node asc/asc-app.mjs koll`. TestFlight: `node asc/asc-testflight.mjs` (skickar inbjudan igen om Carl inte har tackat ja).
-- Köpskydd och mätning: `kolla-kop.mjs` svarade KÖPSKYDDET ÄR MED, MÄTNINGEN ÄR MED 25 dec.
-- Balans: 19 av 19 mål enligt BESLUT.md 24 dec. Balansagentens kodkopia är identisk med `spel/js` 25 dec, men mätningen kördes inte om då.
-- Bygglogg: `tools/out/bygge2.log`. Före och efter omritningen: https://kingensdator.taildec823.ts.net/rapport/boat-games-cruise-tycoon-omritning/
-- Checklistan K1–K27 och alla val: `BESLUT.md`.
+- Bygglogg: `tools/out/bygge-1.0.1.log` (inskickskoll: 0 fel, 0 varningar). Apples läge: `node asc/asc-app.mjs koll` och `inskick`.
+- Provköp 25 dec: alla sex varor och alla ställen de säljs på (`tools/prov/kop.cjs`). Guiden: `guide.cjs` och `guidestor.cjs` utan fel.
+- Balans: 19 av 19 mål (`krav.mjs cruisetycoon`, mätt 24 dec). Sedan dess är bara versionsnumret ändrat.
+- Proven kan ge falska fel när datorn är hårt belastad. Kör dem ett i taget.
 
 ## Appen
-- **App:** `io.eightbitcat.boatgamescruisetycoon`, Apple-ID 6851410035, version 1.0. Session: «Boat Games: Cruise Tycoon».
+- **App:** `io.eightbitcat.boatgamescruisetycoon`, Apple-ID 6851410035, version 1.0.1. Session: «Boat Games: Cruise Tycoon».
 - **Kod:** `spel/` (canvas, inget byggsteg). `app/` är Capacitor-skalet, `app/www/` skapas av bygget. `server/` är spelservern (cruise.8bitcat.io), som ligger på egna servern (`C:/GamesProjects/spelservrar`) och driftsätts med `bash tools/server-deploy.sh`.
 - **Repo:** 8bitcat/boat-games-cruise-tycoon (öppet). Pusha med `bash tools/push.sh origin master`. GitHub Pages visar `spel/privacy.html` och `spel/support.html`, som App Store länkar till.
 - **Beslut:** `BESLUT.md`. Konceptet och balansplanen: `KONCEPT.md`.
@@ -54,10 +49,4 @@
 - Spelet fungerar även när servern inte svarar. Cloudflares dagsgräns (fel 1101) gäller inte längre sedan servern flyttades.
 - `AI_LJUD=false`: AI-gjort ljud kräver Carls skriftliga ja.
 
-## Att göra när 1.0 är godkänd (omritningen, 24 dec 2026)
-App Store visar den gamla ikonen och de gamla bilderna för 1.0. Så fort ingen version ligger i granskning:
-1. Kolla läget: `node asc/asc-app.mjs koll`.
-2. Skapa 1.0.1 med ett nytt bygge (den nya appikonen kräver det) och ladda upp de nya bilderna: `node asc/asc-app.mjs bilder --om`. De ligger klara i `app/store/skarmbilder/`, och köpens granskningsbild i `app/store/iap/granskning.jpg`.
-3. Skicka in direkt med AFTER_APPROVAL och skriv här vilket datum bilderna byttes.
-
-Efter-bilder och före-bilder: `tools/out/omritning/` (inte i git). Tornsidan byggs om med `python tools/omritningssida.py <ut-mapp> <temp-mapp>`.
+Efter-bilder och före-bilder från omritningen: `tools/out/omritning/` (inte i git). Tornsidan byggs om med `python tools/omritningssida.py <ut-mapp> <temp-mapp>`.
