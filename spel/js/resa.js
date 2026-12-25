@@ -118,15 +118,21 @@ export function avgang(id){
   const nu = Date.now(); S.resa = { till: id, start: nu, fram: nu + B.HAMN[id].tid * 1000, onsk: 0, bilj: biljett(id) }; S.hamn = S.hamn || null;
   V.tHand = 18; ropa('avgang', id); return true;
 }
+// kraven för fem stjärnor: önskningar under resan och olika sorters rum
+export const onskMal = (id) => Math.min(5, 1 + Math.floor(B.HAMN[id].tid / 90));
+export const typAntal = () => new Set(S.rum.filter(Boolean).map((x) => x.t)).size;
+export const typMal = (borta) => (borta ? 5 : 3) + S.klass;
+// hamnen som är ett bra val för den som är ny: flest stjärnor bland de korta resorna
+export const braVal = () => Object.keys(B.HAMN).filter((i) => oppen('hamn', i) && B.HAMN[i].tid <= 600).sort((a, b) => B.HAMN[b].stj - B.HAMN[a].stj)[0];
 export const kvar = () => S.resa ? Math.max(0, (S.resa.fram - Date.now()) / 1000) : 0;
 export const hoppPris = () => !S.resa ? 0 : S.hoppat === 0 ? 0 : B.hoppPris(kvar());
 export function hoppa(){ if(!S.resa) return false; const p = hoppPris(); if(p && !drag(p)) return false; S.hoppat++; S.resa.fram = Date.now(); ropa('hopp', p); framme(); return true; }
 function framme(borta = false){
-  const r = S.resa; if(!r) return; const h = B.HAMN[r.till], typer = new Set(S.rum.filter(Boolean).map((x) => x.t)).size;
+  const r = S.resa; if(!r) return; const h = B.HAMN[r.till], typer = typAntal();
   // betyget: önskningarna under resan och hur många sorters rum som finns. En resa medan man är borta får sitt betyg av rummen.
-  const po = 3 + (typer >= 3 + S.klass ? 1 : 0) + (borta ? (typer >= 5 + S.klass ? 1 : 0) : r.onsk >= Math.min(5, 1 + Math.floor(h.tid / 90)) ? 1 : 0);
+  const po = 3 + (typer >= typMal() ? 1 : 0) + (borta ? (typer >= typMal(true) ? 1 : 0) : r.onsk >= onskMal(r.till) ? 1 : 0);
   const har = S.souv[r.till] || 0, ny = har < 4;
-  S.ank = { hamn: r.till, mynt: r.bilj, stj: h.stj + (po >= 5 ? Math.ceil(h.stj * B.BETYG.femBonus) : 0), betyg: po, souv: ny ? har : -1, borta };
+  S.ank = { hamn: r.till, mynt: r.bilj, stj: h.stj + (po >= 5 ? Math.ceil(h.stj * B.BETYG.femBonus) : 0), betyg: po, souv: ny ? har : -1, borta, onsk: r.onsk, onskMal: onskMal(r.till), typ: typer, typMal: typMal(borta) };
   S.resa = null; V.hand = null; ropa('framme', S.ank);
 }
 export function taAnkomst(){

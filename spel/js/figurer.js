@@ -7,7 +7,7 @@ const TROJA = [R, H.hav, G, F.bla, F.gras, F.lila, H.rosa, V, H.skorst, F.skiffe
 const BYX = [H.natt, F.jord, F.skiffer, F.sten, F.bla, F.lila];
 const HARR = { 0x5a3828: [0x85573c, 0x5a3828, 0x3c241c], 0x3c2a2c: [0x64484c, 0x3c2a2c, 0x261a1e], 0xc88a3c: [0xecb866, 0xc88a3c, 0x96602a], 0xe8c878: [0xfff0b0, 0xe8c878, 0xbc9448], 0x9c4c30: [0xcc7448, 0x9c4c30, 0x6c3024], 0xb8b0a8: [0xe0dad2, 0xb8b0a8, 0x8c847e], 0x7c5a44: [0xa88064, 0x7c5a44, 0x543a2e] };
 const harramp = (c) => HARR[c] || [mix(c, 0xffffff, .35), c, mul(c, .72)];
-// u: { hy, har, tr, by, hatt, vask, frisyr, knappar, forklade, halsduk, glas } · dir: 1 höger, -1 vänster · ben 0–3 (gång), 4 står, 5 sitter, 6 vinkar
+// u: { hy, har, tr, by, hatt, vask, frisyr, knappar, forklade, halsduk, glas } · dir: 1 höger, -1 vänster · ben 0–3 (gång), 4 står, 5 sitter, 6 vinkar, 7 blundar
 function kropp(P, u, ben){
   const hy = F.hud[u.hy], tr = u.tr, by = u.by, h = harramp(u.har), gar = ben < 4, y = 3 - (gar ? ben % 2 : 0) + (ben === 6 ? -1 : 0), sitt = ben === 5, sko = [F.jord[3], F.jord[4]];
   const a = ben === 0 ? 1 : ben === 2 ? -1 : 0;
@@ -36,8 +36,8 @@ function kropp(P, u, ben){
   else { const ax = 5 - (a > 0 ? 1 : 0); P.rect(ax, y + 13, 2, 4, tr[1]); P.rect(ax, y + 13, 1, 4, tr[0]); P.rect(ax + (a < 0 ? 1 : 0), y + 17, 2, 2, hy[1]); }
   // huvudet: runt, ansiktet åt höger
   P.rect(7, y + 2, 7, 10, hy[1]); P.rect(6, y + 3, 9, 8, hy[1]); P.rect(5, y + 4, 11, 6, hy[1]); P.rect(7, y + 11, 7, 1, hy[2]); P.rect(14, y + 10, 1, 1, hy[2]); P.rect(9, y + 5, 3, 1, hy[0]);
-  if(ben === 6){ P.rect(10, y + 6, 2, 1, K); P.px(9, y + 7, K); P.rect(14, y + 6, 1, 1, K); P.px(13, y + 7, K); P.px(15, y + 7, K); } else { P.rect(10, y + 6, 1, 2, K); P.rect(14, y + 6, 1, 2, K); }
-  if(u.hy >= 2 && ben !== 6){ P.px(11, y + 6, V[0]); P.px(15, y + 6, V[0]); }
+  if(ben === 6){ P.rect(10, y + 6, 2, 1, K); P.px(9, y + 7, K); P.rect(14, y + 6, 1, 1, K); P.px(13, y + 7, K); P.px(15, y + 7, K); } else if(ben === 7){ P.rect(9, y + 7, 3, 1, K); P.rect(13, y + 7, 3, 1, K); } else { P.rect(10, y + 6, 1, 2, K); P.rect(14, y + 6, 1, 2, K); }
+  if(u.hy >= 2 && ben < 6){ P.px(11, y + 6, V[0]); P.px(15, y + 6, V[0]); }
   const kind = mix(hy[1], R[0], .7); P.rect(8, y + 8, 2, 1, kind); P.px(15, y + 8, kind); P.px(12, y + 8, hy[2]);
   if(ben === 6){ P.rect(11, y + 9, 3, 1, R[2]); P.px(12, y + 10, R[0]); } else { const m = mix(hy[2], R[3], .55); P.px(11, y + 9, m); P.rect(12, y + 10, 2, 1, m); }
   // håret: volym med ljus uppifrån vänster
@@ -86,7 +86,9 @@ export const NPC = {
   maskinist: { ...bas, hy: 2, har: HAR[5], tr: F.bla, by: F.bla, hatt: 3, skagg: HAR[5], knappar: 1 },
 };
 export const npc = (id, ben = 4, dir = 1) => fig(NPC[id], id, ben, dir);
-export const gastBild = (n, ben, dir) => { const g = gast(n % GASTER); return fig(g.u, g.id, ben, dir); };
+export const gastBild = (n, ben, dir, utan) => { const g = gast(n % GASTER); return utan ? fig({ ...g.u, vask: 0, hatt: utan > 1 ? 0 : g.u.hatt }, g.id + 'u' + utan, ben, dir) : fig(g.u, g.id, ben, dir); };
+// ansiktet på en hedersgäst, till knappen på däck
+export const ansikte = (i) => { const k = 'ansikte:' + i; let c = KLAR.get(k); if(c) return c; c = document.createElement('canvas'); c.width = 18; c.height = 18; c.getContext('2d').drawImage(hedersgast(i), -1, -1); KLAR.set(k, c); return c; };
 export const hedersgast = (i, ben = 4, dir = 1) => { const g = gast(100 + i * 7); return fig({ ...g.u, hatt: [4, 6, 5, 1, 3, 5, 8][i % 7], vask: 0 }, 'h' + i, ben, dir); };
 
 // Tross: grårandig skeppskatt med rött halsband. lage 0–3 går, 4 sitter, 5 sover, 6 sitter med viftande svans
