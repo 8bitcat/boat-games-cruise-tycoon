@@ -54,3 +54,13 @@ En 15 idiomas.
 ```
 capitán,mar,puerto,océano,hotel,simulador,gestión,vacaciones,navegar,ferri,viaje,pixel,relajante
 ```
+
+**What's New**
+```
+Todo está redibujado: las veinte salas, los pasajeros, la tripulación, el barco, cada puerto y los menús.
+
+• Nuevo icono
+• La guía se puede volver a ver desde el menú de inicio y en barcos altos
+• Puedes mover una sala aunque un pasajero tenga un deseo allí
+• Compras más seguras: una compra que termina tarde nunca se pierde, y puedes intentarlo de nuevo si algo falla
+```

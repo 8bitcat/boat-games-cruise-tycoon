@@ -54,3 +54,13 @@ W 15 językach.
 ```
 rejs,wycieczkowiec,kapitan,morze,port,symulator,wakacje,hotel,prom,ocean,piksele,offline,kot,wyspa
 ```
+
+**What's New**
+```
+Wszystko narysowane od nowa: wszystkie dwadzieścia pomieszczeń, goście, załoga, statek, każdy port i menu.
+
+• Nowa ikona aplikacji
+• Przewodnik można ponownie wyświetlić z menu startowego i na wysokich statkach
+• Pomieszczenie można przenieść nawet wtedy, gdy gość ma tam życzenie
+• Bezpieczniejsze zakupy: zakup ukończony z opóźnieniem nigdy nie przepada, a gdy coś pójdzie nie tak, możesz spróbować ponownie
+```

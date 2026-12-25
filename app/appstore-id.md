@@ -54,3 +54,13 @@ Dalam 15 bahasa.
 ```
 kapten,pesiar,pelabuhan,simulator,hotel,liburan,berlayar,santai,offline,piksel,feri,samudra,perahu
 ```
+
+**What's New**
+```
+Semuanya digambar ulang: kedua puluh ruangan, para tamu, awak, kapal, setiap pelabuhan, dan menu.
+
+• Ikon aplikasi baru
+• Panduan bisa ditampilkan lagi dari menu awal dan di kapal yang tinggi
+• Ruangan bisa dipindahkan meski ada tamu yang punya permintaan di sana
+• Pembelian lebih aman: pembelian yang selesai terlambat tidak akan hilang, dan kamu bisa mencoba lagi jika ada masalah
+```

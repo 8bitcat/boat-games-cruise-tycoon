@@ -54,3 +54,13 @@ På 15 språk.
 ```
 ferge,kaptein,hav,havn,sjø,simulator,ferie,hotell,seile,reise,piksel,koselig,offline,katt,yacht,øy
 ```
+
+**What's New**
+```
+Alt er tegnet på nytt: alle de tjue rommene, gjestene, mannskapet, skipet, hver havn og menyene.
+
+• Nytt appikon
+• Guiden kan vises igjen fra startmenyen og på høye skip
+• Du kan flytte et rom selv når en gjest har et ønske der
+• Tryggere kjøp: et kjøp som blir ferdig sent, går aldri tapt, og du kan prøve igjen hvis noe går galt
+```

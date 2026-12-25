@@ -55,6 +55,16 @@ På 15 språk.
 färja,kapten,hav,hamn,båt,simulator,resa,semester,hotell,segla,pixel,mysigt,offline,chef,kryssning
 ```
 
+**What's New**
+```
+Allt är omritat: alla tjugo rum, gästerna, besättningen, fartyget, varje hamn och menyerna.
+
+• Ny appikon
+• Guiden kan visas igen från startmenyn och på höga fartyg
+• Det går att flytta ett rum även när en gäst har en önskan där
+• Säkrare köp: ett köp som blir klart sent går aldrig förlorat, och du kan försöka igen om något går fel
+```
+
 **Support URL**
 ```
 https://8bitcat.github.io/boat-games-cruise-tycoon/spel/support.html

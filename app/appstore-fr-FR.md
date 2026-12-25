@@ -54,3 +54,13 @@ En 15 langues.
 ```
 croisière,navire,capitaine,mer,port,ferry,paquebot,simulateur,gestion,hôtel,vacances,pixel,détente
 ```
+
+**What's New**
+```
+Tout est redessiné : les vingt pièces, les passagers, l’équipage, le navire, chaque port et les menus.
+
+• Nouvelle icône
+• Le guide peut être revu depuis le menu de départ et sur les grands navires
+• Une pièce peut être déplacée même quand un passager y fait un souhait
+• Achats plus sûrs : un achat terminé en retard n’est jamais perdu, et tu peux réessayer en cas de problème
+```

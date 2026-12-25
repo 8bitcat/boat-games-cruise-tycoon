@@ -54,3 +54,13 @@ Dalam 15 bahasa.
 ```
 kapten,persiaran,pelabuhan,laut,simulasi,hotel,percutian,belayar,santai,offline,piksel,feri,pulau
 ```
+
+**What's New**
+```
+Semuanya dilukis semula: kesemua dua puluh bilik, tetamu, anak kapal, kapal, setiap pelabuhan dan menu.
+
+• Ikon aplikasi baharu
+• Panduan boleh dipaparkan semula dari menu mula dan pada kapal yang tinggi
+• Bilik boleh dialihkan walaupun tetamu ada permintaan di situ
+• Pembelian lebih selamat: pembelian yang selesai lewat tidak akan hilang, dan anda boleh cuba lagi jika ada masalah
+```

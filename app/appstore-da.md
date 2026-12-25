@@ -54,3 +54,13 @@ På 15 sprog.
 ```
 krydstogt,færge,kaptajn,hav,havn,simulator,ferie,hotel,sejle,rejse,pixel,hygge,offline,kat,ø,sømand
 ```
+
+**What's New**
+```
+Alt er tegnet på ny: alle tyve rum, gæsterne, besætningen, skibet, hver havn og menuerne.
+
+• Nyt appikon
+• Guiden kan vises igen fra startmenuen og på høje skibe
+• Du kan flytte et rum, selv når en gæst har et ønske der
+• Sikrere køb: et køb, der bliver færdigt sent, går aldrig tabt, og du kan prøve igen, hvis noget går galt
+```

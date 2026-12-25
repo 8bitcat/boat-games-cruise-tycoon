@@ -54,3 +54,13 @@ In 15 talen.
 ```
 varen,kapitein,zee,haven,veerboot,simulator,idle,hotel,vakantie,reis,manager,pixel,offline,boten
 ```
+
+**What's New**
+```
+Alles is opnieuw getekend: alle twintig kamers, de gasten, de bemanning, het schip, elke haven en de menu’s.
+
+• Nieuw appsymbool
+• De uitleg is opnieuw te bekijken vanuit het startmenu en op hoge schepen
+• Je kunt een kamer verplaatsen, ook als een gast daar een wens heeft
+• Veiligere aankopen: een aankoop die later wordt afgerond gaat nooit verloren, en je kunt het opnieuw proberen als er iets misgaat
+```

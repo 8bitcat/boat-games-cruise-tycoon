@@ -54,3 +54,13 @@ Em 15 idiomas.
 ```
 barco,capitão,mar,porto,oceano,hotel,simulador,gerenciar,férias,balsa,viagem,pixel,relaxante,navegar
 ```
+
+**What's New**
+```
+Tudo foi redesenhado: as vinte salas, os hóspedes, a tripulação, o navio, cada porto e os menus.
+
+• Novo ícone
+• O guia pode ser visto de novo no menu inicial e em navios altos
+• Dá para mover uma sala mesmo quando um hóspede tem um desejo ali
+• Compras mais seguras: uma compra concluída com atraso nunca se perde, e você pode tentar de novo se algo der errado
+```

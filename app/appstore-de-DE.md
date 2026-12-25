@@ -54,3 +54,13 @@ In 15 Sprachen.
 ```
 kreuzfahrt,kapitän,hafen,meer,fähre,simulator,idle,hotel,urlaub,reise,manager,pixel,offline,insel
 ```
+
+**What's New**
+```
+Alles ist neu gezeichnet: alle zwanzig Räume, die Gäste, die Crew, das Schiff, jeder Hafen und die Menüs.
+
+• Neues App-Symbol
+• Die Anleitung lässt sich im Startmenü und auf hohen Schiffen wieder anzeigen
+• Räume lassen sich auch verschieben, wenn ein Gast dort einen Wunsch hat
+• Sicherere Käufe: Ein Kauf, der erst später abgeschlossen wird, geht nie verloren, und bei einem Fehler kannst du es noch einmal versuchen
+```

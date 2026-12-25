@@ -54,3 +54,13 @@ Reklam yok, rastgele kutu yok. Bütün gemilere ve limanlara ödeme yapmadan ula
 ```
 vapur,kaptan,deniz,liman,feribot,simülasyon,otel,tatil,yelken,yat,piksel,işletme,okyanus,internetsiz
 ```
+
+**What's New**
+```
+Her şey yeniden çizildi: yirmi odanın hepsi, misafirler, mürettebat, gemi, bütün limanlar ve menüler.
+
+• Yeni uygulama simgesi
+• Rehber, başlangıç menüsünden ve yüksek gemilerde yeniden gösterilebilir
+• Bir misafirin dileği olsa bile oda taşınabilir
+• Daha güvenli satın alma: geç tamamlanan bir satın alma asla kaybolmaz ve bir sorun olursa yeniden deneyebilirsin
+```

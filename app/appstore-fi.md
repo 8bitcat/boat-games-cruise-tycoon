@@ -54,3 +54,13 @@ Ei mainoksia eikä satunnaisia yllätyslaatikoita. Kaikkiin laivoihin ja satamii
 ```
 risteily,lautta,kapteeni,meri,satama,simulaattori,loma,hotelli,matka,pikseli,offline,kissa,saari
 ```
+
+**What's New**
+```
+Kaikki on piirretty uudelleen: kaikki kaksikymmentä huonetta, vieraat, miehistö, laiva, jokainen satama ja valikot.
+
+• Uusi appikuvake
+• Oppaan voi näyttää uudelleen aloitusvalikosta ja korkeilla laivoilla
+• Huoneen voi siirtää, vaikka vieraalla olisi siellä toive
+• Turvallisemmat ostot: myöhässä valmistuva osto ei koskaan katoa, ja voit yrittää uudelleen, jos jokin menee pieleen
+```

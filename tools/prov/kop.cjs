@@ -12,12 +12,12 @@ require('./pw.cjs').kor(async (_, b, __, bl) => {
       const S = s.S(), f0 = { p: S.parlor, a: JSON.stringify(S.ager), f: S.folke };
       if (plats === 'butik') s.oppna('butik'); if (plats === 'erbj') { S.erbj[k] = Date.now(); s.oppna('erbj', { k }); }
       if (plats === 'borta') s.oppna('borta', { b: { sek: 20000, mynt: 5400, fullt: 1, tak: 14400, merMedBerit: 3000 }, ber: 1 }); if (plats === 'brist') s.oppna('brist', { p: 900, valuta: 'p' });
-      await v(450); const id = { butik: 'kop:' + k, erbj: 'erbkop', borta: 'bortaberit', brist: 'bkop' }[plats]; const alla = s.R.HIT.map((h) => h.id), hit = s.R.HIT.find((h) => h.id === id) || s.R.HIT.find((h) => plats === 'butik' && String(h.id).endsWith(k));
+      const id = { butik: 'kop:' + k, erbj: 'erbkop', borta: 'bortaberit', brist: 'bkop' }[plats]; let hit; await v(450); for (let i = 0; i < 40 && !(hit = s.R.HIT.find((h) => h.id === id) || s.R.HIT.find((h) => plats === 'butik' && String(h.id).endsWith(k))); i++) await v(150); const alla = s.R.HIT.map((h) => h.id);
       if (!hit) return { saknas: id, alla: alla.slice(-12) };
-      (hit.f || hit.fn || hit.gor)?.(); await v(500);
+      (hit.f || hit.fn || hit.gor)?.(); await v(500); for (let i = 0; i < 40 && !['tack', 'svar'].includes(s.P()?.id); i++) await v(150);
       return { ruta: s.P()?.id, ut: s.P()?.d?.ut, svar: s.P()?.d?.t, parlor: S.parlor - f0.p, ager: JSON.stringify(S.ager), folke: S.folke !== f0.f, st: st.filter((x) => !/^h:(?!pengar|kop|erb)/.test(x)) };
     }, [k, plats, fore]);
     console.log(`${k} från ${plats}${fore ? ' efter ' + fore : ''}:`, JSON.stringify(r)); await c.close();
   };
-  for (let i = 0; i < FALL.length; i += 4) await Promise.all(FALL.slice(i, i + 4).map(ett));
+  for (let i = 0; i < FALL.length; i += 2) await Promise.all(FALL.slice(i, i + 2).map(ett));
 }).catch((e) => console.log(e.message));

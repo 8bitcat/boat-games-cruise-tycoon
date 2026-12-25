@@ -54,3 +54,13 @@ In 15 lingue.
 ```
 barca,capitano,mare,porto,oceano,hotel,simulatore,gestionale,vacanza,traghetto,viaggio,pixel,relax
 ```
+
+**What's New**
+```
+Tutto è ridisegnato: le venti stanze, gli ospiti, l’equipaggio, la nave, ogni porto e i menu.
+
+• Nuova icona
+• La guida si può rivedere dal menu iniziale e sulle navi alte
+• Puoi spostare una stanza anche quando un ospite ha un desiderio lì
+• Acquisti più sicuri: un acquisto completato in ritardo non va mai perso, e puoi riprovare se qualcosa va storto
+```

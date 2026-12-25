@@ -55,6 +55,16 @@ In 15 languages.
 simulator,sea,ocean,captain,harbor,hotel,vacation,sailing,liner,manager,pixel,cozy,offline,yacht
 ```
 
+**What's New**
+```
+Everything is redrawn: all twenty rooms, the guests, the crew, the ship, every harbour and the menus.
+
+• New app icon
+• The guide can be shown again from the start menu and on tall ships
+• Moving a room works even when a guest has a wish there
+• Purchases are safer: a purchase that finishes late is never lost, and you can try again if something goes wrong
+```
+
 **Support URL**
 ```
 https://8bitcat.github.io/boat-games-cruise-tycoon/spel/support.html
