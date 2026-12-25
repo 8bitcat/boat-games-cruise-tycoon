@@ -83,3 +83,47 @@ sak, tacktexten visar bara det som låstes upp och `kopStart`, `kop`, `kopAvbrut
 
 ## 25 dec 2026 – apprapporten
 - Första rapporten med alla sex flikar och 35 förslag: https://kingensdator.taildec823.ts.net/rapport/boat-games-cruise-tycoon/ . Ingen kod i spelet är ändrad. Balansen: 19 av 19.
+
+## 25 dec 2026 – alla 35 förslag ur apprapporten («bygg ALLA», «allt ska göras»)
+- Ligger i TestFlight som 1.0.1 bygge 6. Går till spelarna som självuppdatering 1.0.2 när 1.0.1 är godkänd. Inskicket av 1.0.1 är orört.
+- **Balans:** första mätningen gav 18 av 19 mål. Gratisspelaren tjänade in 67 % av pärlorna, gränsen är 35–65 %. Efter förslag från «balans fixaren» ger veckans kryssning 2 pärlor i stället för 5, och varje kapitel hos en stamgäst 1 pärla. Svaret från `krav.mjs`: «I BALANS: Boat Games: Cruise Tycoon – 19 av 19 mål klaras (mätt 2026-12-25 21:02 UTC)».
+- **Priset på Polarpaketet** är $6.99, samma som Tropikpaketet. Inget pris på ett köp som är ute är ändrat.
+- **Prov:** provköp av alla sju varor (`kop.cjs`), köpkollen 6 av 6, guiden (`guide.cjs`, `guidestor.cjs` i två mått), rutor, 15 språk utan avhuggna texter (`kapad.cjs`) och servertestet.
+
+| Del | Vad | Läge |
+|---|---|---|
+| u1 | «Hämta och segla igen» i framme-rutan | Byggt, i bygge 6 |
+| u2 | Visa vad som ger fem stjärnor | Byggt, i bygge 6 |
+| u3 | Sjökortet med namn, tid och nästa hamn | Byggt, i bygge 6 |
+| u4 | Biljettdisken bleknar när fartyget rullas | Byggt, i bygge 6 |
+| u5 | Guidens ruta flyttas från det den visar | Byggt, i bygge 6 |
+| u6 | Flytta rum: markera platserna och visa Avbryt | Byggt, i bygge 6 |
+| u7 | Målraden säger till när fartyget kan byggas ut | Byggt, i bygge 6 |
+| u8 | Fliken «Resan» blir «Månaden» | Byggt, i bygge 6 |
+| m1 | Hedersgästen får ett namn på knappen | Byggt, i bygge 6 |
+| m2 | Första egna resan får ett råd | Byggt, i bygge 6 |
+| a1 | Notisfrågan väntar tills avgången är klar | Byggt, i bygge 6 |
+| a2 | Badgästerna ska ha huvudet över vattnet | Byggt, i bygge 6 |
+| a3 | Omdömena ska inte bytas när man trycker Hämta | Byggt, i bygge 6 |
+| a4 | Gästerna använder rummen | Byggt, i bygge 6 |
+| a5 | Full fart ska synas | Byggt, i bygge 6 |
+| a6 | «Tryck där rummet ska stå» försvinner efter flytten | Byggt, i bygge 6 |
+| a7 | Gästerna går framför biljettdisken | Byggt, i bygge 6 |
+| a8 | Riktig solnedgång | Byggt, i bygge 6 |
+| a9 | Gåvan öppnas direkt | Byggt, i bygge 6 |
+| a10 | Gäster går i land när fartyget är framme | Byggt, i bygge 6 |
+| a11 | Personalen arbetar | Byggt, i bygge 6 |
+| s1 | Göra i land: två utflykter per hamn | Byggt, i bygge 6 |
+| s2 | Sjösätt ett nytt fartyg efter dag 28 | Byggt, i bygge 6 |
+| s3 | Kompisens fartyg vid kajen | Byggt, i bygge 6 |
+| s4 | Stamgäster med egna berättelser | Byggt, i bygge 6 |
+| s5 | Veckans kryssning | Byggt, i bygge 6 |
+| s6 | Lägg till själv | Byggt, i bygge 6 |
+| p1 | Tydligare butik | Byggt, i bygge 6 |
+| p2 | Mät resorna, inte bara butiken | Byggt, i bygge 6 |
+| p3 | Prov av bilderna i App Store | Förberett: `asc/asc-ppo.mjs` (avgången och sjökortet mot dagens första bild). **Väntar på 1.0.1**, eftersom de omritade bilderna följer med den. |
+| p4 | Växla erbjudandet efter bortavaron | Byggt, i bygge 6 |
+| p5 | Visa Tropikpaketet i ditt eget rum | Byggt, i bygge 6 |
+| p6 | Korta filmer av fartyget som växer | Tre filmer i `app/store/klipp/` (växer, avgången, poolen), gjorda med `node tools/klipp.cjs`. Bildtexterna ligger bredvid. De publiceras först efter mitt ja per inlägg. |
+| p7 | Månadens resa som händelse i App Store | Händelsen «Snöresan» är skapad på 15 språk och inskickad i ett eget inskick `f4f4676e-60f3-4a38-a3b0-ad6964b80b92`. Syns från 28 dec, pågår 1–31 januari. Länken `cruisetycoon://resan` öppnar appen, och från 1.0.2 månadens resa. |
+| p8 | Polarpaketet | Byggt. Köpet `polar` finns i App Store Connect ($6.99, 15 språk, 174 länder, granskningsbild). **Skickas in med nästa appversion.** Butiken döljer det tills App Store svarar med ett pris. |

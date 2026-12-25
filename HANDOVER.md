@@ -1,19 +1,19 @@
 # Överlämning – Boat Games: Cruise Tycoon
 
-## Läget nu (25 dec 2026 kl. 19:05, läst hos Apple)
-- **App Store:** 1.0 (bygge 1) är ute, med alla sex köpen godkända.
-- **1.0.1 (bygge 5) är `WAITING_FOR_REVIEW`**, inskick `3e85c546-196d-49d4-bcdd-55a65ab32b03`, skickat 25 dec kl. 19:03. Går ut av sig själv (AFTER_APPROVAL).
-- **TestFlight:** 1.0.1 bygge 5 är `IN_BETA_TESTING`. Carl står som `INSTALLED`.
-- **Butiksbilderna byttes 25 dec** i 1.0.1: 75 bilder på 15 språk, alla COMPLETE med rätt kontrollsumma.
-- **Apprapporten är beställd i tornet** 25 dec kl. 18:45.
-
-**Nytt i 1.0.1:** omritad grafik, ny appikon, köpskyddet, guiden kan visas igen på höga fartyg och från startmenyn, flytta rum störs inte av önskningar.
+## Läget nu (25 dec 2026 kl. 22:15, läst hos Apple)
+- **App Store:** 1.0 (bygge 1) är ute, med sex godkända köp.
+- **1.0.1 (bygge 5) är `WAITING_FOR_REVIEW`**, inskick `3e85c546-196d-49d4-bcdd-55a65ab32b03`. Går ut av sig själv.
+- **TestFlight:** 1.0.1 bygge 6 är `IN_BETA_TESTING`, Carl står som `INSTALLED`. Där ligger alla delar ur apprapporten.
+- **Händelsen «Snöresan»** är `WAITING_FOR_REVIEW`, inskick `f4f4676e-60f3-4a38-a3b0-ad6964b80b92` (syns från 28 dec, 1–31 januari).
+- **Köpet Polarpaketet** (`polar`, $6.99) finns i App Store Connect men är inte inskickat.
 
 ## Nästa steg
-1. **Godkänns 1.0.1:** inget måste göras. Nya ändringar går ut som självuppdatering, `node tools/slapp.mjs 1.0.2 "Vad som är nytt"`, om inget i `app/` har ändrats.
-2. **Får 1.0.1 avslag:** läs Apples skäl och `D:\GamesProjects\APPLE-FEL.md`, rätta och skicka in igen.
-3. **När apprapporten är klar:** bygg det Carl kryssar i.
-4. **Medan 1.0.1 granskas:** ändringar byggs som 1.0.1 med nästa byggnummer, bara till TestFlight. Rör inte inskicket.
+1. **Godkänns 1.0.1:** släpp rapportens delar som självuppdatering: `node tools/slapp.mjs 1.0.2 "Trips ashore, regulars, weekly cruises and a new shop"`.
+2. **Samma dag:** `node asc/asc-ppo.mjs skapa` och `skicka` (p3). Kör `starta` när Apple har godkänt provet.
+3. **Bygg 1.0.3** och skicka in den tillsammans med köpet `polar` (p8), i samma inskick. Lägg till butiksbilder på det nya om det hinns med.
+4. Bocka av p3 och p8 med `framsteg.mjs --rapport boat-games-cruise-tycoon --klar p3,p8`.
+5. **Får 1.0.1 avslag:** läs Apples skäl och `D:\GamesProjects\APPLE-FEL.md`, rätta och skicka in igen.
+6. **Filmerna** i `app/store/klipp/` publiceras först efter Carls ja per inlägg.
 
 ## Öppna frågor
 - AI-ljud kräver Carls skriftliga ja (`AI_LJUD=false`).
@@ -21,8 +21,8 @@
 
 ## Bevis
 - Bygglogg: `tools/out/bygge-1.0.1.log` (inskickskoll: 0 fel, 0 varningar). Apples läge: `node asc/asc-app.mjs koll` och `inskick`.
-- Provköp 25 dec: alla sex varor och alla ställen de säljs på (`tools/prov/kop.cjs`). Guiden: `guide.cjs` och `guidestor.cjs` utan fel.
-- Balans: 19 av 19 mål (`krav.mjs cruisetycoon`, mätt 24 dec). Sedan dess är bara versionsnumret ändrat.
+- Provköp 25 dec: alla sju varor och alla ställen de säljs på (`tools/prov/kop.cjs`). Guiden: `guide.cjs` och `guidestor.cjs` utan fel.
+- Balans: 19 av 19 mål (`krav.mjs cruisetycoon`, mätt 25 dec 21:02 UTC på koden i bygge 6).
 - Proven kan ge falska fel när datorn är hårt belastad. Kör dem ett i taget.
 
 ## Appen
