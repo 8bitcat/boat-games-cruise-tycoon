@@ -109,7 +109,7 @@ export const DEKOR = { vaxt: { m: 150 }, lampa: { m: 900 }, tavla: { m: 3500 }, 
 // ---------- det som finns att göra mellan och under resorna ----------
 export const UTFLYKT = { perDag: 3, min: 1.2, extra: 1.5 };     // i land: 1,2 min inkomst. När hamnens egen gäst eller sak är funnen ger den vägen 1,5 min
 export const SJALV = { fonster: 12, bra: 0.1, perfekt: 0.2 };   // lägg till själv de sista 12 s: +10 eller +20 % av biljetten
-export const KRYSS = { p: 5, stj: 4 };                          // veckans kryssning: tre hamnar i ordning
-export const STAM = { del: 0.35, kapitel: [3, 7, 12], p: [1, 1, 3], resor: [1, 3, 6, 10, 15, 21] };   // stamgästerna: önskningar till varje kapitel
+export const KRYSS = { p: 2, stj: 4 };                          // veckans kryssning: tre hamnar i ordning
+export const STAM = { del: 0.35, kapitel: [3, 7, 12], p: [1, 1, 1], resor: [1, 3, 6, 10, 15, 21] };   // stamgästerna: önskningar till varje kapitel
 export const FLOTTA = { ink: 0.25, max: 3 };                    // varje fartyg som seglar vidare ger +25 % på det nya
 export const PRESENT = { min: 2, perDag: 5 };                   // en väns present: 2 min inkomst
