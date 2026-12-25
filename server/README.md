@@ -23,6 +23,10 @@ JSON in och ut. CORS släpper in `capacitor://localhost`, `https://cruise.8bitca
 | `GET /vanner?id=&dag=` | | `{ kod, vanner:[{ kod, namn, rang, streak, idag, inne, lanad }] }` |
 | `POST /dag` | `{ id, dag, stjarnor, tips, ledtradar, streak, rang }` | `{ ok }` |
 | `POST /lana` (oanvänd) | `{ id, hjalte: { namn, klass, niva } \| null }` | `{ ok }` |
+| `POST /skepp` | `{ id, skepp: { k, f, n, r:[[rum, nivå, dekoration, stil] \| 0] } }` | `{ ok }` |
+| `GET /skepp?id=&kod=` | bara mellan vänner | `{ ok, skepp \| null }` |
+| `POST /present` | `{ id, kod, dag }`, en per vän och dag | `{ ok }` eller `{ ok:false, fel:'grans'\|'van'\|'kod'\|'dag' }` |
+| `POST /present/hamta` | `{ id }` | `{ ok, antal }` |
 | `POST /tack` (oanvänd) | `{ id, kod, guld, klass, namn }` | `{ ok }` eller `{ ok:false, fel }` |
 | `POST /tack/hamta` (oanvänd) | `{ id }` | `{ guld, fran:[{ namn, klass, guld, hjalte, t }] }` |
 | `POST /bort` | `{ id }` | `{ ok }` – tar bort allt om installationen |

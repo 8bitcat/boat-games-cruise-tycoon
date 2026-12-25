@@ -1,7 +1,7 @@
 // Fartyget: skrovet i spelarens färg, däcken i genomskärning, bryggan, skorstenen och kajen. Bredd 195 bildpunkter.
 import { F, H, bild, boll, lada, rund, cyl, brada, mix, mul, hash } from './pix.js';
 const V = F.vitt, G = H.massing, T = F.tra, S = F.sten, K = H.kram, N = H.natt;
-export const FARG = { rod: H.skorst, bla: F.bla, gron: [0x9cdcb8, 0x4ca084, 0x34786a, 0x24544e], gul: [0xfff0a0, 0xf0c04c, 0xc89030, 0x8c5c20], lila: F.lila, korall: [0xffc0b0, 0xf4887c, 0xcc5c60, 0x903c4c], natt: H.natt };
+export const FARG = { rod: H.skorst, bla: F.bla, gron: [0x9cdcb8, 0x4ca084, 0x34786a, 0x24544e], gul: [0xfff0a0, 0xf0c04c, 0xc89030, 0x8c5c20], lila: F.lila, korall: [0xffc0b0, 0xf4887c, 0xcc5c60, 0x903c4c], natt: H.natt, kanel: [0xd8a070, 0xa8683c, 0x7c4828, 0x542c18], gradde: [0xffffff, 0xf6e8d0, 0xd8c0a0, 0xa88c70], saffran: [0xffd890, 0xf0a030, 0xc87420, 0x8c4c18] };
 export const SB = 195, SKROV = 34, DACK = 36, RX = (i) => 13 + i * 57;
 const ventil = (P, x, y, r = 4) => { P.ellips(x, y, r, r, G[2]); P.ellips(x, y, r - 1, r - 1, F.vatten[2]); P.ellips(x - 1, y - 1, r - 2, r - 2, F.vatten[1]); P.rect(x - 2, y - 2, 2, 1, V[0]); P.px(x - 2, y - 1, V[0]); P.rect(x - 1, y - r, 3, 1, G[0]); P.rect(x - r, y - 1, 1, 2, G[0]); };
 // skrovet: 34 över vattnet och 14 under. Relingen svänger upp mot fören, plåtarna har nitar och fogar.

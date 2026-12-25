@@ -49,7 +49,8 @@ let rapporterat = '';
 export function tillServern(){
   try {
     const i = info() || {};
-    vanner.reg({ sprak: SPRAK, token: N.token && !N.av ? N.token : null, rang: i.niva | 0, streak: i.svit | 0 }).then(() => {
+    vanner.reg({ sprak: SPRAK, token: N.token && !N.av ? N.token : null, rang: i.niva | 0, streak: i.svit | 0 }).then((r) => {
+      if(r && i.skepp) vanner.skickaSkepp(i.skepp);
       if(i.idag > 0){ const d = new Date(), dag = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
         if(rapporterat !== dag + i.idag){ rapporterat = dag + i.idag; vanner.rapportera({ dag, stjarnor: Math.min(99, i.idag), streak: i.svit | 0, rang: i.niva | 0 }); } }
     }).catch(() => {});

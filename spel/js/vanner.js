@@ -108,7 +108,7 @@ export const vanner = {
       const j = await anrop('POST', '/bort', { id: this.id() });
       if (!j || !j.ok) return { ok: false, fel: 'nat' };
       const reg = lasJson('reg') || {};
-      for (const k of ['id', 'kod', 'vanner', 'vantar']) ta(k);
+      for (const k of ['id', 'kod', 'vanner', 'vantar', 'skepp']) ta(k);
       skriv('reg', JSON.stringify(reg));
       const r = await this.reg();
       return { ok: true, kod: r?.kod || null };
@@ -153,6 +153,15 @@ export const vanner = {
       return j.ok ? { ok: true } : { ok: false, fel: String(j.fel || 'dag') };
     } catch { return { ok: false, fel: 'nat' }; }
   },
+
+  // vännernas fartyg: mitt skickas när det har ändrats, en väns hämtas när man tittar in
+  async skickaSkepp(s) {
+    try { const t = JSON.stringify(s); if (t === las('skepp')) return; const j = await anrop('POST', '/skepp', { id: this.id(), skepp: s }); if (j?.ok) skriv('skepp', t); } catch { /* nästa gång */ }
+  },
+  async skepp(kod) { const j = await anrop('GET', `/skepp?id=${encodeURIComponent(this.id())}&kod=${siffror(kod)}`); return j?.ok && j.skepp && Array.isArray(j.skepp.r) ? j.skepp : null; },
+  // en present per vän och dag; mottagaren hämtar antalet nästa gång spelet öppnas
+  async present(kod) { const j = await anrop('POST', '/present', { id: this.id(), kod: siffror(kod), dag: idagLokalt() }); return j ? { ok: !!j.ok, fel: j.ok ? undefined : String(j.fel || 'kod') } : { ok: false, fel: 'nat' }; },
+  async hamtaPresenter() { const j = await anrop('POST', '/present/hamta', { id: this.id() }); return j?.ok ? j.antal | 0 : 0; },
 
   delaLank() { const k = this.kod(); return k ? `${SERVER}/v/${k}` : null; },
   kodUrLank(text) {

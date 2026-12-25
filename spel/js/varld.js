@@ -8,7 +8,7 @@ import * as OM from './ombord.js';
 import { ikon, rumIkon, dekorIkon, VAGG } from './ikon.js';
 import { F, H, hash, mix } from './pix.js';
 import * as B from './balans.js';
-import { S, V, platser, rumInk, paResa, kvar } from './resa.js';
+import { S, V, platser, rumInk, paResa, kvar, stil } from './resa.js';
 export const FULLT = 1.25;                                         // så länge full fart syns innan fartyget är framme
 import { RUMNAMN, HAMNNAMN, PERSONALNAMN } from './data.js';
 
@@ -53,6 +53,8 @@ export function steg(dt){
   const res = !!S.resa; E.kaj += ((res ? 0 : 1) - E.kaj) * Math.min(1, dt * (res ? 1.6 : 4.5)); E.full = Math.max(0, E.full - dt); E.diskA += ((K.y > 6 ? 0 : 1) - E.diskA) * Math.min(1, dt * 9); { const sol = V.hand?.typ === 'solnedgang' ? 1 : 0; E.solk = Math.max(0, Math.min(1, E.solk + (sol ? dt / 2 : -dt / 1.5))); if(sol) E.solp = 1 - V.hand.kvar / V.hand.tid; } if(E.kaj < .01 && res) E.kaj = 0; if(E.kaj > .99 && !res) E.kaj = 1;
   const t = performance.now() / 1000; E.gunga = res ? Math.round(Math.sin(t * 1.6) * .9) : 0;
   const mal = Math.min(14, Math.ceil(S.rum.filter(Boolean).length * .8) + 1); if(E.gaster.length < mal && !(S.guide.steg < 1 && !S.guide.klar) && Math.random() < dt * 2) nyGast(Math.floor(Math.random() * dackAntal())); if(E.gaster.length > mal + 3) E.gaster.shift();
+  // stamgästen som är med på resan går omkring bland de andra
+  { const s = S.resa?.stam ?? null; if(E.stam !== s && E.gaster.length){ if(E.stam != null) for(const q of E.gaster) if(q.n >= 1000) q.n = nr++; E.stam = s; } if(s != null && E.gaster.length && !E.gaster.some((q) => q.n === 1000 + s)) E.gaster[E.gaster.length - 1].n = 1000 + s; }
   for(const q of E.gaster) stegGast(q, dt);
   if(!res && E.kaj === 1 && !E.ko.length && Math.random() < dt * .16) ombord(1 + Math.floor(Math.random() * 2));
   const dorrX = ox + 26; for(const q of E.ko){ if(q.v > 0){ q.v -= dt; continue; } q.f += dt * 7; if(q.l === 'in'){ q.x -= 22 * dt; if(q.x <= dorrX + 2){ q.bort = 1; if(E.gaster.length < 15) nyGast(0, 14); } } else if(q.l === 'ut'){ q.x += 24 * dt; if(q.x > R.W + 14) q.bort = 1; } } E.ko = E.ko.filter((q) => !q.bort && !(res && E.kaj < .3));
@@ -85,6 +87,8 @@ export function rita(dt, o = {}){
   // havet bakom
   R.rect(0, hor, R.W, wy - hor + 4, T0.hav[1]); R.rect(0, hor, R.W, 1, T0.hav[0]);
   for(let i = 0; i < 26; i++){ const y = hor + 3 + (i * 7) % Math.max(8, wy - hor), x = ((hash(i, 3) * 400 - varp * (.3 + i % 3 * .1)) % (R.W + 20) + R.W + 20) % (R.W + 20) - 10; R.rect(x, y, 4 + i % 4, 1, i % 3 ? T0.hav[0] : T0.hav[2]); }
+  // flottan: fartygen man har sjösatt förut seglar förbi längre bort
+  (S.flotta || []).forEach((f, i) => { const x = ((t * (5 + i * 2) + i * 130 + 40) % (R.W + 160)) - 60; R.spr(FA.batprov(f.farg), x, hor - 17 + i * 3 + Math.round(Math.sin(t * 1.2 + i))); R.rect(x + 2, hor + 6 + i * 3, 32, 1, T0.hav[0]); });
   if(T0.sol || T0.natt) for(let y = hor + 2, i = 0; y < wy - 1; y += 3, i++){ const b = 4 + i * 2 + Math.round(Math.sin(t * 2 + i * 1.7) * 2); R.rect(R.W - 31 - b / 2, y, b, 1, T0.natt ? 0xf6ecd0 : 0xfff4c0); }
   for(let i = 0; i < 3; i++){ const x = ((t * (9 + i * 3) + i * 90) % (R.W + 60)) - 20; R.spr(H8.mas(Math.floor(t * 4 + i) % 2), x, R.TOPP + 92 + i * 17 + Math.sin(t + i * 2) * 5); }
   fartyg(t, dt, o);
@@ -114,7 +118,7 @@ function fartyg(t, dt, o){
   R.spr(FA.skrov(S.farg, S.klass), ox, wy - FA.SKROV + E.gunga); R.rect(ox + 186, wy - FA.SKROV - 9 + E.gunga, 1, 9, 0xf0e4cc); R.rect(ox + 5, wy - FA.SKROV - 9 + E.gunga, 1, 9, 0xf0e4cc);
   // maskinen går när fartyget seglar
   const my = wy - FA.SKROV + E.gunga, a = S.resa ? t * 5 : t * .7; for(const d of [0, 1]){ const px = ox + 92 + d * 9, py = my + 19 + Math.round(Math.sin(a + d * 3.1) * 2); R.rect(px, my + 16, 5, 10, 0x3c5068); R.rect(px + 1, py, 3, 5, 0xd8d0c0); R.rect(px + 1, py, 3, 1, 0xfff8ec); } if(Math.floor(t * 6) % 2) R.rect(ox + 74, my + 20, 3, 2, 0xfff0a0);
-  R.txt('Saltbullen', ox + 133, my + 17.5, { s: 7, c: 0xfff8ec, max: 36 }); if(E.kaj > .5) R.spr(FA.dorr(), ox + 24, my + 12);
+  R.txt(S.namn || 'Saltbullen', ox + 133, my + 17.5, { s: 7, c: 0xfff8ec, max: 36 }); if(E.kaj > .5) R.spr(FA.dorr(), ox + 24, my + 12);
   for(let d = 0; d < dn; d++){
     const y = dackY(d) + E.gunga - (d === dn - 1 ? fall : 0); if(y > wy || y < -40) continue; const k = Math.min(3, n - d * 3); R.spr(FA.dack(k, S.klass), ox, y);
     for(let i = d * 3; i < d * 3 + k; i++) rum(i, ox + FA.RX(i % 3), y, t, o);
@@ -127,7 +131,7 @@ function flyttram(x, y, t){ const o = Math.floor(t * 6) % 6, c = 0xb8e070; for(l
 function rum(i, x, y, t, o){
   const r = S.rum[i]; if(y < R.TOPP + 6) { /* bakom räknarna */ }
   if(!r){ R.spr(tomPlats(), x, y); const m = o.kanBygga; const p = m && Math.floor(t * 2) % 2; R.platta(x + 17, y + 6, 22, 22, p ? R.FARG.gul : R.FARG.papper); R.spr(ikon('plus'), x + 19, y + 8); if(o.markera != null) flyttram(x, y, t); o.hit?.('rum:' + i, x, y, RB, RH); return; }
-  R.spr(rumBild(r.t, r.n, r.t in S.stil && S.ager.tropik), x, y);
+  R.spr(rumBild(r.t, r.n, stil(r.t)), x, y);
   if(r.d){ const v = VAGG.has(r.d); R.spr(dekorIkon(r.d), x + (v ? 37 : 39), y + (v ? 1 : 15)); }
   liv(r.t, x, y, t);
   for(const id in PERSONALNAMN) if(S.pers[id] && PERSONALNAMN[id].sort === RUMNAMN[r.t].sort && S.rum.findIndex((q) => q && RUMNAMN[q.t].sort === PERSONALNAMN[id].sort) === i) OM.ritaPersonal(id, r.t, x, y, t);
@@ -144,7 +148,7 @@ export const harMynt = (i) => { const r = S.rum[i]; return !!r && klarHamta(r); 
 function bubblor(i, t, o){
   const r = S.rum[i]; if(!r) return; const p = plats(i), on = V.onsk.find((q) => q.plats === i); if(p.y > wy) return;
   if(klarHamta(r) && !o.utanMynt){ const y = p.y + 5 + Math.round(Math.sin(t * 3 + i) * 1.4), full = r.k >= rumInk(r) / 60 * B.KASSA_TAK * .98; const bx = p.x + (on ? 6 : 19); R.spr(FA.myntbubbla(), bx, y + 2); if(full){ const k = Math.floor(t * 2) % 2; R.rect(bx + 13, y, 6, 8, 0x7c2226); R.rect(bx + 12, y + 1, 8, 6, 0x7c2226); R.rect(bx + 13, y + 1, 6, 6, k ? 0xf07058 : 0xd9573f); R.rect(bx + 15, y + 2, 2, 2, 0xfff8ec); R.rect(bx + 15, y + 5, 2, 1, 0xfff8ec); } }
-  if(on){ const y = p.y - 2 + Math.round(Math.sin(t * 3.4 + i * 2) * 1.2); R.spr(FA.bubbla(true), p.x + 28, y); R.spr(rumIkon(on.t), p.x + 31, y); R.rect(p.x + 32, y + 18, 16, 2, 0xd8c8ac); R.rect(p.x + 32, y + 18, Math.round(16 * on.kvar / B.ONSKAN.tid), 2, on.kvar < 10 ? 0xd9573f : 0x67a63e); o.hit?.('onsk:' + on.id, p.x + 27, y - 1, 26, 26, { onsk: on.id }); }
+  if(on){ const y = p.y - 2 + Math.round(Math.sin(t * 3.4 + i * 2) * 1.2); R.spr(FA.bubbla(true), p.x + 28, y); if(on.stam != null) R.klippa(p.x + 31, y + 1, 18, 17, () => R.spr(FI.stamAnsikte(on.stam), p.x + 31, y + 1)); else R.spr(rumIkon(on.t), p.x + 31, y); R.rect(p.x + 32, y + 18, 16, 2, 0xd8c8ac); R.rect(p.x + 32, y + 18, Math.round(16 * on.kvar / B.ONSKAN.tid), 2, on.kvar < 10 ? 0xd9573f : 0x67a63e); o.hit?.('onsk:' + on.id, p.x + 27, y - 1, 26, 26, { onsk: on.id }); }
 }
 function gasterna(d, y, t){
   const c = E.tross; if(c.d === d) R.spr(FI.tross(c.l < 4 ? Math.floor(t * 7) % 4 : c.l === 4 && Math.floor(t * 1.5) % 3 === 0 ? 6 : c.l, c.dir || 1), ox + c.x, y + 34 - 17);

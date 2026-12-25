@@ -2,6 +2,7 @@
 // (asc/asc-iap.mjs skapar dem). once = engångsköp som går att återställa, annars förbrukas köpet.
 // I webbläsaren svarar kop() 'web'. ?testkop=1 låtsas att köpet gick igenom (proven).
 import { BUNDLE } from './config.js';
+import { T } from './i18n.js';
 
 const Q = (() => { try { return new URLSearchParams(location.search); } catch { return new URLSearchParams(); } })();
 const ios = () => { try { return !!window.Capacitor?.isNativePlatform?.(); } catch { return false; } };
@@ -13,19 +14,27 @@ export const PRODUKTER = {
   startkista: { usd: '$0.99', kr: 12, once: true, ikon: 'kista', namn: ["Captain's Starter Chest", 'Kaptenens startkista'],
     text: ["100 pearls, a golden ship's bell and purser Folke, who grants a wish every minute.", '100 pärlor, en skeppsklocka i guld och pursern Folke, som uppfyller en önskan i minuten.'] },
   alltombord: { usd: '$9.99', kr: 119, once: true, ikon: 'krona', namn: ['All Aboard', 'Allt ombord'],
-    text: ['Berit, the Tropical Pack, three hull colours and 300 pearls.', 'Berit, Tropikpaketet, tre skrovfärger och 300 pärlor.'] },
+    text: ['Berit, the Tropical Pack, three hull colours and 300 pearls.', 'Berit, Tropikpaketet, tre skrovfärger och 300 pärlor.'],
+    delar: ['berit', 'tropik'], deltext: ['Berit ({0}), the Tropical Pack ({1}), three hull colours and 300 pearls.', 'Berit ({0}), Tropikpaketet ({1}), tre skrovfärger och 300 pärlor.'] },
   berit: { usd: '$4.99', kr: 59, once: true, ikon: 'berit', namn: ['Pilot Berit', 'Lotsen Berit'],
     text: ['Collects the coins in every room and earns for 10 hours while you are away, instead of 4.', 'Hämtar mynten i alla rum och tjänar i 10 timmar medan du är borta, i stället för 4.'] },
   tropik: { usd: '$6.99', kr: 79, once: true, ikon: 't_palm', namn: ['Tropical Pack', 'Tropikpaketet'],
     text: ['A tiki bar, a palm pool and twelve tropical decorations.', 'Tikibar, palmpool och tolv tropiska dekorationer.'] },
-  parlpase: { usd: '$2.99', kr: 29, ikon: 'parlpase', namn: ['Pearl Pouch', 'Pärlpåse'], text: ['170 pearls.', '170 pärlor.'] },
-  parlskatt: { usd: '$19.99', kr: 249, ikon: 'parlskatt', namn: ['Pearl Treasure', 'Pärlskatt'], text: ['1,300 pearls.', '1 300 pärlor.'], marke: ['Most pearls', 'Flest pärlor'] },
+  polar: { usd: '$6.99', kr: 79, once: true, nytt: true, ikon: 'p_pingvin', namn: ['Polar Pack', 'Polarpaketet'],
+    text: ['An ice bar, a sauna with a hot tub and twelve winter decorations.', 'Isbar, bastu med badtunna och tolv vinterdekorationer.'] },
+  parlpase: { parlor: true, usd: '$2.99', kr: 29, ikon: 'parlpase', namn: ['Pearl Pouch', 'Pärlpåse'], text: ['170 pearls.', '170 pärlor.'] },
+  parlskatt: { parlor: true, usd: '$19.99', kr: 249, ikon: 'parlskatt', namn: ['Pearl Treasure', 'Pärlskatt'], text: ['1,300 pearls.', '1 300 pärlor.'], marke: ['Most pearls', 'Flest pärlor'] },
 };
 const FORLED = BUNDLE + '.';
 const LATSAS = Q.has('testkop');
 export const kanKopa = () => !!NP() || LATSAS;
 const priser = {};
 export const pris = (k) => priser[k] || (NP() ? '...' : PRODUKTER[k].usd);   // kopkollen: inget pris förrän App Store har svarat
+
+// ett nytt köp syns först när App Store har svarat med ett pris för det (före godkännandet finns det inte där)
+export const finns = (k) => !PRODUKTER[k].nytt || !NP() || !!priser[k];
+// texten under namnet. Allt ombord visar vad delarna kostar var för sig, när priserna är hämtade.
+export const text = (k) => { const p = PRODUKTER[k], d = (p.delar || []).map(pris); return d.length && !d.includes('...') ? T(p.deltext, ...d) : T(p.text); };
 
 let ge = () => [], sett = () => false, minns = () => {}, ager = () => false;
 export function kopplaKop(o){ ge = o.ge; sett = o.sett; minns = o.minns; ager = o.ager; }

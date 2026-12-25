@@ -241,6 +241,14 @@ a.lank{color:#e8b98a;font-size:15px}</style></head><body><main>
 </main></body></html>`;
 }
 
+// fartyget: bara korta id:n och tal släpps igenom, aldrig fri text. r = rummen [typ, nivå, dekoration, stil] eller 0
+const ORD = /^[A-Za-z0-9_]{0,16}$/;
+function skeppRen(s) {
+  if (!s || typeof s !== 'object' || !Array.isArray(s.r) || s.r.length < 1 || s.r.length > 30) return null;
+  const ord = (v) => { const t = String(v ?? ''); return ORD.test(t) ? t : ''; };
+  return { k: heltal(s.k, 1, 10), f: ord(s.f) || 'rod', n: ord(s.n) || 'Saltbullen', r: s.r.map((q) => (Array.isArray(q) && ord(q[0]) ? [ord(q[0]), heltal(q[1], 1, 20), ord(q[2]), ord(q[3])] : 0)) };
+}
+
 export default {
   async fetch(req, env, ctx) {
     const url = new URL(req.url), C = cors(req), sok = url.pathname.replace(/\/+$/, '') || '/';
@@ -256,6 +264,12 @@ export default {
         return new Response(landning(kod), { headers: { 'content-type': 'text/html; charset=utf-8', 'cache-control': 'public, max-age=3600' } });
       }
       if (sok === '/handelse') return svar(handelse(env));
+      if (sok === '/skepp') {
+        const id = url.searchParams.get('id') || '', kod = url.searchParams.get('kod') || '';
+        if (!ID_RE.test(id)) return svar({ ok: false, fel: 'id' }, 400);
+        if (!KOD_RE.test(kod)) return svar({ ok: false, fel: 'kod' });
+        return svar(await hub.skepp(id, kod, nu));
+      }
       if (sok === '/vanner') {
         const id = url.searchParams.get('id') || '', dag = url.searchParams.get('dag') || '';
         if (!ID_RE.test(id)) return svar({ ok: false, fel: 'id', kod: null, vanner: [] }, 400);
@@ -348,6 +362,17 @@ export default {
       if (r.push) ctx.waitUntil(tackPush(env, { ...r.push, klass, guld: p.guld }));
       return svar({ ok: true });
     }
+    if (sok === '/skepp') {
+      const s = skeppRen(d.skepp);
+      return svar(s ? await hub.skeppSpara(id, s, nu) : { ok: false, fel: 'skepp' });
+    }
+    if (sok === '/present') {
+      const kod = String(d.kod ?? '').replace(/\D/g, ''), dag = String(d.dag || '');
+      if (!KOD_RE.test(kod)) return svar({ ok: false, fel: 'kod' });
+      if (!dagOk(dag, nu)) return svar({ ok: false, fel: 'dag' });
+      return svar(await hub.present(id, kod, dag, nu));
+    }
+    if (sok === '/present/hamta') return svar(await hub.presentHamta(id, nu));
     if (sok === '/tack/hamta') return svar(await hub.tackHamta(id, nu));
     if (sok === '/bort') return svar(await hub.bort(id));
     return svar({ ok: false, fel: 'okänd adress' }, 404);
@@ -373,7 +398,10 @@ export class Hub extends DurableObject {
       CREATE TABLE IF NOT EXISTS vanner (a TEXT NOT NULL, b TEXT NOT NULL, t INTEGER NOT NULL, PRIMARY KEY (a, b));
       CREATE TABLE IF NOT EXISTS tack (nr INTEGER PRIMARY KEY AUTOINCREMENT, till TEXT NOT NULL, fran TEXT NOT NULL, namn TEXT NOT NULL,
         klass TEXT NOT NULL, hjalte TEXT, guld INTEGER NOT NULL, t INTEGER NOT NULL, hamtad INTEGER NOT NULL DEFAULT 0);
-      CREATE INDEX IF NOT EXISTS tack_till ON tack (till, t);`);
+      CREATE INDEX IF NOT EXISTS tack_till ON tack (till, t);
+      CREATE TABLE IF NOT EXISTS skepp (kod TEXT PRIMARY KEY, data TEXT NOT NULL, t INTEGER NOT NULL);
+      CREATE TABLE IF NOT EXISTS present (fran TEXT NOT NULL, till TEXT NOT NULL, dag TEXT NOT NULL, t INTEGER NOT NULL, hamtad INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (fran, till, dag));
+      CREATE INDEX IF NOT EXISTS present_till ON present (till, hamtad);`);
   }
   rader(q, ...a) { return this.sql.exec(q, ...a).toArray(); }
   rad(q, ...a) { return this.rader(q, ...a)[0] || null; }
@@ -507,11 +535,43 @@ export class Hub extends DurableObject {
     if (fran.length) this.sql.exec('UPDATE tack SET hamtad = 1 WHERE till = ? AND hamtad = 0 AND nr <= ?', jag.kod, fran[fran.length - 1].nr);
     return { guld: fran.reduce((a, r) => a + r.guld, 0), fran: fran.map((r) => ({ namn: r.namn, klass: r.klass, guld: r.guld, hjalte: r.hjalte, t: r.t })) };
   }
+  // spelarens fartyg, så som vännerna ser det
+  skeppSpara(id, s, nu) {
+    const jag = this.jag(id, nu);
+    if (!jag) return { ok: false, fel: 'id' };
+    this.sql.exec('INSERT INTO skepp (kod, data, t) VALUES (?, ?, ?) ON CONFLICT (kod) DO UPDATE SET data = excluded.data, t = excluded.t', jag.kod, JSON.stringify(s), nu);
+    return { ok: true };
+  }
+  skepp(id, kod, nu) {
+    const jag = this.jag(id, nu);
+    if (!jag) return { ok: false, fel: 'id' };
+    if (!this.rad('SELECT 1 AS x FROM vanner WHERE a = ? AND b = ?', jag.kod, kod)) return { ok: false, fel: 'van' };
+    const r = this.rad('SELECT data FROM skepp WHERE kod = ?', kod);
+    return { ok: true, skepp: r ? JSON.parse(r.data) : null };
+  }
+  // en present per vän och dag (givarens egen dag)
+  present(id, kod, dag, nu) {
+    const jag = this.jag(id, nu);
+    if (!jag) return { ok: false, fel: 'id' };
+    if (!this.rad('SELECT 1 AS x FROM vanner WHERE a = ? AND b = ?', jag.kod, kod)) return { ok: false, fel: 'van' };
+    if (this.rad('SELECT 1 AS x FROM present WHERE fran = ? AND till = ? AND dag = ?', jag.kod, kod, dag)) return { ok: false, fel: 'grans' };
+    this.sql.exec('INSERT INTO present (fran, till, dag, t) VALUES (?, ?, ?, ?)', jag.kod, kod, dag, nu);
+    return { ok: true };
+  }
+  presentHamta(id, nu) {
+    const jag = this.jag(id, nu);
+    if (!jag) return { ok: false, fel: 'id', antal: 0 };
+    const antal = this.rad('SELECT COUNT(*) AS n FROM present WHERE till = ? AND hamtad = 0', jag.kod).n;
+    if (antal) this.sql.exec('UPDATE present SET hamtad = 1 WHERE till = ? AND hamtad = 0', jag.kod);
+    return { ok: true, antal };
+  }
   bort(id) {
     const r = this.rad('SELECT kod FROM spelare WHERE id = ?', id);
     if (r) {
       this.sql.exec('DELETE FROM vanner WHERE a = ? OR b = ?', r.kod, r.kod);
       this.sql.exec('DELETE FROM tack WHERE till = ? OR fran = ?', r.kod, r.kod);
+      this.sql.exec('DELETE FROM present WHERE till = ? OR fran = ?', r.kod, r.kod);
+      this.sql.exec('DELETE FROM skepp WHERE kod = ?', r.kod);
       this.sql.exec('DELETE FROM spelare WHERE id = ?', id);
     }
     return { ok: true };
@@ -521,6 +581,8 @@ export class Hub extends DurableObject {
   rensa(nu) {
     this.sql.exec('DELETE FROM vanner WHERE a IN (SELECT kod FROM spelare WHERE sedd < ?) OR b IN (SELECT kod FROM spelare WHERE sedd < ?)', nu - GLOM, nu - GLOM);
     this.sql.exec('DELETE FROM tack WHERE till IN (SELECT kod FROM spelare WHERE sedd < ?) OR fran IN (SELECT kod FROM spelare WHERE sedd < ?)', nu - GLOM, nu - GLOM);
+    this.sql.exec('DELETE FROM skepp WHERE kod IN (SELECT kod FROM spelare WHERE sedd < ?)', nu - GLOM);
+    this.sql.exec('DELETE FROM present WHERE till IN (SELECT kod FROM spelare WHERE sedd < ?) OR (hamtad = 1 AND t < ?)', nu - GLOM, nu - 3 * DAG);
     this.sql.exec('DELETE FROM spelare WHERE sedd < ?', nu - GLOM);
     this.sql.exec('DELETE FROM tack WHERE hamtad = 1 AND t < ?', nu - 2 * DAG);
   }

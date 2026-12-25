@@ -164,6 +164,19 @@ try {
   const larm = (await post('/test/larm', { nyckel })).larm;
   check(larm > Date.now() - MIN && larm <= Date.now() + H + MIN, `hubbens larm (kom tillbaka-rundan) är satt inom en timme (${larm ? new Date(larm).toISOString() : larm})`);
 
+  // ---- vännernas fartyg och presenter ----
+  const sk = { k: 4, f: 'bla', n: 'Saltbullen', r: [['hytt', 5, 'tavla', ''], ['kaffe', 99, '<b>', 'p'], 0] };
+  check((await post('/skepp', { id: A.id, skepp: sk })).ok, '/skepp: A skickar sitt fartyg');
+  const sb = await get(`/skepp?id=${B.id}&kod=${A.kod}`);
+  check(sb.ok && sb.skepp.k === 4 && sb.skepp.r.length === 3 && sb.skepp.r[1][1] === 20 && sb.skepp.r[1][2] === '' && sb.skepp.r[2] === 0, `B ser A:s fartyg, städat (${JSON.stringify(sb.skepp)})`);
+  check((await get(`/skepp?id=${G.id}&kod=${A.kod}`)).fel === 'van', "/skepp från någon som inte är vän → fel:'van'");
+  check((await get(`/skepp?id=${A.id}&kod=${B.kod}`)).skepp === null, 'en vän som inte har skickat något → skepp: null');
+  check((await post('/skepp', { id: A.id, skepp: { k: 1 } })).fel === 'skepp', "/skepp utan rum → fel:'skepp'");
+  check((await post('/present', { id: B.id, kod: A.kod, dag: idag })).ok, '/present: B lämnar en present hos A');
+  check((await post('/present', { id: B.id, kod: A.kod, dag: idag })).fel === 'grans', "samma dag igen → fel:'grans'");
+  check((await post('/present', { id: G.id, kod: A.kod, dag: idag })).fel === 'van', "present till någon som inte är vän → fel:'van'");
+  check((await post('/present/hamta', { id: A.id })).antal === 1 && (await post('/present/hamta', { id: A.id })).antal === 0, '/present/hamta: A får en, sedan noll');
+
   // ---- ta bort en kompis ----
   check((await post('/van/bort', { id: A.id, kod: B.kod })).ok, '/van/bort svarar ok');
   check(!(await get(`/vanner?id=${A.id}`)).vanner.some((x) => x.kod === B.kod) && !(await get(`/vanner?id=${B.id}`)).vanner.some((x) => x.kod === A.kod), '… och relationen är borta åt båda håll');

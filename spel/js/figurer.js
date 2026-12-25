@@ -86,7 +86,19 @@ export const NPC = {
   maskinist: { ...bas, hy: 2, har: HAR[5], tr: F.bla, by: F.bla, hatt: 3, skagg: HAR[5], knappar: 1 },
 };
 export const npc = (id, ben = 4, dir = 1) => fig(NPC[id], id, ben, dir);
-export const gastBild = (n, ben, dir, utan) => { const g = gast(n % GASTER); return utan ? fig({ ...g.u, vask: 0, hatt: utan > 1 ? 0 : g.u.hatt }, g.id + 'u' + utan, ben, dir) : fig(g.u, g.id, ben, dir); };
+// stamgästerna, i samma ordning som STAMGASTER i data.js. De är gäst nummer 1000 och uppåt.
+const st = (o) => ({ hy: 1, har: HAR[0], tr: H.natt, by: F.jord, hatt: 0, frisyr: 0, vask: 0, ...o });
+export const STAM = [
+  st({ har: HAR[5], tr: F.bla, by: H.natt, hatt: 2, knappar: 1, skagg: HAR[5], vask: F.jord }), st({ hy: 0, har: 0xe0d8d0, tr: H.rosa, by: F.lila, klanning: 1, frisyr: 3, glas: 1, halsduk: R }),
+  st({ hy: 2, har: HAR[1], tr: V, by: F.skiffer, hatt: 7, forklade: 1, skagg: HAR[1] }), st({ hy: 3, har: HAR[1], tr: H.hav, by: H.hav, hatt: 2, frisyr: 2, halsduk: G }),
+  st({ hy: 3, har: HAR[1], tr: F.gras, by: F.jord, glas: 1, skagg: HAR[1] }), st({ hy: 0, har: HAR[4], tr: H.natt, by: H.natt, klanning: 1, frisyr: 1, halsduk: G }),
+  st({ har: HAR[5], tr: H.natt, by: F.bla, hatt: 6, skagg: 0xe0d8d0, rand: 1 }), st({ hy: 4, har: HAR[1], tr: H.skorst, by: H.natt, frisyr: 2, glas: 1 }),
+  st({ hy: 1, har: HAR[1], tr: R, by: F.bla, hatt: 3, frisyr: 1, halsduk: G }), st({ hy: 4, har: HAR[1], tr: G, by: F.gras, hatt: 8, frisyr: 3 }),
+  st({ hy: 0, har: HAR[5], tr: F.skiffer, by: H.natt, hatt: 3, glas: 1, skagg: 0xe8e4e0, halsduk: H.hav }), st({ hy: 2, har: HAR[5], tr: F.lila, by: H.natt, hatt: 6, knappar: 1, halsduk: G }),
+];
+export const stamBild = (i, ben = 4, dir = 1, utan) => fig(utan ? { ...STAM[i], vask: 0, hatt: utan > 1 ? 0 : STAM[i].hatt } : STAM[i], 's' + i + (utan ? 'u' + utan : ''), ben, dir);
+export const stamAnsikte = (i) => { const k = 'stamansikte:' + i; let c = KLAR.get(k); if(c) return c; c = document.createElement('canvas'); c.width = 18; c.height = 18; c.getContext('2d').drawImage(stamBild(i), -1, -2); KLAR.set(k, c); return c; };
+export const gastBild = (n, ben, dir, utan) => { if(n >= 1000) return stamBild(n - 1000, ben, dir, utan); const g = gast(n % GASTER); return utan ? fig({ ...g.u, vask: 0, hatt: utan > 1 ? 0 : g.u.hatt }, g.id + 'u' + utan, ben, dir) : fig(g.u, g.id, ben, dir); };
 // ansiktet på en hedersgäst, till knappen på däck
 export const ansikte = (i) => { const k = 'ansikte:' + i; let c = KLAR.get(k); if(c) return c; c = document.createElement('canvas'); c.width = 18; c.height = 18; c.getContext('2d').drawImage(hedersgast(i), -1, -1); KLAR.set(k, c); return c; };
 export const hedersgast = (i, ben = 4, dir = 1) => { const g = gast(100 + i * 7); return fig({ ...g.u, hatt: [4, 6, 5, 1, 3, 5, 8][i % 7], vask: 0 }, 'h' + i, ben, dir); };

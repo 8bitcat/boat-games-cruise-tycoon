@@ -157,7 +157,23 @@ const TAPET = {
   moln(P, v){ for(const [x, y] of [[16, 9], [38, 7], [50, 14]]){ P.ellips(x, y, 4, 1, v[0]); P.ellips(x, y - 1, 2, 1, v[0]); } },
   slat(P, v){ P.rect(0, 2, RB, 1, v[0]); },
 };
-export const rumBild = (t, n, tropisk) => { const u = utseende(n), q = RUM[t], k = `r:${t}:${u}:${tropisk ? 1 : 0}`;
+// Polarpaketets rum: isbaren i stället för kaffehörnan och bastun i stället för spat. Badtunnan och disken står på samma ställen.
+const IS = [W, 0xc8e8f4, 0x90c0d8, 0x5c94b4];
+const snofonster = (P, x, y, w, h) => { P.rect(x, y, w, h, T[1]); P.rect(x, y, w, 1, T[0]); P.rect(x + 1, y + 1, w - 2, h - 2, 0x2c3c68); P.rect(x + 1, y + 2, w - 2, 1, 0x7ce0a8); P.rect(x + 2, y + 3, w - 5, 1, 0x4ca89c); P.rect(x + 1, y + h - 3, w - 2, 2, W); P.rect(x + (w >> 1), y + 1, 1, h - 2, T[1]); };
+const POLAR = {
+  kaffe: { v: [0xe4f6fc, 0xbcdcec, 0x84b0cc], g: IS, t: 'kakel', r(P, u){
+    for(let i = 0; i < 9; i++){ const h = 2 + (i * 5) % 4; P.rect(3 + i * 6, 1, 2, h, W); P.px(3 + i * 6, 1 + h, IS[1]); }
+    skiva(P, 14, 12, 18, IS); flaskor(P, 15, 8, 3); kopp(P, 26, 10); disk(P, 5, 29, IS.slice(0, 3), IS);
+    rund(P, 7, 9, 10, 10, IS); P.rect(9, 11, 5, 6, F.gul[1]); P.rect(10, 11, 3, 4, F.gul[0]); P.rect(8, 10, 1, 7, W); P.rect(22, 15, 3, 4, F.rod[1]); P.rect(22, 14, 3, 1, W); P.px(25, 16, F.rod[2]); P.rect(28, 13, 3, 6, HV[1]); P.rect(28, 13, 1, 6, W); P.px(29, 12, F.rod[1]);
+    snofonster(P, 37, 5, 14, 11); stol(P, 38, 0, IS); P.rect(37, 24, 6, 2, W);
+    if(u > 0) taklampa(P, 34, 5); if(u > 1){ boll(P, 20, 28, 0, 0, V); P.rect(7, 24, 25, 1, W); for(let x = 8; x < 32; x += 6) P.px(x, 27, W); } if(u > 2){ P.rect(6, 23, 27, 1, G[1]); P.rect(6, 29, 27, 1, G[1]); } if(u > 3){ bord(P, 43, 22, 8, V); kopp(P, 45, 20); stol(P, 50, 1, IS); } } },
+  spa: { v: [0xf0c890, 0xd09a5c, 0x94602e], g: T, t: 'panel', r(P, u){
+    snofonster(P, 14, 4, 17, 10); P.rect(4, 19, 28, 12, T[2]); for(let x = 4; x < 32; x += 4){ P.rect(x, 20, 1, 11, T[1]); P.rect(x + 3, 20, 1, 11, T[3]); } for(const y of [22, 28]){ P.rect(4, y, 28, 1, S[1]); P.rect(4, y + 1, 28, 1, S[3]); } P.rect(3, 19, 30, 1, T[0]); P.rect(5, 17, 26, 2, HV[1]); P.rect(5, 17, 26, 1, HV[0]); for(const [x, r] of [[9, 1], [16, 2], [25, 2]]) P.ellips(x, 16, r, 1, W);
+    P.rect(43, 1, 3, 15, S[2]); P.rect(43, 1, 1, 15, S[1]); rund(P, 38, 17, 13, 14, S); P.rect(41, 22, 7, 5, K); P.rect(42, 23, 5, 3, F.rod[1]); P.rect(43, 24, 3, 2, F.gul[1]); P.px(44, 23, F.gul[0]); for(const [x, y] of [[39, 16], [42, 15], [45, 16], [48, 15]]) boll(P, x + 1, y, 1, 1, S);
+    P.rect(34, 26, 3, 5, T[1]); P.rect(34, 26, 3, 1, T[0]); P.linje(35, 25, 37, 20, T[0]);
+    if(u > 0){ P.rect(33, 8, 5, 1, T[3]); P.rect(33, 9, 2, 5, W); P.rect(36, 9, 2, 4, F.rod[1]); } if(u > 1){ kopp(P, 52, 27); P.rect(51, 29, 5, 1, T[0]); P.rect(53, 30, 1, 1, T[2]); } if(u > 2){ P.rect(3, 19, 30, 1, G[0]); P.rect(38, 17, 13, 1, G[1]); } if(u > 3){ for(let i = 0; i < 9; i++) P.px(5 + i * 5, 2 + i % 2, i % 2 ? F.gul[0] : W); P.rect(5, 6, 6, 1, T[0]); P.rect(7, 7, 2, 7, F.gras[2]); P.rect(6, 9, 4, 4, F.gras[1]); } } },
+};
+export const rumBild = (t, n, tropisk) => { const polar = tropisk === 'p' && POLAR[t], u = utseende(n), q = polar || RUM[t], k = `r:${t}:${u}:${tropisk === 'p' ? 'p' : tropisk ? 1 : 0}`; if(tropisk === 'p') tropisk = 0;
   return bild(k, RB, RH, (P) => {
     const v = q.v, g = q.g; P.rect(0, 0, RB, GOLV, v[1]);
     if(q.ute){   // öppet däck: himmel, moln, hav och räcke
