@@ -460,6 +460,9 @@ async function start(){
   document.addEventListener('visibilitychange', () => { if(document.hidden) G.spara(); else { const b2 = G.borta(); if(b2 && b2.sek > 600 && lage === 'spel' && S.guide.klar && !P) oppna('borta', { b: b2 }); else if(b2) flygMynt(5, R.W / 2, R.HJ / 2); G.nyDag(); } });
   hud = { mynt: S.mynt, parlor: S.parlor, stj: S.stj }; if(Q.has('spela')) { lage = 'spel'; if(!S.guide.klar && !Q.has('utanguide')) startaGuide(); }
   window.__spel = { S: () => G.S, G, W, R, V, B, oppna, stang, byt, koa, bildruta, GU: () => GU, P: () => P, KO, lage: (l) => { if(l) lage = l; return lage; }, sfx, koper, slutaGuide: () => guideKlar(true), forsta: (v) => { forstaPasset = v; } };
+  // länken från App Store-händelsen (cruisetycoon://resan) öppnar månadens resa i kajutan. Under guiden startar bara spelet
+  const lank = (u) => { if(!/^cruisetycoon:\/\/resan/.test(u || '') || !S.guide.klar) return; h('lank', { plats: 'resan' }); if(lage === 'start') borja(); koa('kajuta', { flik: 'tema' }); setTimeout(kon, 800); };
+  const APP = window.Capacitor?.Plugins?.App; try { APP?.addListener?.('appUrlOpen', (e) => lank(e?.url)); APP?.getLaunchUrl?.().then((e) => lank(e?.url)).catch(() => {}); } catch { /* inget */ } window.__spel.lank = lank;
   requestAnimationFrame((t) => { forra = t; slinga(t); });
 }
 start();
