@@ -80,3 +80,6 @@ sak, tacktexten visar bara det som låstes upp och `kopStart`, `kop`, `kopAvbrut
 - Den nya appikonen kräver ett nytt bygge, därför en ny version och inte en självuppdatering.
 - Namnet är oförändrat, eftersom spelet inte står i NAMNVAL.md. Priserna är oförändrade.
 - Provköpet hittade först inte Pärlskatten. Den ligger sist i butikens rullista, så provet rullar nu ner.
+
+## 25 dec 2026 – apprapporten
+- Första rapporten med alla sex flikar och 35 förslag: https://kingensdator.taildec823.ts.net/rapport/boat-games-cruise-tycoon/ . Ingen kod i spelet är ändrad. Balansen: 19 av 19.
